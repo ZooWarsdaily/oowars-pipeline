@@ -9859,71 +9859,107 @@
           "from": "produced",
           "to": "error",
           "note": "qc failed"
+        },
+        {
+          "at": "2026-11-29T20:50:34+01:00",
+          "from": "error",
+          "to": "planned",
+          "note": "retry 1"
+        },
+        {
+          "at": "2026-11-29T20:58:44+01:00",
+          "from": "planned",
+          "to": "produced",
+          "note": "render ok"
+        },
+        {
+          "at": "2026-11-29T20:58:58+01:00",
+          "from": "produced",
+          "to": "error",
+          "note": "qc failed"
+        },
+        {
+          "at": "2026-11-29T20:58:58+01:00",
+          "from": "error",
+          "to": "planned",
+          "note": "retry 2"
+        },
+        {
+          "at": "2026-11-29T21:07:34+01:00",
+          "from": "planned",
+          "to": "produced",
+          "note": "render ok"
+        },
+        {
+          "at": "2026-11-29T21:07:47+01:00",
+          "from": "produced",
+          "to": "error",
+          "note": "qc failed"
         }
       ],
-      "lastError": "qc: size 98.1 MB",
+      "lastError": "qc: size 108.6 MB",
       "selection": {
-        "seed": 576076104,
+        "seed": 1366785234,
         "metrics": {
-          "seed": 576076104,
+          "seed": 1366785234,
           "winner": "bear",
-          "dur": 59.57,
+          "dur": 67.88,
           "tags": 7,
           "roundTags": [],
           "gaps": [
-            9.31,
-            7.01,
-            7.94,
-            8.64,
-            8.76,
-            7.98
+            10.76,
+            10.76,
+            11.13,
+            10.09,
+            7.84,
+            7.74
           ],
           "calmHits": 0,
           "order": [
             "panda",
-            "bull",
-            "tiger",
-            "lion",
-            "gorilla",
             "fox",
-            "wolf"
+            "lion",
+            "tiger",
+            "bull",
+            "wolf",
+            "gorilla"
           ],
-          "score": 34.28
+          "score": 32.29
         },
         "simulated": 600,
         "runnersUp": [
           {
-            "seed": 371646921,
-            "score": 32.19
+            "seed": 578891640,
+            "score": 30.91
           },
           {
-            "seed": 301804503,
-            "score": 31.87
+            "seed": 3547618282,
+            "score": 29.4
           },
           {
-            "seed": 3378438390,
-            "score": 31.63
+            "seed": 1210617020,
+            "score": 23.87
           }
         ]
       },
       "render": {
         "file": "production/2026-11-30/ZW-20261130-1.mp4",
-        "seconds": 398,
+        "seconds": 448,
         "info": {
-          "seed": 576076104,
+          "seed": 1366785234,
           "theme": "volcano",
-          "vt": 59.56666666666457,
+          "vt": 67.89999999999743,
           "phase": "win",
           "tags": 7,
           "winner": "bear",
           "order": [
             "panda",
-            "bull",
-            "tiger",
-            "lion",
-            "gorilla",
             "fox",
-            "wolf"
+            "lion",
+            "tiger",
+            "bull",
+            "wolf",
+            "gorilla"
           ],
           "kinds": [
             -1,
@@ -9937,25 +9973,25 @@
         }
       },
       "qc": {
-        "at": "2026-11-28T21:29:19+01:00",
+        "at": "2026-11-29T21:07:47+01:00",
         "ok": false,
         "problems": [
-          "size 98.1 MB"
+          "size 108.6 MB"
         ],
-        "duration": 59.57,
+        "duration": 67.9,
         "width": 1080,
         "height": 1920,
         "fps": 30,
         "videoCodec": "h264",
         "audioCodec": "aac",
-        "sizeMB": 98.12,
-        "sha256": "e82661328abc45d04388bb6bba53fc815457f96201fd78ce922b3a29c7e2cc41",
+        "sizeMB": 108.63,
+        "sha256": "7ae43e24b6a746d270ff2977272ad3d9cf73190aaee93daa73227dfe8dc16c4e",
         "luminance": [
-          139.5,
-          141.6,
-          137.6,
-          134.3,
-          142.6
+          139.6,
+          146.7,
+          136.7,
+          132.6,
+          115.3
         ]
       }
     },
@@ -10960,5 +10996,5 @@
     "2t|Six Colors, One Winner – Animal Color War",
     "yte|New Zoo Wars battle every day."
   ],
-  "updatedAt": "2026-11-28T21:30:29+01:00"
+  "updatedAt": "2026-11-29T21:07:47+01:00"
 }

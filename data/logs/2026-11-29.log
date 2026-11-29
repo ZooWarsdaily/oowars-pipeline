@@ -1,0 +1,30 @@
+2026-11-29T20:49:59+01:00 [orchestrator] plan: D+1 2026-11-30 NOT complete | D+2 2026-12-01 NOT complete | D+3 2026-12-02 not complete -> produce 2026-11-30, 2026-12-01, 2026-12-02
+2026-11-29T20:51:37+01:00 [producer] ZW-20261130-1: 600 games simulated in 58s, 31 valid with the planned winner
+2026-11-29T20:51:37+01:00 [producer] ZW-20261130-1: best seed 1102678110 score 32.31 {"tags":7,"dur":63.72}
+2026-11-29T20:51:37+01:00 [producer] ZW-20261130-1: render starts (seed 1102678110, volcano)
+2026-11-29T20:51:41+01:00 [producer] ZW-20261130-1 | seed 1102678110 frames 1912
+2026-11-29T20:53:51+01:00 [producer] ZW-20261130-1 | part 1 frame 300 / 956
+2026-11-29T20:53:51+01:00 [producer] ZW-20261130-1 | part 0 frame 300 / 956
+2026-11-29T20:56:04+01:00 [producer] ZW-20261130-1 | part 1 frame 600 / 956
+2026-11-29T20:56:05+01:00 [producer] ZW-20261130-1 | part 0 frame 600 / 956
+2026-11-29T20:58:16+01:00 [producer] ZW-20261130-1 | part 0 frame 900 / 956
+2026-11-29T20:58:21+01:00 [producer] ZW-20261130-1 | part 1 frame 900 / 956
+2026-11-29T20:58:44+01:00 [producer] ZW-20261130-1 | DONE /home/claude/oowars-pipeline/production/2026-11-30/ZW-20261130-1.mp4 in 427 s {"seed":1102678110,"theme":"volcano","vt":63.733333333331,"phase":"win","tags":7,"winner":"bear","order":["lion","wolf","tiger","panda","bull","gorilla","fox"],"kinds":[-1,-1,-1,-1,-1,-1,-1]}
+2026-11-29T20:58:44+01:00 [producer] ZW-20261130-1: rendered in 7 min
+2026-11-29T20:58:58+01:00 [producer] ZW-20261130-1: QC FAILED ["size 103.3 MB"]
+2026-11-29T21:00:06+01:00 [producer] ZW-20261130-1: 600 games simulated in 65s, 16 valid with the planned winner
+2026-11-29T21:00:06+01:00 [producer] ZW-20261130-1: best seed 1366785234 score 32.29 {"tags":7,"dur":67.88}
+2026-11-29T21:00:06+01:00 [producer] ZW-20261130-1: render starts (seed 1366785234, volcano)
+2026-11-29T21:00:10+01:00 [producer] ZW-20261130-1 | seed 1366785234 frames 2037
+2026-11-29T21:02:17+01:00 [producer] ZW-20261130-1 | part 1 frame 300 / 1018
+2026-11-29T21:02:28+01:00 [producer] ZW-20261130-1 | part 0 frame 300 / 1019
+2026-11-29T21:04:29+01:00 [producer] ZW-20261130-1 | part 1 frame 600 / 1018
+2026-11-29T21:04:36+01:00 [producer] ZW-20261130-1 | part 0 frame 600 / 1019
+2026-11-29T21:06:40+01:00 [producer] ZW-20261130-1 | part 0 frame 900 / 1019
+2026-11-29T21:06:45+01:00 [producer] ZW-20261130-1 | part 1 frame 900 / 1018
+2026-11-29T21:07:34+01:00 [producer] ZW-20261130-1 | DONE /home/claude/oowars-pipeline/production/2026-11-30/ZW-20261130-1.mp4 in 448 s {"seed":1366785234,"theme":"volcano","vt":67.89999999999743,"phase":"win","tags":7,"winner":"bear","order":["panda","fox","lion","tiger","bull","wolf","gorilla"],"kinds":[-1,-1,-1,-1,-1,-1,-1]}
+2026-11-29T21:07:34+01:00 [producer] ZW-20261130-1: rendered in 7 min
+2026-11-29T21:07:47+01:00 [producer] ZW-20261130-1: QC FAILED ["size 108.6 MB"]
+2026-11-29T21:07:47+01:00 [producer] ZW-20261130-2 already scheduled
+2026-11-29T21:07:47+01:00 [producer] ZW-20261130-3 already scheduled
+2026-11-29T21:07:47+01:00 [producer] run 2026-11-30 finished: ZW-20261130-1=error ZW-20261130-2=scheduled ZW-20261130-3=scheduled
