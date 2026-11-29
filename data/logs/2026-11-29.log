@@ -105,3 +105,12 @@
 2026-11-29T21:35:46+01:00 [publisher] ZW-20261202-2: youtube confirmed by Buffer, post 6b0c8c913e3c740122e480bf (scheduled)
 2026-11-29T21:35:46+01:00 [publisher] ZW-20261202-3: tiktok confirmed by Buffer, post 6b0c8c933e3c740122e480fc (scheduled)
 2026-11-29T21:35:46+01:00 [publisher] ZW-20261202-3: youtube confirmed by Buffer, post 6b0c8c9a3e3c740122e48244 (scheduled)
+2026-11-29T21:35:53+01:00 [monitor] check 2026-11-30: À CORRIGER (4/6) {"issues":1,"actions":1}
+2026-11-29T21:35:57+01:00 [orchestrator] monitor 2026-11-30: action 'produce ZW-20261130-1' not repeated (2 retries tonight, 8 QC size failures in total); verdict À CORRIGER 4/6
+2026-11-29T21:35:57+01:00 [publisher] ZW-20261129-1: tiktok published
+2026-11-29T21:35:57+01:00 [publisher] ZW-20261129-1: youtube published
+2026-11-29T21:35:57+01:00 [publisher] ZW-20261129-2: tiktok published
+2026-11-29T21:35:57+01:00 [publisher] ZW-20261129-3: tiktok published
+2026-11-29T21:35:57+01:00 [publisher] ZW-20261129-4: tiktok published
+2026-11-29T21:37:02+01:00 [analytics] snapshot: 107 posts with metrics stored
+2026-11-29T21:37:16+01:00 [orchestrator] media pruned: ZW-20261129-1

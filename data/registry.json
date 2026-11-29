@@ -7391,7 +7391,7 @@
           "bufferStatus": "sent",
           "recordedAt": "2026-11-23T21:18:05+01:00",
           "simulated": false,
-          "syncedAt": "2026-11-28T20:47:57+01:00",
+          "syncedAt": "2026-11-29T21:35:57+01:00",
           "sentAt": "2026-11-26T11:33:21.040Z"
         },
         "youtube": {
@@ -7404,7 +7404,7 @@
           "bufferStatus": "sent",
           "recordedAt": "2026-11-23T21:18:05+01:00",
           "simulated": false,
-          "syncedAt": "2026-11-28T20:47:57+01:00",
+          "syncedAt": "2026-11-29T21:35:57+01:00",
           "sentAt": "2026-11-26T11:31:21.217Z"
         }
       },
@@ -7601,7 +7601,7 @@
           "bufferStatus": "sent",
           "recordedAt": "2026-11-23T21:18:05+01:00",
           "simulated": false,
-          "syncedAt": "2026-11-28T20:47:57+01:00",
+          "syncedAt": "2026-11-29T21:35:57+01:00",
           "sentAt": "2026-11-26T18:08:08.305Z"
         },
         "youtube": {
@@ -7614,7 +7614,7 @@
           "bufferStatus": "error",
           "recordedAt": "2026-11-23T21:18:05+01:00",
           "simulated": false,
-          "syncedAt": "2026-11-28T20:47:57+01:00",
+          "syncedAt": "2026-11-29T21:35:57+01:00",
           "problems": [
             "{\"message\":\"The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.\"}"
           ]
@@ -7802,7 +7802,7 @@
           "bufferStatus": "sent",
           "recordedAt": "2026-11-23T21:18:05+01:00",
           "simulated": false,
-          "syncedAt": "2026-11-28T20:47:57+01:00",
+          "syncedAt": "2026-11-29T21:35:57+01:00",
           "sentAt": "2026-11-26T15:08:27.922Z"
         },
         "youtube": {
@@ -7960,7 +7960,7 @@
           "bufferStatus": "sent",
           "recordedAt": "2026-11-24T21:13:25+01:00",
           "simulated": false,
-          "syncedAt": "2026-11-28T20:47:57+01:00",
+          "syncedAt": "2026-11-29T21:35:57+01:00",
           "sentAt": "2026-11-27T11:32:55.532Z"
         },
         "youtube": {
@@ -7973,7 +7973,7 @@
           "bufferStatus": "sent",
           "recordedAt": "2026-11-24T21:13:25+01:00",
           "simulated": false,
-          "syncedAt": "2026-11-28T20:47:57+01:00",
+          "syncedAt": "2026-11-29T21:35:57+01:00",
           "sentAt": "2026-11-27T11:30:45.209Z"
         }
       },
@@ -8171,7 +8171,7 @@
           "bufferStatus": "sent",
           "recordedAt": "2026-11-24T21:13:51+01:00",
           "simulated": false,
-          "syncedAt": "2026-11-28T20:47:57+01:00",
+          "syncedAt": "2026-11-29T21:35:57+01:00",
           "sentAt": "2026-11-27T18:06:45.485Z"
         },
         "youtube": {
@@ -8184,7 +8184,7 @@
           "bufferStatus": "sent",
           "recordedAt": "2026-11-24T21:13:51+01:00",
           "simulated": false,
-          "syncedAt": "2026-11-28T20:47:57+01:00",
+          "syncedAt": "2026-11-29T21:35:57+01:00",
           "sentAt": "2026-11-27T18:03:57.138Z"
         }
       },
@@ -8377,7 +8377,7 @@
           "bufferStatus": "sent",
           "recordedAt": "2026-11-24T21:13:51+01:00",
           "simulated": false,
-          "syncedAt": "2026-11-28T20:47:57+01:00",
+          "syncedAt": "2026-11-29T21:35:57+01:00",
           "sentAt": "2026-11-27T15:06:54.523Z"
         },
         "youtube": {
@@ -8535,7 +8535,7 @@
           "bufferStatus": "sent",
           "recordedAt": "2026-11-25T21:09:23+01:00",
           "simulated": false,
-          "syncedAt": "2026-11-28T20:47:57+01:00",
+          "syncedAt": "2026-11-29T21:35:57+01:00",
           "sentAt": "2026-11-28T11:32:50.673Z"
         },
         "youtube": {
@@ -8548,7 +8548,7 @@
           "bufferStatus": "error",
           "recordedAt": "2026-11-25T21:09:48+01:00",
           "simulated": false,
-          "syncedAt": "2026-11-28T20:47:57+01:00",
+          "syncedAt": "2026-11-29T21:35:57+01:00",
           "problems": [
             "{\"message\":\"The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.\"}"
           ]
@@ -8740,7 +8740,7 @@
           "bufferStatus": "sent",
           "recordedAt": "2026-11-25T21:11:36+01:00",
           "simulated": false,
-          "syncedAt": "2026-11-28T20:47:57+01:00",
+          "syncedAt": "2026-11-29T21:35:57+01:00",
           "sentAt": "2026-11-28T18:05:59.548Z"
         },
         "youtube": {
@@ -8753,7 +8753,7 @@
           "bufferStatus": "sent",
           "recordedAt": "2026-11-25T21:12:00+01:00",
           "simulated": false,
-          "syncedAt": "2026-11-28T20:47:57+01:00",
+          "syncedAt": "2026-11-29T21:35:57+01:00",
           "sentAt": "2026-11-28T18:03:13.755Z"
         }
       },
@@ -8946,7 +8946,7 @@
           "bufferStatus": "sent",
           "recordedAt": "2026-11-25T21:13:19+01:00",
           "simulated": false,
-          "syncedAt": "2026-11-28T20:47:57+01:00",
+          "syncedAt": "2026-11-29T21:35:57+01:00",
           "sentAt": "2026-11-28T15:06:13.684Z"
         },
         "youtube": {
@@ -9078,7 +9078,7 @@
       "slot": 1,
       "time": "12:30",
       "game": "musical-chairs-3d",
-      "status": "scheduled",
+      "status": "published",
       "plan": {
         "winner": "wolf",
         "theme": "jungle",
@@ -9095,26 +9095,30 @@
       },
       "posts": {
         "tiktok": {
-          "status": "scheduled",
+          "status": "published",
           "dueAt": "2026-11-29T11:30:00.000Z",
           "payload": "buffer/2026-11-29/ZW-20261129-1.tiktok.payload.json",
           "mode": "live",
           "at": "2026-11-26T21:14:31+01:00",
           "bufferPostId": "6b08932cce64081689ed7377",
-          "bufferStatus": "scheduled",
+          "bufferStatus": "sent",
           "recordedAt": "2026-11-26T21:16:50+01:00",
-          "simulated": false
+          "simulated": false,
+          "syncedAt": "2026-11-29T21:35:57+01:00",
+          "sentAt": "2026-11-29T11:32:49.142Z"
         },
         "youtube": {
-          "status": "scheduled",
+          "status": "published",
           "dueAt": "2026-11-29T11:30:00.000Z",
           "payload": "buffer/2026-11-29/ZW-20261129-1.youtube.payload.json",
           "mode": "live",
           "at": "2026-11-26T21:16:50+01:00",
           "bufferPostId": "6b0893ba3accdac92cf9966c",
-          "bufferStatus": "scheduled",
+          "bufferStatus": "sent",
           "recordedAt": "2026-11-26T21:17:02+01:00",
-          "simulated": false
+          "simulated": false,
+          "syncedAt": "2026-11-29T21:35:57+01:00",
+          "sentAt": "2026-11-29T11:30:24.539Z"
         }
       },
       "history": [
@@ -9145,6 +9149,12 @@
           "from": "uploaded",
           "to": "scheduled",
           "note": "tiktok 6b08932cce64081689ed7377 / youtube 6b0893ba3accdac92cf9966c"
+        },
+        {
+          "at": "2026-11-29T21:35:57+01:00",
+          "from": "scheduled",
+          "to": "published",
+          "note": "both channels sent"
         }
       ],
       "selection": {
@@ -9270,7 +9280,8 @@
           "text": "Dance, wait for the stop, grab a cushion on the jungle stage. Seven rounds, one animal left sitting.\nComment your animal for the next battle!\n🏆 Season 1 leader: Panda (5 wins)\n\n#shorts #zoowars #musicalchairs #whowouldwin"
         },
         "at": "2026-11-26T21:14:17+01:00"
-      }
+      },
+      "mediaPruned": "2026-11-29T21:37:16+01:00"
     },
     "ZW-20261129-2": {
       "id": "ZW-20261129-2",
@@ -9295,26 +9306,32 @@
       },
       "posts": {
         "tiktok": {
-          "status": "scheduled",
+          "status": "published",
           "dueAt": "2026-11-29T18:00:00.000Z",
           "payload": "buffer/2026-11-29/ZW-20261129-2.tiktok.payload.json",
           "mode": "live",
           "at": "2026-11-26T21:17:12+01:00",
           "bufferPostId": "6b0893d21fa409158296421e",
-          "bufferStatus": "scheduled",
+          "bufferStatus": "sent",
           "recordedAt": "2026-11-26T21:17:28+01:00",
-          "simulated": false
+          "simulated": false,
+          "syncedAt": "2026-11-29T21:35:57+01:00",
+          "sentAt": "2026-11-29T18:06:01.050Z"
         },
         "youtube": {
-          "status": "scheduled",
+          "status": "error",
           "dueAt": "2026-11-29T18:00:00.000Z",
           "payload": "buffer/2026-11-29/ZW-20261129-2.youtube.payload.json",
           "mode": "live",
           "at": "2026-11-26T21:17:12+01:00",
           "bufferPostId": "6b0893d4ce64081689edcb28",
-          "bufferStatus": "scheduled",
+          "bufferStatus": "error",
           "recordedAt": "2026-11-26T21:17:28+01:00",
-          "simulated": false
+          "simulated": false,
+          "syncedAt": "2026-11-29T21:35:57+01:00",
+          "problems": [
+            "{\"message\":\"The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.\"}"
+          ]
         }
       },
       "history": [
@@ -9490,15 +9507,17 @@
       },
       "posts": {
         "tiktok": {
-          "status": "scheduled",
+          "status": "published",
           "dueAt": "2026-11-29T15:00:00.000Z",
           "payload": "buffer/2026-11-29/ZW-20261129-3.tiktok.payload.json",
           "mode": "live",
           "at": "2026-11-26T21:17:35+01:00",
           "bufferPostId": "6b0893e4f0a96d0f218a2a12",
-          "bufferStatus": "scheduled",
+          "bufferStatus": "sent",
           "recordedAt": "2026-11-26T21:17:44+01:00",
-          "simulated": false
+          "simulated": false,
+          "syncedAt": "2026-11-29T21:35:57+01:00",
+          "sentAt": "2026-11-29T15:05:19.644Z"
         },
         "youtube": {
           "status": "prepared",
@@ -9636,15 +9655,17 @@
       },
       "posts": {
         "tiktok": {
-          "status": "scheduled",
+          "status": "published",
           "dueAt": "2026-11-29T17:00:00.000Z",
           "payload": "buffer/2026-11-29/ZW-20261129-4.tiktok.payload.json",
           "mode": "live",
           "at": "2026-11-26T21:17:51+01:00",
           "bufferPostId": "6b0893f53accdac92cf9c398",
-          "bufferStatus": "scheduled",
+          "bufferStatus": "sent",
           "recordedAt": "2026-11-26T21:18:01+01:00",
-          "simulated": false
+          "simulated": false,
+          "syncedAt": "2026-11-29T21:35:57+01:00",
+          "sentAt": "2026-11-29T17:06:41.698Z"
         },
         "youtube": {
           "status": "prepared",
@@ -11509,5 +11530,5 @@
     "2t|Territory War: Last Animal Standing",
     "yte|Did your pick survive the cuts?"
   ],
-  "updatedAt": "2026-11-29T21:35:46+01:00"
+  "updatedAt": "2026-11-29T21:37:16+01:00"
 }
