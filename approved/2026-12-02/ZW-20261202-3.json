@@ -1,0 +1,38 @@
+{
+  "id": "ZW-20261202-3",
+  "game": "Territory War",
+  "publishDate": "2026-12-02",
+  "slot": 3,
+  "time": "16:00",
+  "timezone": "Europe/Paris",
+  "seed": 3972844755,
+  "winner": "Bull",
+  "highlights": {
+    "eliminations": 5,
+    "finalMargin": null,
+    "videoSeconds": 66.9,
+    "score": 15,
+    "gamesPreviewed": 6
+  },
+  "file": {
+    "name": "ZW-20261202-3.mp4",
+    "at": "2026-11-29T21:32:54+01:00",
+    "ok": true,
+    "problems": [],
+    "duration": 66.87,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "videoCodec": "h264",
+    "audioCodec": "aac",
+    "sizeMB": 17.98,
+    "sha256": "f2071d16e5a6cf5202fc91b3c78684cd5a7bd9323b0fee7f52d3b319c86cd1b1",
+    "luminance": [
+      54,
+      76.8,
+      95,
+      86.8,
+      28.4
+    ]
+  }
+}

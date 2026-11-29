@@ -1,0 +1,25 @@
+{
+  "channelId": "6af611d662b70b94b00d5648",
+  "schedulingType": "automatic",
+  "mode": "customScheduled",
+  "dueAt": "2026-12-02T19:00:00+01:00",
+  "text": "The bomb drops, the chase begins in the ice arena. Seven explosions, one survivor.\nDid your pick make it to the final duel?\n🏆 Season 1 leader: Panda (6 wins)\n\n#shorts #zoowars #simulation #hotpotato",
+  "assets": [
+    {
+      "video": {
+        "url": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-02/ZW-20261202-2.mp4",
+        "metadata": {}
+      }
+    }
+  ],
+  "metadata": {
+    "youtube": {
+      "type": "short",
+      "title": "Animal Hot Potato Battle – Last One Standing Wins",
+      "categoryId": "24",
+      "madeForKids": false,
+      "privacy": "public",
+      "notifySubscribers": true
+    }
+  }
+}
