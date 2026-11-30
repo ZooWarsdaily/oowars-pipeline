@@ -1,0 +1,25 @@
+{
+  "channelId": "6af611d662b70b94b00d5648",
+  "schedulingType": "automatic",
+  "mode": "customScheduled",
+  "dueAt": "2026-12-03T12:30:00+01:00",
+  "text": "A Zoo Wars musical chairs battle in the jungle arena: one cushion too few every round, one winner at the end.\nWho did you pick? Tell us in the comments!\n🏆 Season 1: Panda & Tiger tied at the top (6 wins)\n\n#shorts #zoowars #musicalchairs #whowouldwin",
+  "assets": [
+    {
+      "video": {
+        "url": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-03/ZW-20261203-1.mp4",
+        "metadata": {}
+      }
+    }
+  ],
+  "metadata": {
+    "youtube": {
+      "type": "short",
+      "title": "When the Music Stops… Animal Musical Chairs",
+      "categoryId": "24",
+      "madeForKids": false,
+      "privacy": "public",
+      "notifySubscribers": true
+    }
+  }
+}
