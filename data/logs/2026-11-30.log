@@ -47,3 +47,9 @@
 2026-11-30T21:20:01+01:00 [producer] ZW-20261202-2 already scheduled
 2026-11-30T21:20:01+01:00 [producer] ZW-20261202-3 already scheduled
 2026-11-30T21:20:01+01:00 [producer] run 2026-12-02 finished: ZW-20261202-1=validated ZW-20261202-2=scheduled ZW-20261202-3=scheduled
+2026-11-30T21:22:33+01:00 [tiktokcut] ZW-20261202-1: TikTok cut -1.8s ok []
+2026-11-30T21:22:51+01:00 [orchestrator] ZW-20261202-1: pushed to media branch
+2026-11-30T21:22:56+01:00 [publisher] ZW-20261202-1: uploaded (git blob ok (cd6c95df2e)) https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-02/ZW-20261202-1.mp4
+2026-11-30T21:22:56+01:00 [publisher] ZW-20261202-1: captions written
+2026-11-30T21:23:21+01:00 [publisher] ZW-20261202-1: tiktok payload ready (live)
+2026-11-30T21:23:39+01:00 [publisher] ZW-20261202-1: tiktok confirmed by Buffer, post 6b0ddb4279029636643a4392 (scheduled)
