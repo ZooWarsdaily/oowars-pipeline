@@ -1,2 +1,8 @@
 2026-11-30T08:42:04+01:00 [analytics] snapshot: 107 posts with metrics stored
 2026-11-30T08:42:05+01:00 [analytics] dataset 2026-11-22..2026-11-28: 30 posts this week, 107 in history
+2026-11-30T20:51:09+01:00 [orchestrator] plan: D+1 2026-12-01 NOT complete | D+2 2026-12-02 NOT complete | D+3 2026-12-03 not complete -> produce 2026-12-01, 2026-12-02, 2026-12-03
+2026-11-30T20:51:38+01:00 [producer] ZW-20261201-1 already scheduled
+2026-11-30T20:51:38+01:00 [producer] ZW-20261201-2 already scheduled
+2026-11-30T20:51:38+01:00 [producer] ZW-20261201-3 already uploaded
+2026-11-30T20:51:38+01:00 [producer] run 2026-12-01 finished: ZW-20261201-1=scheduled ZW-20261201-2=scheduled ZW-20261201-3=uploaded
+2026-11-30T20:51:42+01:00 [orchestrator] ZW-20261201-3: youtube not attempted (YouTube 2 posts/day limit in Buffer; 01/12 already holds ZW-20261201-1 and -2)
