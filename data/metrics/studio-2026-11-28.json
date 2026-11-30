@@ -1,0 +1,38 @@
+{
+  "capturedAt": "2026-11-30T08:50:00+01:00",
+  "source": "navigateur integre, lecture seule ; TikTok Studio a renvoye 403 (Access Denied) apres une serie de pages trop rapide : 5 videos TikTok relevees en detail sur 21",
+  "tiktok": {
+    "videosInWeek": 21,
+    "videos": [
+      {"platform": "tiktok", "date": "2026-11-22", "time": "12:31", "videoId": "ZW-20261122-1", "cut": false, "views": 223, "avgWatchSec": 5.41, "fullWatchPct": 0, "newFollowers": 0, "dropOff": "0:01", "traffic": {"pourToi": 0.996}},
+      {"platform": "tiktok", "date": "2026-11-25", "time": "16:05", "videoId": "ZW-20261125-3", "cut": true, "views": 237, "avgWatchSec": 19.58, "fullWatchPct": 0.7, "newFollowers": 0, "dropOff": "0:01", "traffic": {"pourToi": 0.993, "profil": 0.007}},
+      {"platform": "tiktok", "date": "2026-11-26", "time": "16:06", "videoId": "ZW-20261126-3", "cut": true, "views": 213, "avgWatchSec": 8.99, "fullWatchPct": 0.8, "newFollowers": 0, "dropOff": "0:01", "traffic": {"pourToi": 1.0}},
+      {"platform": "tiktok", "date": "2026-11-27", "time": "19:05", "videoId": "ZW-20261127-2", "cut": true, "views": 192, "avgWatchSec": 5.06, "fullWatchPct": 0.4, "newFollowers": 0, "dropOff": "0:01", "traffic": {"pourToi": 0.992}},
+      {"platform": "tiktok", "date": "2026-11-28", "time": "12:31", "videoId": "ZW-20261128-1", "cut": true, "views": 214, "avgWatchSec": 10.41, "fullWatchPct": 3.7, "newFollowers": 0, "dropOff": "0:01", "traffic": {"pourToi": 0.992}}
+    ],
+    "contentList": {"note": "liste Contenu : vues 177 a 237 pour toutes les videos du 22 au 29/11"}
+  },
+  "youtube": {
+    "channel": {"period": "28 derniers jours (01/11-28/11)", "views": 36700, "watchHours": 204.2, "subscribersGained": 20, "subscribersTotal": 20, "previousTotal": 13},
+    "shortsPublishedInWeek": 9,
+    "videos": [
+      {"platform": "youtube", "date": "2026-11-22", "time": "19:03", "videoId": "ZW-20261122-2", "ytId": "bFTGr6nqlGk", "titleVariant": "emoji", "views": 1100, "continuedPct": 44.8, "subs": 0, "likes": 6, "newViewers": 85, "topRegions": "US 14, ID 11, BR 9"},
+      {"platform": "youtube", "date": "2026-11-23", "time": "12:31", "videoId": "ZW-20261123-1", "ytId": "4ahRKGYYtIc", "views": 1000, "continuedPct": 46.9, "subs": 0, "likes": 4, "topRegions": "VN 18, US 13, ID 10"},
+      {"platform": "youtube", "date": "2026-11-24", "time": "12:31", "videoId": "ZW-20261124-1", "ytId": "jUqP34turx4", "views": 1200, "continuedPct": 50.3, "subs": 2, "likes": 12, "topRegions": "VN 25, ID 23, PH 8"},
+      {"platform": "youtube", "date": "2026-11-24", "time": "19:05", "videoId": "ZW-20261124-2", "ytId": "ZW7PEbe7LHw", "titleVariant": "emoji", "views": 1200, "continuedPct": 40.6, "subs": 2, "likes": 9, "topRegions": "ID 16, US 15, BR 8"},
+      {"platform": "youtube", "date": "2026-11-25", "time": "19:05", "videoId": "ZW-20261125-2", "ytId": "Y3KjO905TNc", "titleVariant": "control", "views": 1000, "continuedPct": 51.9, "subs": 2, "likes": 8, "newViewers": 79, "topRegions": "US 37, ID 12, PH 7"},
+      {"platform": "youtube", "date": "2026-11-26", "time": "12:31", "videoId": "ZW-20261126-1", "ytId": "qrW8AwXth40", "views": 993, "continuedPct": 45.7, "subs": 1, "likes": 5, "topRegions": "US 23, VN 14, ID 7"},
+      {"platform": "youtube", "date": "2026-11-27", "time": "12:30", "videoId": "ZW-20261127-1", "ytId": "mLi1Vjp1krg", "views": 1100, "continuedPct": 52.0, "subs": 0, "likes": 11, "topRegions": "ID 16, VN 14, US 10"},
+      {"platform": "youtube", "date": "2026-11-27", "time": "19:03", "videoId": "ZW-20261127-2", "ytId": "CB-3Rvth40A", "titleVariant": "control", "views": 968, "continuedPct": 48.0, "subs": 1, "likes": 6, "topRegions": "US 18, ID 12, VN 11"},
+      {"platform": "youtube", "date": "2026-11-28", "time": "19:03", "videoId": "ZW-20261128-2", "ytId": "obIDhZiNl7I", "titleVariant": "emoji", "views": 1000, "continuedPct": 46.3, "subs": 0, "likes": 7, "topRegions": "ID 21, US 14, VN 12"}
+    ]
+  },
+  "bufferErrors": [
+    {"videoId": "ZW-20261122-1", "channel": "youtube", "error": "daily posting limit reached"},
+    {"videoId": "ZW-20261125-1", "channel": "youtube", "error": "daily posting limit reached"},
+    {"videoId": "ZW-20261126-2", "channel": "youtube", "error": "daily posting limit reached"},
+    {"videoId": "ZW-20261128-1", "channel": "youtube", "error": "daily posting limit reached"}
+  ],
+  "notCreated": {"youtube": ["ZW-20261122-3","ZW-20261122-4","ZW-20261123-3","ZW-20261124-3","ZW-20261125-3","ZW-20261126-3","ZW-20261127-3","ZW-20261128-3"], "reason": "limite YouTube 2 posts/jour dans Buffer"},
+  "qcFailed": ["ZW-20261123-2"]
+}
