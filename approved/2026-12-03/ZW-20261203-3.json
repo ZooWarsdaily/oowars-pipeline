@@ -1,0 +1,38 @@
+{
+  "id": "ZW-20261203-3",
+  "game": "Hot Potato 2D",
+  "publishDate": "2026-12-03",
+  "slot": 3,
+  "time": "16:00",
+  "timezone": "Europe/Paris",
+  "seed": 3448567749,
+  "winner": "Gorilla",
+  "highlights": {
+    "eliminations": 5,
+    "finalMargin": null,
+    "videoSeconds": 60.9,
+    "score": 15,
+    "gamesPreviewed": 6
+  },
+  "file": {
+    "name": "ZW-20261203-3.mp4",
+    "at": "2026-11-30T21:48:50+01:00",
+    "ok": true,
+    "problems": [],
+    "duration": 60.93,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "videoCodec": "h264",
+    "audioCodec": "aac",
+    "sizeMB": 15.14,
+    "sha256": "2725fae231316c6f21359a97e450a6556ff23ccf92c9c9ee576d2baaca6ab521",
+    "luminance": [
+      34.4,
+      36.9,
+      39.3,
+      43,
+      19.9
+    ]
+  }
+}
