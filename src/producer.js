@@ -174,6 +174,7 @@ function render(id) {
     ch.on('close', code => {
       if (code !== 0 || !done || !fs.existsSync(out)) { L.withRegistry(r => { r.videos[id].lastError = 'render failed (code ' + code + ')'; setErr(r, id, 'render failed'); }); return ko(new Error('render failed ' + id)); }
       const info = JSON.parse(done.slice(done.indexOf('{')));
+      if (v.game === 'arena2d') { try { loudnorm2d(v, out); } catch (e) { L.withRegistry(r => { r.videos[id].lastError = 'loudnorm failed: ' + String(e.message || e).slice(0, 200); setErr(r, id, 'loudnorm failed'); }); return ko(new Error('loudnorm failed ' + id)); } }
       L.withRegistry(r => {
         const x = r.videos[id]; x.render = { file: path.relative(L.P.root, out), seconds: Math.round((Date.now() - t0) / 1000), info };
         const mism = x.game === 'standings' ? false : x.game === 'arena2d' ? info.winner !== x.selection.metrics.winner : (info.winner !== (x.plan.winner || x.selection.metrics.winner) || info.theme !== x.plan.theme);
@@ -183,6 +184,15 @@ function render(id) {
       L.log(AG, `${id}: rendered in ${Math.round((Date.now() - t0) / 60000)} min`); ok();
     });
   });
+}
+// 2D sound level (owner's go on 01/12/2026, "change des trucs"): the 2D arena mixes its music and sounds around -33 LUFS,
+// far below the -14 LUFS that TikTok and YouTube play at, so the 2D videos sounded almost silent on a phone.
+// Post-production only (the game is untouched): the audio track is normalised to production.arena2d.loudness, video copied as is.
+function loudnorm2d(v, file) {
+  const A = cfg.production.arena2d.loudness; if (!A || !A.targetLUFS || (A.from && v.date < A.from)) return;
+  const tmp = file.replace(/\.mp4$/, '.ln.mp4');
+  execFileSync('ffmpeg', ['-v', 'error', '-y', '-i', file, '-c:v', 'copy', '-af', `loudnorm=I=${A.targetLUFS}:TP=${A.truePeak || -1.5}:LRA=11`, '-ar', '48000', '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', tmp], { stdio: ['ignore', 'pipe', 'pipe'] });
+  fs.renameSync(tmp, file); L.log(AG, `${v.id}: 2D audio normalised to ${A.targetLUFS} LUFS`);
 }
 // end-screen line for a 3D video: the winner's season rank once this win is counted, e.g. "SEASON 1 · #2 · 5 WINS"
 function standingLine(v) {

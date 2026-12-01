@@ -65,6 +65,7 @@
         "hot"
       ],
       "candidates": 6,
+      "loudness": {"targetLUFS": -14, "truePeak": -1.5, "from": "2026-12-04", "_help": "test T4 (01/12/2026) : le son des videos 2D (musique + bruitages, environ -33 LUFS au rendu) est remonte a -14 LUFS au montage, le niveau de lecture de TikTok et YouTube. Jeu inchange. Supprimer cette cle pour arreter."},
       "_help": "1 video 2D par jour, en rotation Territory War / Color War / Hot Potato 2D (Big Eats Small exclu) ; le jeu le moins recemment utilise passe en premier"
     },
     "_quality_help": "full = 3D rendu a pleine resolution (plus net, environ 24 min par video) ; fast = 2/3 de la resolution puis agrandi (environ 15 min). Choisi : full, le 13/11/2026, pour reduire le flou apres publication.",
