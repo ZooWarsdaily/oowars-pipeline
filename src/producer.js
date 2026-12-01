@@ -44,7 +44,7 @@ function plan(date) {
       if (game === 'arena2d') {
         // rotation: the 2D game used least recently (never used first) goes next
         const rot = cfg.production.arena2d.rotation;
-        const lastUse = g => Object.values(reg.videos).filter(x => x.game === 'arena2d' && x.plan.theme === g && x.date < date).map(x => x.date).sort().pop() || '';
+        const lastUse = g => Object.values(reg.videos).filter(x => x.game === 'arena2d' && x.plan.theme === g && (x.date < date || (x.date === date && x.slot < s))).map(x => x.date + x.slot).sort().pop() || ''; // same-day earlier slots count too (2 videos 2D par jour depuis le 03/12/2026)
         const theme = rot.slice().sort((a, b) => lastUse(a).localeCompare(lastUse(b)) || rot.indexOf(a) - rot.indexOf(b))[0];
         reg.videos[id] = { id, date, slot: s, time: sl.time, game: 'arena2d', status: 'planned', plan: { winner: null, theme }, posts: {}, history: [{ at: L.nowParisISO(), to: 'planned' }] };
         L.log(AG, `planned ${id}`, { slot: sl.time, game: theme }); continue;
