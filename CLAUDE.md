@@ -2,7 +2,7 @@
 
 Ce dépôt fait tourner la chaîne Zoo Wars : **3 vidéos par jour**, publiées sur TikTok (`zoowarsdaily`) et sur YouTube Shorts (`Zoo Wars`) via Buffer, à l'heure de Paris :
 - 12:30 : à partir du 17/11/2026, **Musical Chairs 3D** et **Infection 3D** à tour de rôle (`games/`, créneau `alt3d`). Les jours déjà programmés (14, 15 et 16/11) restent en Hot Potato 3D ;
-- 19:00 : Hot Potato 3D (`engine/`) ;
+- 19:00 : Hot Potato 3D (`engine/`) jusqu'au 03/12/2026 ; **à partir du 04/12/2026 (test T4), une simulation 2D** (`engine2d/`, même rotation que 16:00) ;
 - 16:00 : une simulation 2D de l'arène (`engine2d/`), en rotation Territory War, Color War et Hot Potato 2D. Big Eats Small n'est pas utilisé.
 
 Choix du propriétaire le 14/11/2026 : une des deux Hot Potato du jour est remplacée par les nouveaux jeux, la 2D est gardée pour l'instant. On abandonnera des formats quand les statistiques suffiront.
@@ -24,6 +24,7 @@ Claude est l'orchestrateur. Il lance les trois agents, dans `.claude/agents/`, d
 ### Tests en cours (validés par le propriétaire le 15/11/2026, détail dans `data/experiments.json`)
 - **T1 (TikTok 19:00 publié à la main)** : abandonné le 15/11/2026 avant son début. Toutes les vidéos TikTok passent par Buffer. Le code des créneaux manuels (`manualSlots`) reste dans `src/` mais est inactif sans cette clé de config.
 - **T3, TikTok, à partir des vidéos produites après le 22/11 (7 jours)** : la vidéo TikTok commence 1,8 s plus tard, directement sur l'action (« RUN! » en 3D, « GO! » en 2D). C'est une copie `<id>-tt.mp4` faite au montage par `src/tiktokcut.js` (`buffer.channels.tiktok.trimStartSec`), avec son propre contrôle qualité. Les jeux et YouTube ne changent pas. Automatique, rien à faire.
+- **T4, TikTok et YouTube, du 04 au 17/12** (validé le 01/12/2026) : le créneau 19:00 passe de Hot Potato 3D à la 2D (`slotGames`), soit 2 vidéos 2D et 1 vidéo 3D par jour. Le son des vidéos 2D, beaucoup trop faible au rendu (environ −33 LUFS contre −17 pour la 3D), est remonté au montage à partir du 04/12 (`production.arena2d.loudness`, jeu inchangé). Le classement ne compte plus que Musical Chairs 3D et Infection 3D. Automatique, rien à faire.
 - **T2, YouTube, du 17 au 30/11** : titres YouTube « Jeu : accroche + emoji » les jours pairs aux créneaux 16:00 et 19:00 (`captions.youtubeTitleTest`), titres normaux les jours impairs. Automatique, rien à faire.
 
 ## Règles absolues

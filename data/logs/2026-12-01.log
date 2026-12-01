@@ -1,3 +1,9 @@
+
+
+
+ ! [rejected]        HEAD -> main (fetch first)
+ ! [rejected]        HEAD -> main (fetch first)
+ ! [rejected]        HEAD -> main (fetch first)
 2026-12-01T20:51:15+01:00 [orchestrator] plan: D+1 2026-12-02 NOT complete | D+2 2026-12-03 NOT complete | D+3 2026-12-04 not complete -> produce 2026-12-02, 2026-12-03, 2026-12-04
 2026-12-01T20:51:27+01:00 [producer] ZW-20261202-1 already uploaded
 2026-12-01T20:51:27+01:00 [producer] ZW-20261202-2 already scheduled
@@ -49,6 +55,7 @@
 2026-12-01T21:06:02+01:00 [producer] ZW-20261204-2: best seed 2612140051 score 69.26 {"tags":20,"clutch":8,"final":5,"dur":62.48}
 2026-12-01T21:06:02+01:00 [producer] ZW-20261204-2: render starts (seed 2612140051, space)
 2026-12-01T21:06:06+01:00 [producer] ZW-20261204-2 | seed 2612140051 frames 1875
+2026-12-01T21:08:19+01:00 [orchestrator] FATAL To https://github.com/ZooWarsdaily/oowars-pipeline
 2026-12-01T21:08:21+01:00 [producer] ZW-20261204-2 | part 1 frame 300 / 937
 2026-12-01T21:08:23+01:00 [producer] ZW-20261204-2 | part 0 frame 300 / 938
 2026-12-01T21:10:18+01:00 [producer] ZW-20261204-2 | part 1 frame 600 / 937
@@ -99,14 +106,6 @@
 2026-12-01T21:29:00+01:00 [producer] ZW-20261204-3 already validated
 2026-12-01T21:29:00+01:00 [producer] run 2026-12-04 finished: ZW-20261204-1=validated ZW-20261204-2=validated ZW-20261204-3=validated
 2026-12-01T21:29:13+01:00 [orchestrator] FATAL To https://github.com/ZooWarsdaily/oowars-pipeline
- ! [rejected]        HEAD -> main (fetch first)
-error: failed to push some refs to 'https://github.com/ZooWarsdaily/oowars-pipeline'
-hint: Updates were rejected because the remote contains work that you do not
-hint: have locally. This is usually caused by another repository pushing to
-hint: the same ref. If you want to integrate the remote changes, use
-hint: 'git pull' before pushing again.
-hint: See the 'Note about fast-forwards' in 'git push --help' for details.
-
 2026-12-01T21:29:55+01:00 [tiktokcut] ZW-20261204-1: TikTok cut -1.8s ok []
 2026-12-01T21:30:08+01:00 [orchestrator] ZW-20261204-1: pushed to media branch
 2026-12-01T21:30:10+01:00 [publisher] ZW-20261204-1: uploaded (git blob ok (d9a7b12634)) https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-04/ZW-20261204-1.mp4
@@ -131,11 +130,21 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 2026-12-01T21:32:30+01:00 [publisher] ZW-20261204-2: youtube confirmed by Buffer, post 6b0f2ed89c3d00269c6ad88c (scheduled)
 2026-12-01T21:32:30+01:00 [orchestrator] ZW-20261204-3: youtube not attempted (YouTube 2 posts/day limit in Buffer; 04/12 already holds ZW-20261204-1 and -2)
 2026-12-01T21:32:31+01:00 [orchestrator] FATAL To https://github.com/ZooWarsdaily/oowars-pipeline
- ! [rejected]        HEAD -> main (fetch first)
+error: failed to push some refs to 'https://github.com/ZooWarsdaily/oowars-pipeline'
+error: failed to push some refs to 'https://github.com/ZooWarsdaily/oowars-pipeline'
 error: failed to push some refs to 'https://github.com/ZooWarsdaily/oowars-pipeline'
 hint: Updates were rejected because the remote contains work that you do not
 hint: have locally. This is usually caused by another repository pushing to
 hint: the same ref. If you want to integrate the remote changes, use
 hint: 'git pull' before pushing again.
 hint: See the 'Note about fast-forwards' in 'git push --help' for details.
-
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
