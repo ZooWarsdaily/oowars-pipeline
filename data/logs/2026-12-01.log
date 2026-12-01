@@ -130,3 +130,12 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 2026-12-01T21:32:30+01:00 [publisher] ZW-20261204-1: youtube confirmed by Buffer, post 6b0f2ed62fe44edb1dd5fa8c (scheduled)
 2026-12-01T21:32:30+01:00 [publisher] ZW-20261204-2: youtube confirmed by Buffer, post 6b0f2ed89c3d00269c6ad88c (scheduled)
 2026-12-01T21:32:30+01:00 [orchestrator] ZW-20261204-3: youtube not attempted (YouTube 2 posts/day limit in Buffer; 04/12 already holds ZW-20261204-1 and -2)
+2026-12-01T21:32:31+01:00 [orchestrator] FATAL To https://github.com/ZooWarsdaily/oowars-pipeline
+ ! [rejected]        HEAD -> main (fetch first)
+error: failed to push some refs to 'https://github.com/ZooWarsdaily/oowars-pipeline'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+
