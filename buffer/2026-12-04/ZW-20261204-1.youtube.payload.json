@@ -1,0 +1,25 @@
+{
+  "channelId": "6af611d662b70b94b00d5648",
+  "schedulingType": "automatic",
+  "mode": "customScheduled",
+  "dueAt": "2026-12-04T12:30:00+01:00",
+  "text": "Run, dodge and hide above a boiling volcano: who will be the last animal standing against the green pack?\nDid your pick make it to the final duel?\n🏆 Season 1: Panda & Tiger tied at the top (6 wins)\n\n#shorts #zoowars #infection #whowouldwin",
+  "assets": [
+    {
+      "video": {
+        "url": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-04/ZW-20261204-1.mp4",
+        "metadata": {}
+      }
+    }
+  ],
+  "metadata": {
+    "youtube": {
+      "type": "short",
+      "title": "One Touch and You Turn Green!",
+      "categoryId": "24",
+      "madeForKids": false,
+      "privacy": "public",
+      "notifySubscribers": true
+    }
+  }
+}

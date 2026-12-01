@@ -98,3 +98,35 @@
 2026-12-01T21:29:00+01:00 [producer] ZW-20261204-2 already validated
 2026-12-01T21:29:00+01:00 [producer] ZW-20261204-3 already validated
 2026-12-01T21:29:00+01:00 [producer] run 2026-12-04 finished: ZW-20261204-1=validated ZW-20261204-2=validated ZW-20261204-3=validated
+2026-12-01T21:29:13+01:00 [orchestrator] FATAL To https://github.com/ZooWarsdaily/oowars-pipeline
+ ! [rejected]        HEAD -> main (fetch first)
+error: failed to push some refs to 'https://github.com/ZooWarsdaily/oowars-pipeline'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+
+2026-12-01T21:29:55+01:00 [tiktokcut] ZW-20261204-1: TikTok cut -1.8s ok []
+2026-12-01T21:30:08+01:00 [orchestrator] ZW-20261204-1: pushed to media branch
+2026-12-01T21:30:10+01:00 [publisher] ZW-20261204-1: uploaded (git blob ok (d9a7b12634)) https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-04/ZW-20261204-1.mp4
+2026-12-01T21:30:10+01:00 [publisher] ZW-20261204-1: captions written
+2026-12-01T21:30:57+01:00 [tiktokcut] ZW-20261204-2: TikTok cut -1.8s ok []
+2026-12-01T21:31:09+01:00 [orchestrator] ZW-20261204-2: pushed to media branch
+2026-12-01T21:31:10+01:00 [publisher] ZW-20261204-2: uploaded (git blob ok (9501bb27af)) https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-04/ZW-20261204-2.mp4
+2026-12-01T21:31:10+01:00 [publisher] ZW-20261204-2: captions written
+2026-12-01T21:31:31+01:00 [tiktokcut] ZW-20261204-3: TikTok cut -1.8s ok []
+2026-12-01T21:31:39+01:00 [orchestrator] ZW-20261204-3: pushed to media branch
+2026-12-01T21:31:40+01:00 [publisher] ZW-20261204-3: uploaded (git blob ok (8efeaec879)) https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-04/ZW-20261204-3.mp4
+2026-12-01T21:31:40+01:00 [publisher] ZW-20261204-3: captions written
+2026-12-01T21:31:48+01:00 [publisher] ZW-20261204-1: tiktok payload ready (live)
+2026-12-01T21:31:49+01:00 [publisher] ZW-20261204-2: tiktok payload ready (live)
+2026-12-01T21:31:49+01:00 [publisher] ZW-20261204-3: tiktok payload ready (live)
+2026-12-01T21:32:10+01:00 [publisher] ZW-20261204-1: tiktok confirmed by Buffer, post 6b0f2ec12fe44edb1dd5ef35 (scheduled)
+2026-12-01T21:32:10+01:00 [publisher] ZW-20261204-2: tiktok confirmed by Buffer, post 6b0f2ec29c3d00269c6ac55e (scheduled)
+2026-12-01T21:32:10+01:00 [publisher] ZW-20261204-3: tiktok confirmed by Buffer, post 6b0f2ec48addc34233638d4c (scheduled)
+2026-12-01T21:32:11+01:00 [publisher] ZW-20261204-1: youtube payload ready (live)
+2026-12-01T21:32:11+01:00 [publisher] ZW-20261204-2: youtube payload ready (live)
+2026-12-01T21:32:30+01:00 [publisher] ZW-20261204-1: youtube confirmed by Buffer, post 6b0f2ed62fe44edb1dd5fa8c (scheduled)
+2026-12-01T21:32:30+01:00 [publisher] ZW-20261204-2: youtube confirmed by Buffer, post 6b0f2ed89c3d00269c6ad88c (scheduled)
+2026-12-01T21:32:30+01:00 [orchestrator] ZW-20261204-3: youtube not attempted (YouTube 2 posts/day limit in Buffer; 04/12 already holds ZW-20261204-1 and -2)
