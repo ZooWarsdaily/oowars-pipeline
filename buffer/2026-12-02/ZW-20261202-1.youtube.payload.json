@@ -1,0 +1,25 @@
+{
+  "channelId": "6af611d662b70b94b00d5648",
+  "schedulingType": "automatic",
+  "mode": "customScheduled",
+  "dueAt": "2026-12-02T12:30:00+01:00",
+  "text": "A Zoo Wars infection chase in the jungle arena: the pack grows with every catch until only one animal is left clean.\nComment your animal for the next battle!\n🏆 Season 1 leader: Panda (6 wins)\n\n#shorts #zoowars #infection #animalbattle",
+  "assets": [
+    {
+      "video": {
+        "url": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-02/ZW-20261202-1.mp4",
+        "metadata": {}
+      }
+    }
+  ],
+  "metadata": {
+    "youtube": {
+      "type": "short",
+      "title": "Animal Infection – Pick Your Survivor",
+      "categoryId": "24",
+      "madeForKids": false,
+      "privacy": "public",
+      "notifySubscribers": true
+    }
+  }
+}

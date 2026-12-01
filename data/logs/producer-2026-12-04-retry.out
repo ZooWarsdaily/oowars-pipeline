@@ -1,0 +1,28 @@
+2026-12-01T21:16:41+01:00 [producer] ZW-20261204-1: 600 games simulated in 43s, 34 valid with the planned winner
+2026-12-01T21:16:41+01:00 [producer] ZW-20261204-1: best seed 607585275 score 31.75 {"tags":7,"dur":62.33}
+2026-12-01T21:16:41+01:00 [producer] ZW-20261204-1: render starts (seed 607585275, volcano)
+2026-12-01T21:16:45+01:00 [producer] ZW-20261204-1 | seed 607585275 frames 1870
+2026-12-01T21:18:39+01:00 [producer] ZW-20261204-1 | part 1 frame 300 / 935
+2026-12-01T21:18:39+01:00 [producer] ZW-20261204-1 | part 0 frame 300 / 935
+2026-12-01T21:20:29+01:00 [producer] ZW-20261204-1 | part 0 frame 600 / 935
+2026-12-01T21:20:30+01:00 [producer] ZW-20261204-1 | part 1 frame 600 / 935
+2026-12-01T21:22:15+01:00 [producer] ZW-20261204-1 | part 0 frame 900 / 935
+2026-12-01T21:22:23+01:00 [producer] ZW-20261204-1 | part 1 frame 900 / 935
+2026-12-01T21:22:36+01:00 [producer] ZW-20261204-1 | DONE /home/claude/oowars-pipeline/production/2026-12-04/ZW-20261204-1.mp4 in 355 s {"seed":607585275,"theme":"volcano","vt":62.333333333331076,"phase":"win","tags":7,"winner":"bull","order":["bear","lion","panda","gorilla","tiger","fox","wolf"],"kinds":[-1,-1,-1,-1,-1,-1,-1]}
+2026-12-01T21:22:36+01:00 [producer] ZW-20261204-1: rendered in 6 min
+2026-12-01T21:22:48+01:00 [producer] ZW-20261204-1: QC FAILED ["size 101.2 MB"]
+2026-12-01T21:23:33+01:00 [producer] ZW-20261204-1: 600 games simulated in 42s, 32 valid with the planned winner
+2026-12-01T21:23:33+01:00 [producer] ZW-20261204-1: best seed 4225199940 score 30.9 {"tags":7,"dur":55.03}
+2026-12-01T21:23:33+01:00 [producer] ZW-20261204-1: render starts (seed 4225199940, volcano)
+2026-12-01T21:23:36+01:00 [producer] ZW-20261204-1 | seed 4225199940 frames 1651
+2026-12-01T21:25:28+01:00 [producer] ZW-20261204-1 | part 0 frame 300 / 826
+2026-12-01T21:25:32+01:00 [producer] ZW-20261204-1 | part 1 frame 300 / 825
+2026-12-01T21:27:11+01:00 [producer] ZW-20261204-1 | part 0 frame 600 / 826
+2026-12-01T21:27:23+01:00 [producer] ZW-20261204-1 | part 1 frame 600 / 825
+2026-12-01T21:28:50+01:00 [producer] ZW-20261204-1 | DONE /home/claude/oowars-pipeline/production/2026-12-04/ZW-20261204-1.mp4 in 318 s {"seed":4225199940,"theme":"volcano","vt":55.03333333333149,"phase":"win","tags":7,"winner":"bull","order":["wolf","fox","bear","gorilla","tiger","lion","panda"],"kinds":[-1,-1,-1,-1,-1,-1,-1]}
+2026-12-01T21:28:50+01:00 [producer] ZW-20261204-1: rendered in 5 min
+2026-12-01T21:29:00+01:00 [producer] ZW-20261204-1: VALIDATED (55.03s, 90.28 MB)
+2026-12-01T21:29:00+01:00 [producer] ZW-20261204-2 already validated
+2026-12-01T21:29:00+01:00 [producer] ZW-20261204-3 already validated
+2026-12-01T21:29:00+01:00 [producer] run 2026-12-04 finished: ZW-20261204-1=validated ZW-20261204-2=validated ZW-20261204-3=validated
+PRODUCER_RESULT ZW-20261204-1=validated ZW-20261204-2=validated ZW-20261204-3=validated

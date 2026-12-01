@@ -1,0 +1,38 @@
+{
+  "id": "ZW-20261204-3",
+  "game": "Color War",
+  "publishDate": "2026-12-04",
+  "slot": 3,
+  "time": "16:00",
+  "timezone": "Europe/Paris",
+  "seed": 4211278361,
+  "winner": "Crocodile",
+  "highlights": {
+    "eliminations": 5,
+    "finalMargin": null,
+    "videoSeconds": 66.9,
+    "score": 15,
+    "gamesPreviewed": 6
+  },
+  "file": {
+    "name": "ZW-20261204-3.mp4",
+    "at": "2026-12-01T21:15:45+01:00",
+    "ok": true,
+    "problems": [],
+    "duration": 66.87,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "videoCodec": "h264",
+    "audioCodec": "aac",
+    "sizeMB": 15.03,
+    "sha256": "c8e2df828b7e9f600266ce9f058b62db52adb71d484a28d3827cfc4357ac9ccd",
+    "luminance": [
+      95.9,
+      84.2,
+      80.5,
+      75.3,
+      26.3
+    ]
+  }
+}
