@@ -148,3 +148,6 @@ hint: have locally. This is usually caused by another repository pushing to
 hint: the same ref. If you want to integrate the remote changes, use
 hint: 'git pull' before pushing again.
 hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+2026-12-01T21:32:59+01:00 [monitor] check 2026-12-02: À CORRIGER (5/6) {"issues":1,"actions":1}
+2026-12-01T21:33:05+01:00 [orchestrator] monitor 2026-12-02: safe action 'schedule ZW-20261202-1 youtube' not applied (YouTube 2 posts/day limit in Buffer, 02/12 already holds -2 and -3)
+2026-12-01T21:33:07+01:00 [orchestrator] media pruned: ZW-20261201-1, ZW-20261201-2
