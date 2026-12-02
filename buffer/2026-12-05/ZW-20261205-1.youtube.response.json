@@ -1,0 +1,18 @@
+{
+ "id": "6b107ca0365cb24e847f77cf",
+ "status": "scheduled",
+ "channelId": "6af611d662b70b94b00d5648",
+ "channelService": "youtube",
+ "dueAt": "2026-12-05T11:30:00.000Z",
+ "sentAt": null,
+ "error": null,
+ "assets": [
+  {
+   "type": "video",
+   "source": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-05/ZW-20261205-1.mp4",
+   "video": {
+    "durationMs": 60167
+   }
+  }
+ ]
+}

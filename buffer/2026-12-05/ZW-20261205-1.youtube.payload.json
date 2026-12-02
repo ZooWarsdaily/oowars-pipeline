@@ -1,0 +1,25 @@
+{
+  "channelId": "6af611d662b70b94b00d5648",
+  "schedulingType": "automatic",
+  "mode": "customScheduled",
+  "dueAt": "2026-12-05T12:30:00+01:00",
+  "text": "Dance, wait for the stop, grab a cushion over the lava. Seven rounds, one animal left sitting.\nNew Zoo Wars battle every day.\n🏆 Season 1 leader: Tiger (7 wins)\n\n#shorts #zoowars #musicalchairs #satisfying",
+  "assets": [
+    {
+      "video": {
+        "url": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-05/ZW-20261205-1.mp4",
+        "metadata": {}
+      }
+    }
+  ],
+  "metadata": {
+    "youtube": {
+      "type": "short",
+      "title": "When the Music Stops… Animal Musical Chairs",
+      "categoryId": "24",
+      "madeForKids": false,
+      "privacy": "public",
+      "notifySubscribers": true
+    }
+  }
+}

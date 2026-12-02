@@ -1,0 +1,18 @@
+{
+ "id": "6b107c906562679aa6bc768f",
+ "status": "scheduled",
+ "channelId": "6af60dc162b70b94b00d05a1",
+ "channelService": "tiktok",
+ "dueAt": "2026-12-05T15:00:00.000Z",
+ "sentAt": null,
+ "error": null,
+ "assets": [
+  {
+   "type": "video",
+   "source": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-05/ZW-20261205-3-tt.mp4",
+   "video": {
+    "durationMs": 58200
+   }
+  }
+ ]
+}
