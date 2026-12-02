@@ -78,3 +78,6 @@
 2026-12-02T21:16:39+01:00 [publisher] ZW-20261205-1: youtube confirmed by Buffer, post 6b107ca0365cb24e847f77cf (scheduled)
 2026-12-02T21:16:39+01:00 [publisher] ZW-20261205-2: youtube confirmed by Buffer, post 6b107ca16562679aa6bc81eb (scheduled)
 2026-12-02T21:16:39+01:00 [orchestrator] ZW-20261205-3: youtube not attempted (YouTube 2 posts/day limit in Buffer; 05/12 already holds ZW-20261205-1 and -2)
+2026-12-02T21:16:45+01:00 [monitor] check 2026-12-03: À CORRIGER (5/6) {"issues":1,"actions":1}
+2026-12-02T21:16:49+01:00 [orchestrator] monitor 2026-12-03: safe action 'schedule ZW-20261203-3 youtube' not applied (YouTube 2 posts/day limit in Buffer, 03/12 already holds -1 and -2)
+2026-12-02T21:16:52+01:00 [orchestrator] media pruned: ZW-20261202-2, ZW-20261202-3
