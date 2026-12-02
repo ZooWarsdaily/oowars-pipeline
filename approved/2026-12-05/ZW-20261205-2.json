@@ -1,0 +1,38 @@
+{
+  "id": "ZW-20261205-2",
+  "game": "Territory War",
+  "publishDate": "2026-12-05",
+  "slot": 2,
+  "time": "19:00",
+  "timezone": "Europe/Paris",
+  "seed": 2138059512,
+  "winner": "Bear",
+  "highlights": {
+    "eliminations": 5,
+    "finalMargin": null,
+    "videoSeconds": 66.9,
+    "score": 15,
+    "gamesPreviewed": 6
+  },
+  "file": {
+    "name": "ZW-20261205-2.mp4",
+    "at": "2026-12-02T21:09:32+01:00",
+    "ok": true,
+    "problems": [],
+    "duration": 66.9,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "videoCodec": "h264",
+    "audioCodec": "aac",
+    "sizeMB": 16.09,
+    "sha256": "04f906b398f543639f0fad51fd0a7ace595891750baa61f8ddacef97ead85d4d",
+    "luminance": [
+      49.6,
+      88.3,
+      87.6,
+      89,
+      29.1
+    ]
+  }
+}
