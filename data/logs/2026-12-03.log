@@ -91,3 +91,6 @@
 2026-12-03T21:15:20+01:00 [publisher] ZW-20261206-4: tiktok confirmed by Buffer, post 6b11cdd011e26b238c3f0a85 (scheduled)
 2026-12-03T21:15:20+01:00 [orchestrator] ZW-20261206-3: youtube not attempted (YouTube 2 posts/day limit in Buffer; 06/12 already holds ZW-20261206-1 and -2); ZW-20261206-4 youtube not attempted (same limit)
 2026-12-03T21:15:20+01:00 [orchestrator] ZW-20261204-3 / ZW-20261205-3: youtube not attempted (YouTube 2 posts/day limit, 04/12 and 05/12 already hold 2 each)
+2026-12-03T21:15:26+01:00 [monitor] check 2026-12-04: À CORRIGER (5/6) {"issues":1,"actions":1}
+2026-12-03T21:15:30+01:00 [orchestrator] monitor 2026-12-04: safe action 'schedule ZW-20261204-3 youtube' not applied (YouTube 2 posts/day limit in Buffer, 04/12 already holds -1 and -2)
+2026-12-03T21:15:33+01:00 [orchestrator] media pruned: ZW-20261203-1, ZW-20261203-2
