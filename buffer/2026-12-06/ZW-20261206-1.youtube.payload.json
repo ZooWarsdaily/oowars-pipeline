@@ -1,0 +1,25 @@
+{
+  "channelId": "6af611d662b70b94b00d5648",
+  "schedulingType": "automatic",
+  "mode": "customScheduled",
+  "dueAt": "2026-12-06T12:30:00+01:00",
+  "text": "A Zoo Wars infection chase on slippery ice: the pack grows with every catch until only one animal is left clean.\nDid your pick make it to the final duel?\n🏆 Season 1 leader: Tiger (7 wins)\n\n#shorts #zoowars #infection #whowouldwin",
+  "assets": [
+    {
+      "video": {
+        "url": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-06/ZW-20261206-1.mp4",
+        "metadata": {}
+      }
+    }
+  ],
+  "metadata": {
+    "youtube": {
+      "type": "short",
+      "title": "Who Stays Clean the Longest?",
+      "categoryId": "24",
+      "madeForKids": false,
+      "privacy": "public",
+      "notifySubscribers": true
+    }
+  }
+}
