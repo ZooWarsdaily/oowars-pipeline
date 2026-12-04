@@ -80,3 +80,6 @@
 2026-12-04T21:01:33+01:00 [publisher] ZW-20261207-3: tiktok payload ready (live)
 2026-12-04T21:01:41+01:00 [publisher] ZW-20261207-3: tiktok confirmed by Buffer, post 6b131c211925655da3bddd3e (scheduled)
 2026-12-04T21:01:44+01:00 [orchestrator] ZW-20261207-3: youtube not attempted (YouTube 2 posts/day limit in Buffer; 07/12 already holds ZW-20261207-1 and -2)
+2026-12-04T21:01:51+01:00 [monitor] check 2026-12-05: À CORRIGER (5/6) {"issues":1,"actions":1}
+2026-12-04T21:01:58+01:00 [orchestrator] monitor 2026-12-05: safe action 'schedule ZW-20261205-3 youtube' not applied (YouTube 2 posts/day limit in Buffer, 05/12 already holds -1 and -2)
+2026-12-04T21:02:01+01:00 [orchestrator] media pruned: ZW-20261204-1, ZW-20261204-2
