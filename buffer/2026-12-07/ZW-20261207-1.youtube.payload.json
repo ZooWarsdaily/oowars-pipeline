@@ -1,0 +1,25 @@
+{
+  "channelId": "6af611d662b70b94b00d5648",
+  "schedulingType": "automatic",
+  "mode": "customScheduled",
+  "dueAt": "2026-12-07T12:30:00+01:00",
+  "text": "Eight animals dance around the cushions deep in the jungle. When the music stops, the one left standing is out.\nNew Zoo Wars battle every day.\n🏆 Season 1 leader: Tiger (7 wins)\n\n#shorts #zoowars #musicalchairs #simulation",
+  "assets": [
+    {
+      "video": {
+        "url": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-07/ZW-20261207-1.mp4",
+        "metadata": {}
+      }
+    }
+  ],
+  "metadata": {
+    "youtube": {
+      "type": "short",
+      "title": "Animal Musical Chairs – Who Gets Left Standing?",
+      "categoryId": "24",
+      "madeForKids": false,
+      "privacy": "public",
+      "notifySubscribers": true
+    }
+  }
+}
