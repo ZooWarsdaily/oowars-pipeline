@@ -1,0 +1,38 @@
+{
+  "id": "ZW-20261207-3",
+  "game": "Color War",
+  "publishDate": "2026-12-07",
+  "slot": 3,
+  "time": "16:00",
+  "timezone": "Europe/Paris",
+  "seed": 170852621,
+  "winner": "Gorilla",
+  "highlights": {
+    "eliminations": 5,
+    "finalMargin": null,
+    "videoSeconds": 66.9,
+    "score": 15,
+    "gamesPreviewed": 6
+  },
+  "file": {
+    "name": "ZW-20261207-3.mp4",
+    "at": "2026-12-04T20:58:10+01:00",
+    "ok": true,
+    "problems": [],
+    "duration": 66.9,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "videoCodec": "h264",
+    "audioCodec": "aac",
+    "sizeMB": 14.35,
+    "sha256": "abe6c0cde9b87787ef99567049b3950ccd0031ad76d6b30c1bf15f3eb99a861e",
+    "luminance": [
+      95.8,
+      89.1,
+      86.1,
+      80.4,
+      26.6
+    ]
+  }
+}
