@@ -1,0 +1,57 @@
+2026-12-05T20:46:10+01:00 [orchestrator] plan: D+1 2026-12-06 NOT complete | D+2 2026-12-07 NOT complete | D+3 2026-12-08 not complete -> produce 2026-12-06, 2026-12-07, 2026-12-08
+2026-12-05T20:46:38+01:00 [producer] ZW-20261206-1 already scheduled
+2026-12-05T20:46:38+01:00 [producer] ZW-20261206-2 already scheduled
+2026-12-05T20:46:38+01:00 [producer] ZW-20261206-3 already uploaded
+2026-12-05T20:46:38+01:00 [producer] ZW-20261206-4 already uploaded
+2026-12-05T20:46:38+01:00 [producer] run 2026-12-06 finished: ZW-20261206-1=scheduled ZW-20261206-2=scheduled ZW-20261206-3=uploaded ZW-20261206-4=uploaded
+2026-12-05T20:46:38+01:00 [producer] ZW-20261207-1 already scheduled
+2026-12-05T20:46:38+01:00 [producer] ZW-20261207-2 already scheduled
+2026-12-05T20:46:38+01:00 [producer] ZW-20261207-3 already uploaded
+2026-12-05T20:46:38+01:00 [producer] run 2026-12-07 finished: ZW-20261207-1=scheduled ZW-20261207-2=scheduled ZW-20261207-3=uploaded
+2026-12-05T20:46:41+01:00 [producer] planned ZW-20261208-1 {"slot":"12:30","game":"infection-3d","theme":"space","winner":"random draw"}
+2026-12-05T20:46:41+01:00 [producer] planned ZW-20261208-2 {"slot":"19:00","game":"terr"}
+2026-12-05T20:46:41+01:00 [producer] planned ZW-20261208-3 {"slot":"16:00","game":"hot"}
+2026-12-05T20:47:27+01:00 [producer] ZW-20261208-1: 600 games simulated in 43s, 30 valid with the planned winner
+2026-12-05T20:47:27+01:00 [producer] ZW-20261208-1: best seed 1652212161 score 28.36 {"tags":7,"dur":59.35}
+2026-12-05T20:47:27+01:00 [producer] ZW-20261208-1: render starts (seed 1652212161, space)
+2026-12-05T20:47:31+01:00 [producer] ZW-20261208-1 | seed 1652212161 frames 1781
+2026-12-05T20:50:05+01:00 [producer] ZW-20261208-1 | part 0 frame 300 / 891
+2026-12-05T20:50:09+01:00 [producer] ZW-20261208-1 | part 1 frame 300 / 890
+2026-12-05T20:51:39+01:00 [analytics] snapshot: 136 posts with metrics stored
+2026-12-05T20:51:57+01:00 [publisher] ZW-20261205-1: tiktok published
+2026-12-05T20:51:57+01:00 [publisher] ZW-20261205-1: youtube published
+2026-12-05T20:51:57+01:00 [publisher] ZW-20261205-2: tiktok published
+2026-12-05T20:51:57+01:00 [publisher] ZW-20261205-2: youtube published
+2026-12-05T20:51:57+01:00 [publisher] ZW-20261205-3: tiktok published
+2026-12-05T20:52:38+01:00 [producer] ZW-20261208-1 | part 1 frame 600 / 890
+2026-12-05T20:52:50+01:00 [producer] ZW-20261208-1 | part 0 frame 600 / 891
+2026-12-05T20:55:08+01:00 [producer] ZW-20261208-1 | DONE /home/claude/oowars-pipeline/production/2026-12-08/ZW-20261208-1.mp4 in 460 s {"seed":1652212161,"theme":"space","vt":59.36666666666458,"phase":"win","tags":7,"winner":"fox","order":["tiger","wolf","bear","panda","bull","lion","gorilla"],"kinds":[-1,-1,-1,-1,-1,-1,-1]}
+2026-12-05T20:55:08+01:00 [producer] ZW-20261208-1: rendered in 8 min
+2026-12-05T20:55:18+01:00 [producer] ZW-20261208-1: VALIDATED (59.37s, 89.29 MB)
+2026-12-05T20:56:36+01:00 [producer] ZW-20261208-2: 6 terr games previewed in 78s
+2026-12-05T20:56:36+01:00 [producer] ZW-20261208-2: best seed 3017035987 score 15
+2026-12-05T20:56:36+01:00 [producer] ZW-20261208-2: render starts (seed 3017035987, terr)
+2026-12-05T20:56:46+01:00 [producer] ZW-20261208-2 | frame 300
+2026-12-05T20:56:56+01:00 [producer] ZW-20261208-2 | frame 600
+2026-12-05T20:57:07+01:00 [producer] ZW-20261208-2 | frame 900
+2026-12-05T20:57:17+01:00 [producer] ZW-20261208-2 | frame 1200
+2026-12-05T20:57:28+01:00 [producer] ZW-20261208-2 | frame 1500
+2026-12-05T20:57:39+01:00 [producer] ZW-20261208-2 | frame 1800
+2026-12-05T20:57:51+01:00 [producer] ZW-20261208-2 | DONE /home/claude/oowars-pipeline/production/2026-12-08/ZW-20261208-2.mp4 in 75 s {"game":"terr","seed":3017035987,"frames":2006,"seconds":66.86666666666666,"winner":"Shark","out":5,"gameT":60.02222222222586,"finalMargin":null}
+2026-12-05T20:57:55+01:00 [producer] ZW-20261208-2: 2D audio normalised to -14 LUFS
+2026-12-05T20:57:55+01:00 [producer] ZW-20261208-2: rendered in 1 min
+2026-12-05T20:58:00+01:00 [producer] ZW-20261208-2: VALIDATED (66.9s, 15.83 MB)
+2026-12-05T20:59:05+01:00 [producer] ZW-20261208-3: 6 hot games previewed in 65s
+2026-12-05T20:59:05+01:00 [producer] ZW-20261208-3: best seed 627581311 score 15
+2026-12-05T20:59:05+01:00 [producer] ZW-20261208-3: render starts (seed 627581311, hot)
+2026-12-05T20:59:16+01:00 [producer] ZW-20261208-3 | frame 300
+2026-12-05T20:59:24+01:00 [producer] ZW-20261208-3 | frame 600
+2026-12-05T20:59:33+01:00 [producer] ZW-20261208-3 | frame 900
+2026-12-05T20:59:42+01:00 [producer] ZW-20261208-3 | frame 1200
+2026-12-05T20:59:50+01:00 [producer] ZW-20261208-3 | frame 1500
+2026-12-05T20:59:57+01:00 [producer] ZW-20261208-3 | frame 1800
+2026-12-05T21:00:04+01:00 [producer] ZW-20261208-3 | DONE /home/claude/oowars-pipeline/production/2026-12-08/ZW-20261208-3.mp4 in 58 s {"game":"hot","seed":627581311,"frames":1858,"seconds":61.93333333333333,"winner":"Rhino","out":5,"gameT":55.08888888889175,"finalMargin":null}
+2026-12-05T21:00:07+01:00 [producer] ZW-20261208-3: 2D audio normalised to -14 LUFS
+2026-12-05T21:00:07+01:00 [producer] ZW-20261208-3: rendered in 1 min
+2026-12-05T21:00:12+01:00 [producer] ZW-20261208-3: VALIDATED (62s, 15.41 MB)
+2026-12-05T21:00:12+01:00 [producer] run 2026-12-08 finished: ZW-20261208-1=validated ZW-20261208-2=validated ZW-20261208-3=validated

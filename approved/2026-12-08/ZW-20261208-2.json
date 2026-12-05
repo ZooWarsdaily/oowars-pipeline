@@ -1,0 +1,38 @@
+{
+  "id": "ZW-20261208-2",
+  "game": "Territory War",
+  "publishDate": "2026-12-08",
+  "slot": 2,
+  "time": "19:00",
+  "timezone": "Europe/Paris",
+  "seed": 3017035987,
+  "winner": "Shark",
+  "highlights": {
+    "eliminations": 5,
+    "finalMargin": null,
+    "videoSeconds": 66.9,
+    "score": 15,
+    "gamesPreviewed": 6
+  },
+  "file": {
+    "name": "ZW-20261208-2.mp4",
+    "at": "2026-12-05T20:58:00+01:00",
+    "ok": true,
+    "problems": [],
+    "duration": 66.9,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "videoCodec": "h264",
+    "audioCodec": "aac",
+    "sizeMB": 15.83,
+    "sha256": "596e520138a6087e65c8d06d5f83be775ca4a762fe46832909b7c187807dc322",
+    "luminance": [
+      52.4,
+      76,
+      85.6,
+      92.9,
+      30.3
+    ]
+  }
+}

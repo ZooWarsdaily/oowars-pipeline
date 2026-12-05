@@ -1,0 +1,169 @@
+{
+ "edges": [
+  {
+   "node": {
+    "id": "6b107ca16562679aa6bc81eb",
+    "status": "sent",
+    "channelId": "6af611d662b70b94b00d5648",
+    "channelService": "youtube",
+    "dueAt": "2026-12-05T18:00:00.000Z",
+    "sentAt": "2026-12-05T18:03:30.263Z",
+    "error": null
+   }
+  },
+  {
+   "node": {
+    "id": "6b107ca0365cb24e847f77cf",
+    "status": "sent",
+    "channelId": "6af611d662b70b94b00d5648",
+    "channelService": "youtube",
+    "dueAt": "2026-12-05T11:30:00.000Z",
+    "sentAt": "2026-12-05T11:30:55.041Z",
+    "error": null
+   }
+  },
+  {
+   "node": {
+    "id": "6b107c906562679aa6bc768f",
+    "status": "sent",
+    "channelId": "6af60dc162b70b94b00d05a1",
+    "channelService": "tiktok",
+    "dueAt": "2026-12-05T15:00:00.000Z",
+    "sentAt": "2026-12-05T15:05:54.778Z",
+    "error": null
+   }
+  },
+  {
+   "node": {
+    "id": "6b107c8e163497a811d83bad",
+    "status": "sent",
+    "channelId": "6af60dc162b70b94b00d05a1",
+    "channelService": "tiktok",
+    "dueAt": "2026-12-05T18:00:00.000Z",
+    "sentAt": "2026-12-05T18:05:45.438Z",
+    "error": null
+   }
+  },
+  {
+   "node": {
+    "id": "6b107c8c163497a811d83ac9",
+    "status": "sent",
+    "channelId": "6af60dc162b70b94b00d05a1",
+    "channelService": "tiktok",
+    "dueAt": "2026-12-05T11:30:00.000Z",
+    "sentAt": "2026-12-05T11:32:57.984Z",
+    "error": null
+   }
+  },
+  {
+   "node": {
+    "id": "6b0f2ed89c3d00269c6ad88c",
+    "status": "sent",
+    "channelId": "6af611d662b70b94b00d5648",
+    "channelService": "youtube",
+    "dueAt": "2026-12-04T18:00:00.000Z",
+    "sentAt": "2026-12-04T18:05:28.077Z",
+    "error": null
+   }
+  },
+  {
+   "node": {
+    "id": "6b0f2ed62fe44edb1dd5fa8c",
+    "status": "sent",
+    "channelId": "6af611d662b70b94b00d5648",
+    "channelService": "youtube",
+    "dueAt": "2026-12-04T11:30:00.000Z",
+    "sentAt": "2026-12-04T11:30:56.118Z",
+    "error": null
+   }
+  },
+  {
+   "node": {
+    "id": "6b0f2ec48addc34233638d4c",
+    "status": "sent",
+    "channelId": "6af60dc162b70b94b00d05a1",
+    "channelService": "tiktok",
+    "dueAt": "2026-12-04T15:00:00.000Z",
+    "sentAt": "2026-12-04T15:07:01.004Z",
+    "error": null
+   }
+  },
+  {
+   "node": {
+    "id": "6b0f2ec29c3d00269c6ac55e",
+    "status": "sent",
+    "channelId": "6af60dc162b70b94b00d05a1",
+    "channelService": "tiktok",
+    "dueAt": "2026-12-04T18:00:00.000Z",
+    "sentAt": "2026-12-04T18:07:28.615Z",
+    "error": null
+   }
+  },
+  {
+   "node": {
+    "id": "6b0f2ec12fe44edb1dd5ef35",
+    "status": "sent",
+    "channelId": "6af60dc162b70b94b00d05a1",
+    "channelService": "tiktok",
+    "dueAt": "2026-12-04T11:30:00.000Z",
+    "sentAt": "2026-12-04T11:33:17.736Z",
+    "error": null
+   }
+  },
+  {
+   "node": {
+    "id": "6b0de37699f1e23e934fa1d3",
+    "status": "sent",
+    "channelId": "6af60dc162b70b94b00d05a1",
+    "channelService": "tiktok",
+    "dueAt": "2026-12-03T15:00:00.000Z",
+    "sentAt": "2026-12-03T15:07:28.994Z",
+    "error": null
+   }
+  },
+  {
+   "node": {
+    "id": "6b0de3591f820732422a3526",
+    "status": "sent",
+    "channelId": "6af611d662b70b94b00d5648",
+    "channelService": "youtube",
+    "dueAt": "2026-12-03T18:00:00.000Z",
+    "sentAt": "2026-12-03T18:04:52.063Z",
+    "error": null
+   }
+  },
+  {
+   "node": {
+    "id": "6b0de34155997774a9a21b8c",
+    "status": "sent",
+    "channelId": "6af60dc162b70b94b00d05a1",
+    "channelService": "tiktok",
+    "dueAt": "2026-12-03T18:00:00.000Z",
+    "sentAt": "2026-12-03T18:07:35.106Z",
+    "error": null
+   }
+  },
+  {
+   "node": {
+    "id": "6b0de328484a0c306af228bb",
+    "status": "sent",
+    "channelId": "6af611d662b70b94b00d5648",
+    "channelService": "youtube",
+    "dueAt": "2026-12-03T11:30:00.000Z",
+    "sentAt": "2026-12-03T11:30:54.847Z",
+    "error": null
+   }
+  },
+  {
+   "node": {
+    "id": "6b0de312265e22b06cb989c5",
+    "status": "sent",
+    "channelId": "6af60dc162b70b94b00d05a1",
+    "channelService": "tiktok",
+    "dueAt": "2026-12-03T11:30:00.000Z",
+    "sentAt": "2026-12-03T11:33:05.200Z",
+    "error": null
+   }
+  }
+ ]
+}

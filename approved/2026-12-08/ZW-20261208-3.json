@@ -1,0 +1,38 @@
+{
+  "id": "ZW-20261208-3",
+  "game": "Hot Potato 2D",
+  "publishDate": "2026-12-08",
+  "slot": 3,
+  "time": "16:00",
+  "timezone": "Europe/Paris",
+  "seed": 627581311,
+  "winner": "Rhino",
+  "highlights": {
+    "eliminations": 5,
+    "finalMargin": null,
+    "videoSeconds": 61.9,
+    "score": 15,
+    "gamesPreviewed": 6
+  },
+  "file": {
+    "name": "ZW-20261208-3.mp4",
+    "at": "2026-12-05T21:00:12+01:00",
+    "ok": true,
+    "problems": [],
+    "duration": 62,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "videoCodec": "h264",
+    "audioCodec": "aac",
+    "sizeMB": 15.41,
+    "sha256": "e90dbf0922e53408495475584427bebc6872a97abe78cbab6e9a90152a2d9a1e",
+    "luminance": [
+      34.5,
+      37.6,
+      39.3,
+      41.8,
+      19.8
+    ]
+  }
+}
