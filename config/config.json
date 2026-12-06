@@ -24,6 +24,7 @@
         "id": "6af611d662b70b94b00d5648",
         "name": "Zoo Wars",
         "categoryId": "24",
+        "categoryIdTest": {"experiment": "T5-youtube-categorie-gaming", "from": "2026-12-18", "to": "2026-12-31", "categoryId": "20", "_help": "test T5 valide le 06/12/2026 : categorie Jeux video (20) au lieu de Divertissement (24) pour les Shorts dates du 18 au 31/12. Supprimer cette cle pour annuler."},
         "madeForKids": false,
         "privacy": "public"
       }
@@ -58,6 +59,7 @@
       "jungle",
       "space"
     ],
+    "themesTest": {"experiment": "T7-sans-decor-espace", "from": "2027-01-01", "to": "2027-01-14", "themes": ["volcano", "ice", "jungle"], "_help": "test T7 valide le 06/12/2026 : pas de decor espace pour les videos 3D du 01 au 14/01/2027. Supprimer cette cle pour annuler."},
     "arena2d": {
       "rotation": [
         "terr",
@@ -202,6 +204,13 @@
       "#simulation",
       "#satisfying"
     ],
+    "tiktokHookTest": {
+      "experiment": "T6-tiktok-accroche-choix-immediat",
+      "from": "2026-12-18",
+      "to": "2026-12-24",
+      "hooks": ["Pick your animal NOW 👇 only one survives", "Choose your fighter before it starts 👇", "Quick, pick one animal 👇 last one standing wins", "Lock in your pick 👇 then watch till the end", "Your animal? Comment it NOW 👇", "Pick fast 👇 who survives this one?", "Choose now, no switching later 👇", "One animal wins. Pick yours NOW 👇"],
+      "_help": "test T6 valide le 06/12/2026 : pour les videos du 18 au 24/12, la premiere ligne de la legende TikTok est remplacee par une accroche qui fait choisir son animal tout de suite (tous les jeux sauf Classement). YouTube inchange. Supprimer cette cle pour annuler."
+    },
     "tiktokHashtagCount": 5,
     "youtubeHashtagCount": 3,
     "youtubeTitleTest": {

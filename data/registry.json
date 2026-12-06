@@ -13667,7 +13667,7 @@
       "slot": 3,
       "time": "16:00",
       "game": "arena2d",
-      "status": "uploaded",
+      "status": "scheduled",
       "plan": {
         "winner": null,
         "theme": "terr"
@@ -13682,6 +13682,17 @@
           "bufferPostId": "6b11cdbeec832d74e310189a",
           "bufferStatus": "scheduled",
           "recordedAt": "2026-12-03T21:14:59+01:00",
+          "simulated": false
+        },
+        "youtube": {
+          "status": "scheduled",
+          "dueAt": "2026-12-06T15:00:00.000Z",
+          "payload": "buffer/2026-12-06/ZW-20261206-3.youtube.payload.json",
+          "mode": "live",
+          "at": "2026-12-06T12:18:20+01:00",
+          "bufferPostId": "6b15448a1835e1e9e9421b2f",
+          "bufferStatus": "scheduled",
+          "recordedAt": "2026-12-06T12:18:39+01:00",
           "simulated": false
         }
       },
@@ -13707,6 +13718,12 @@
           "from": "validated",
           "to": "uploaded",
           "note": "git blob ok (ba2bf06766)"
+        },
+        {
+          "at": "2026-12-06T12:18:39+01:00",
+          "from": "uploaded",
+          "to": "scheduled",
+          "note": "tiktok 6b11cdbeec832d74e310189a / youtube 6b15448a1835e1e9e9421b2f"
         }
       ],
       "selection": {
@@ -13820,6 +13837,13 @@
           "bufferStatus": "scheduled",
           "recordedAt": "2026-12-03T21:15:20+01:00",
           "simulated": false
+        },
+        "youtube": {
+          "status": "prepared",
+          "dueAt": "2026-12-06T18:00:00+01:00",
+          "payload": "buffer/2026-12-06/ZW-20261206-4.youtube.payload.json",
+          "mode": "live",
+          "at": "2026-12-06T12:18:20+01:00"
         }
       },
       "history": [
@@ -14259,7 +14283,7 @@
       "slot": 3,
       "time": "16:00",
       "game": "arena2d",
-      "status": "uploaded",
+      "status": "scheduled",
       "plan": {
         "winner": null,
         "theme": "color"
@@ -14274,6 +14298,17 @@
           "bufferPostId": "6b131c211925655da3bddd3e",
           "bufferStatus": "scheduled",
           "recordedAt": "2026-12-04T21:01:41+01:00",
+          "simulated": false
+        },
+        "youtube": {
+          "status": "scheduled",
+          "dueAt": "2026-12-07T15:00:00.000Z",
+          "payload": "buffer/2026-12-07/ZW-20261207-3.youtube.payload.json",
+          "mode": "live",
+          "at": "2026-12-06T12:18:20+01:00",
+          "bufferPostId": "6b15449d6f7991d6c53c281f",
+          "bufferStatus": "scheduled",
+          "recordedAt": "2026-12-06T12:19:00+01:00",
           "simulated": false
         }
       },
@@ -14299,6 +14334,12 @@
           "from": "validated",
           "to": "uploaded",
           "note": "git blob ok (ca63888db0)"
+        },
+        {
+          "at": "2026-12-06T12:19:00+01:00",
+          "from": "uploaded",
+          "to": "scheduled",
+          "note": "tiktok 6b131c211925655da3bddd3e / youtube 6b15449d6f7991d6c53c281f"
         }
       ],
       "selection": {
@@ -14749,7 +14790,7 @@
       "slot": 3,
       "time": "16:00",
       "game": "arena2d",
-      "status": "uploaded",
+      "status": "scheduled",
       "plan": {
         "winner": null,
         "theme": "hot"
@@ -14764,6 +14805,17 @@
           "bufferPostId": "6b146e741c202fc1dc1c61d0",
           "bufferStatus": "scheduled",
           "recordedAt": "2026-12-05T21:05:15+01:00",
+          "simulated": false
+        },
+        "youtube": {
+          "status": "scheduled",
+          "dueAt": "2026-12-08T15:00:00.000Z",
+          "payload": "buffer/2026-12-08/ZW-20261208-3.youtube.payload.json",
+          "mode": "live",
+          "at": "2026-12-06T12:18:20+01:00",
+          "bufferPostId": "6b15449eb4760ec00e71acd6",
+          "bufferStatus": "scheduled",
+          "recordedAt": "2026-12-06T12:19:00+01:00",
           "simulated": false
         }
       },
@@ -14789,6 +14841,12 @@
           "from": "validated",
           "to": "uploaded",
           "note": "git blob ok (630e42f514)"
+        },
+        {
+          "at": "2026-12-06T12:19:00+01:00",
+          "from": "uploaded",
+          "to": "scheduled",
+          "note": "tiktok 6b146e741c202fc1dc1c61d0 / youtube 6b15449eb4760ec00e71acd6"
         }
       ],
       "selection": {
@@ -14973,5 +15031,5 @@
     "2t|Animal Hot Potato – Run From the Bomb",
     "yte|Comment your animal for the next battle!"
   ],
-  "updatedAt": "2026-12-05T21:05:26+01:00"
+  "updatedAt": "2026-12-06T12:19:00+01:00"
 }

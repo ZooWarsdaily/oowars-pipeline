@@ -1,2 +1,10 @@
 2026-12-06T11:33:44+01:00 [analytics] snapshot: 136 posts with metrics stored
 2026-12-06T11:33:44+01:00 [analytics] dataset 2026-11-29..2026-12-05: 34 posts this week, 136 in history
+2026-12-06T12:18:20+01:00 [publisher] ZW-20261206-3: youtube payload ready (live)
+2026-12-06T12:18:20+01:00 [publisher] ZW-20261206-4: youtube payload ready (live)
+2026-12-06T12:18:20+01:00 [publisher] ZW-20261207-3: youtube payload ready (live)
+2026-12-06T12:18:20+01:00 [publisher] ZW-20261208-3: youtube payload ready (live)
+2026-12-06T12:18:39+01:00 [publisher] ZW-20261206-3: youtube confirmed by Buffer, post 6b15448a1835e1e9e9421b2f (scheduled)
+2026-12-06T12:19:00+01:00 [publisher] ZW-20261207-3: youtube confirmed by Buffer, post 6b15449d6f7991d6c53c281f (scheduled)
+2026-12-06T12:19:00+01:00 [publisher] ZW-20261208-3: youtube confirmed by Buffer, post 6b15449eb4760ec00e71acd6 (scheduled)
+2026-12-06T12:19:00+01:00 [orchestrator] YouTube limit now 3 posts/day after channel verification (owner, 06/12): ZW-20261206-3, ZW-20261207-3, ZW-20261208-3 youtube scheduled; ZW-20261206-4 (standings, 4th of the day) refused by Buffer 'max 3 per day'

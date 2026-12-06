@@ -67,7 +67,9 @@ function plan(date) {
       const winner = cfg.production.naturalWinners ? drawWinner(game) : cfg.production.animals.filter(a => !sameDay.some(v => v.plan.winner === a) && !lastWinners.includes(a)).sort((a, b) => wc[a] - wc[b] || Math.random() - .5)[0]
         || cfg.production.animals.sort((a, b) => wc[a] - wc[b])[0];
       // natural winners (owner's choice, 13/11/2026): the simulation decides who wins, the best game is kept whoever wins
-      const theme = cfg.production.themes.filter(t => !sameDay.some(v => v.plan.theme === t)).sort((a, b) => tc[a] - tc[b] || Math.random() - .5)[0];
+      // test T7 (validated by the owner on 06/12/2026): production.themesTest = { experiment, from, to, themes } replaces the decor list for videos dated in [from, to]
+      const tT = cfg.production.themesTest, themes = tT && tT.themes && date >= tT.from && date <= tT.to ? tT.themes : cfg.production.themes;
+      const theme = themes.filter(t => !sameDay.some(v => v.plan.theme === t)).sort((a, b) => tc[a] - tc[b] || Math.random() - .5)[0];
       reg.videos[id] = { id, date, slot: s, time: sl.time, game, status: 'planned', plan: { winner, theme, roster: cfg.production.animals.slice() }, posts: {}, history: [{ at: L.nowParisISO(), to: 'planned' }] };
       L.log(AG, `planned ${id}`, { slot: sl.time, game, theme, winner: cfg.production.naturalWinners ? 'random draw' : winner });
     }

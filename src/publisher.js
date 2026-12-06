@@ -18,6 +18,10 @@ const AG = 'publisher', cfg = L.config();
 const CHANNELS = ['tiktok', 'youtube'];
 const HEX24 = /^[a-f\d]{24}$/;
 
+// test T5 (validated by the owner on 06/12/2026): buffer.channels.youtube.categoryIdTest = { experiment, from, to, categoryId }
+// replaces the YouTube category for videos dated in [from, to]; outside the window the normal categoryId is used.
+function ytCategory(chan, date) { const t = chan.categoryIdTest; return t && t.categoryId && date && date >= t.from && date <= t.to ? t.categoryId : chan.categoryId; }
+
 function bufDir(date) { const d = path.join(L.P.buffer, date); fs.mkdirSync(d, { recursive: true }); return d; }
 function arg(name) { const i = process.argv.indexOf(name); return i > 0 ? process.argv[i + 1] : null; }
 // Buffer tool results may be wrapped ({result:…}, [{…}], or text with JSON inside): extract the post objects
@@ -120,7 +124,7 @@ function payload(id, ch) {
     channelId: chan.id, schedulingType: 'automatic', mode: 'customScheduled', dueAt, text: c.text,
     assets: [{ video: { url: ch === 'tiktok' && v.publicUrlTiktok && v.tiktokCut && v.tiktokCut.qc && v.tiktokCut.qc.ok ? v.publicUrlTiktok : v.publicUrl, metadata: ch === 'tiktok' ? { thumbnailOffset: 3000 } : {} } }],
     metadata: ch === 'youtube'
-      ? { youtube: { type: 'short', title: c.title, categoryId: chan.categoryId, madeForKids: chan.madeForKids, privacy: chan.privacy, notifySubscribers: true } }
+      ? { youtube: { type: 'short', title: c.title, categoryId: ytCategory(chan, v.date), madeForKids: chan.madeForKids, privacy: chan.privacy, notifySubscribers: true } }
       : {},
   };
   if (cfg.mode === 'draft') { req.saveToDraft = true; delete req.mode; delete req.dueAt; }

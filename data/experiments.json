@@ -56,6 +56,45 @@
       "seuil": "on garde si la mediane 48 h YouTube a 19:00 atteint 1 000 vues (+10 %) sur au moins 6 Shorts, sans baisse des vues TikTok a 19:00 ; sinon on remet hot-potato-3d a 19:00",
       "effet_classement": "le classement de la saison ne repose plus que sur Musical Chairs 3D et Infection 3D (1 video 3D par jour au lieu de 2)",
       "statut": "en_cours"
+    },
+    {
+      "id": "T5-youtube-categorie-gaming",
+      "plateforme": "youtube",
+      "valide_le": "2026-12-06",
+      "debut": "2026-12-18",
+      "fin_prevue": "2026-12-31",
+      "hypothese": "en categorie Jeux video, les Shorts sont montres a un public de simulations et gagnent du flux Shorts (piste faible, cout nul)",
+      "changement": "config.buffer.channels.youtube.categoryIdTest = {from 2026-12-18, to 2026-12-31, categoryId 20} (src/publisher.js ytCategory) : Shorts dates du 18 au 31/12 en categorie 20 au lieu de 24 ; TikTok inchange",
+      "indicateur": "mediane des vues a 48 h des Shorts YouTube, part 'ont continue de regarder' (Studio)",
+      "reference": "semaine du 29/11 au 05/12 : mediane 48 h 938 vues (n = 9)",
+      "seuil": "on garde si la mediane a 48 h depasse 1 125 vues (+20 %) sur au moins 10 Shorts ; sinon retour a 24",
+      "statut": "planifie"
+    },
+    {
+      "id": "T6-tiktok-accroche-choix-immediat",
+      "plateforme": "tiktok",
+      "valide_le": "2026-12-06",
+      "debut": "2026-12-18",
+      "fin_prevue": "2026-12-24",
+      "hypothese": "20 videos sur 21 decrochent a 0:01 ; une premiere ligne qui fait choisir son animal tout de suite retient au-dela",
+      "changement": "config.captions.tiktokHookTest (src/captions.js hookTest) : pour les videos du 18 au 24/12, premiere ligne de la legende TikTok remplacee par une accroche 'Pick your animal NOW 👇...' (tous les jeux sauf Classement) ; YouTube, jeux et coupe inchanges",
+      "indicateur": "visionnage moyen median et vues a 48 h medianes TikTok (Buffer), part regardee en entier (Studio)",
+      "reference": "semaine du 29/11 au 05/12 : visionnage moyen median 6,1 s (n = 21), mediane 48 h 219 vues (n = 15)",
+      "seuil": "on garde si le visionnage moyen median depasse 7,5 s ou si la mediane a 48 h depasse 260 vues, sur au moins 15 videos",
+      "mesure": "registre : captions.tiktok.hookVariant = 'test'",
+      "statut": "planifie"
+    },
+    {
+      "id": "T7-sans-decor-espace",
+      "plateforme": "tiktok+youtube",
+      "valide_le": "2026-12-06",
+      "debut": "2027-01-01",
+      "fin_prevue": "2027-01-14",
+      "hypothese": "le decor espace fait moins de vues YouTube 3 semaines de suite (862 contre 940-1 061, n = 7) et les 2 Shorts bloques du 01/12 et 04/12 etaient en espace",
+      "changement": "config.production.themesTest = {from 2027-01-01, to 2027-01-14, themes [volcano, ice, jungle]} (src/producer.js) : pas de decor espace pour les videos 3D de ces dates",
+      "indicateur": "mediane des vues a 48 h des Shorts 3D YouTube, nombre de Shorts sous 100 vues",
+      "seuil": "on garde si la mediane progresse de plus de 15 % par rapport aux 14 jours precedents, sur au moins 12 Shorts 3D, sans Short bloque ; sinon on remet l'espace",
+      "statut": "planifie"
     }
   ],
   "_help": "tests valides par le proprietaire : {id, debut, fin_prevue, changement, indicateur, seuil, statut}"

@@ -134,7 +134,23 @@ function titleTest(video, cfg, used, out) {
   out.youtube.title = title.slice(0, 100); out.signatures = (out.signatures || []).concat('emt|' + title);
   return out;
 }
-function make(video, cfg, used) { return titleTest(video, cfg, used, make0(video, cfg, used)); }
+// test T6 (validated by the owner on 06/12/2026): config.captions.tiktokHookTest = { experiment, from, to, hooks: [...] }.
+// For videos dated in [from, to] (all games except the standings video), the first line of the TikTok caption is replaced
+// by a hook that asks the viewer to pick an animal right away. YouTube is unchanged.
+function hookTest(video, cfg, used, out) {
+  const t = cfg.captions && cfg.captions.tiktokHookTest;
+  if (!t || !(t.hooks || []).length || !video.date || video.date < t.from || video.date > t.to || video.game === 'standings' || !out.tiktok) return out;
+  const recent = new Set((used || []).slice(-30)), rnd = rng((video.selection ? video.selection.seed : Date.now()) + 11);
+  let h = pick(t.hooks, rnd); for (let i = 0; i < 200 && recent.has('tth2|' + h); i++) h = pick(t.hooks, rnd);
+  const w = video.plan && (video.plan.winner || (video.selection && video.selection.metrics && video.selection.metrics.winner));
+  if (w && new RegExp('\\b' + w + '\\b', 'i').test(h)) throw new Error('caption reveals the winner');
+  const k = out.tiktok.text.indexOf('\n');
+  out.tiktok.text = h + (k >= 0 ? out.tiktok.text.slice(k) : '');
+  out.tiktok.hookVariant = 'test'; out.tiktok.experiment = t.experiment || null;
+  out.signatures = (out.signatures || []).concat('tth2|' + h);
+  return out;
+}
+function make(video, cfg, used) { return hookTest(video, cfg, used, titleTest(video, cfg, used, make0(video, cfg, used))); }
 function make0(video, cfg, used) {
   if (video.game === 'standings') return makeStandings(video, cfg);
   if (video.game === 'arena2d') return make2d(video, cfg, used, rng(video.selection ? video.selection.seed : Date.now()));
