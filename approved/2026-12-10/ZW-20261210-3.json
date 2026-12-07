@@ -1,0 +1,38 @@
+{
+  "id": "ZW-20261210-3",
+  "game": "Color War",
+  "publishDate": "2026-12-10",
+  "slot": 3,
+  "time": "16:00",
+  "timezone": "Europe/Paris",
+  "seed": 984945166,
+  "winner": "Shark",
+  "highlights": {
+    "eliminations": 5,
+    "finalMargin": null,
+    "videoSeconds": 66.9,
+    "score": 15,
+    "gamesPreviewed": 6
+  },
+  "file": {
+    "name": "ZW-20261210-3.mp4",
+    "at": "2026-12-07T21:34:13+01:00",
+    "ok": true,
+    "problems": [],
+    "duration": 66.9,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "videoCodec": "h264",
+    "audioCodec": "aac",
+    "sizeMB": 13.61,
+    "sha256": "32a39718fff0502a3490e340c25a89106d658dd272048a2ea922cbfa9c4580d8",
+    "luminance": [
+      95.5,
+      87,
+      85.9,
+      84.9,
+      27.2
+    ]
+  }
+}
