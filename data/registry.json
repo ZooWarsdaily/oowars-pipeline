@@ -15480,7 +15480,7 @@
       "slot": 1,
       "time": "12:30",
       "game": "infection-3d",
-      "status": "validated",
+      "status": "scheduled",
       "plan": {
         "winner": "gorilla",
         "theme": "volcano",
@@ -15495,7 +15495,30 @@
           "panda"
         ]
       },
-      "posts": {},
+      "posts": {
+        "tiktok": {
+          "status": "scheduled",
+          "dueAt": "2026-12-10T11:30:00.000Z",
+          "payload": "buffer/2026-12-10/ZW-20261210-1.tiktok.payload.json",
+          "mode": "live",
+          "at": "2026-12-07T21:52:02+01:00",
+          "bufferPostId": "6b171c7ac7bbb13d81daec84",
+          "bufferStatus": "scheduled",
+          "recordedAt": "2026-12-07T21:52:16+01:00",
+          "simulated": false
+        },
+        "youtube": {
+          "status": "scheduled",
+          "dueAt": "2026-12-10T11:30:00.000Z",
+          "payload": "buffer/2026-12-10/ZW-20261210-1.youtube.payload.json",
+          "mode": "live",
+          "at": "2026-12-07T21:52:02+01:00",
+          "bufferPostId": "6b171c7b5e784f6756d2dcec",
+          "bufferStatus": "scheduled",
+          "recordedAt": "2026-12-07T21:52:16+01:00",
+          "simulated": false
+        }
+      },
       "history": [
         {
           "at": "2026-12-07T21:11:06+01:00",
@@ -15566,6 +15589,18 @@
           "from": "produced",
           "to": "validated",
           "note": "qc ok"
+        },
+        {
+          "at": "2026-12-07T21:51:53+01:00",
+          "from": "validated",
+          "to": "uploaded",
+          "note": "git blob ok (0962fb36de)"
+        },
+        {
+          "at": "2026-12-07T21:52:16+01:00",
+          "from": "uploaded",
+          "to": "scheduled",
+          "note": "tiktok 6b171c7ac7bbb13d81daec84 / youtube 6b171c7b5e784f6756d2dcec"
         }
       ],
       "selection": {
@@ -15663,7 +15698,34 @@
         ]
       },
       "approvedFile": "approved/2026-12-10/ZW-20261210-1.mp4",
-      "fiche": "approved/2026-12-10/ZW-20261210-1.json"
+      "fiche": "approved/2026-12-10/ZW-20261210-1.json",
+      "tiktokCut": {
+        "file": "approved/2026-12-10/ZW-20261210-1-tt.mp4",
+        "experiment": "T3-tiktok-debut-action",
+        "qc": {
+          "at": "2026-12-07T21:51:32+01:00",
+          "ok": true,
+          "problems": [],
+          "trimStartSec": 1.8,
+          "duration": 53.77,
+          "sizeMB": 65.31,
+          "sha256": "06b6e0526c542196f57a9fad5408bba6bd76d894016dea47353e41c8a7d2b736"
+        }
+      },
+      "publicUrl": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-10/ZW-20261210-1.mp4",
+      "uploadCheck": "git blob ok (0962fb36de)",
+      "publicUrlTiktok": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-10/ZW-20261210-1-tt.mp4",
+      "uploadCheckTiktok": "git blob ok (2d2ab9bc8b)",
+      "captions": {
+        "tiktok": {
+          "text": "1 infected… then 2… then 7 😳\nInfection chase over the lava.\n\nDid you guess the winner?\n🏆 Season 1: Tiger & Panda & Wolf tied at the top (7 wins)\n\n#zoowars #infection #animalbattle #whowouldwin #simulation"
+        },
+        "youtube": {
+          "title": "Animal Infection – Pick Your Survivor",
+          "text": "Run, dodge and hide over the lava: who will be the last animal standing against the green pack?\nDid your pick make it to the final duel?\n🏆 Season 1: Tiger & Panda & Wolf tied at the top (7 wins)\n\n#shorts #zoowars #infection #animalbattle"
+        },
+        "at": "2026-12-07T21:51:53+01:00"
+      }
     },
     "ZW-20261210-2": {
       "id": "ZW-20261210-2",
@@ -15975,10 +16037,6 @@
     }
   },
   "captionsUsed": [
-    "ttq|Rate this final from 1 to 10 👇",
-    "yt|Who Gets Caught With the Bomb?|Eight animals run around a floating arena {theme}. Whoever holds the bomb must tag someone else before the fuse runs out.",
-    "ytt|Who Gets Caught With the Bomb?",
-    "yte|Who did you pick? Tell us in the comments!",
     "2h|Don't get caught holding the bomb 💣",
     "ttq|Comment your animal before the end 👀",
     "2t|Animal Hot Potato – Run From the Bomb",
@@ -16064,7 +16122,11 @@
     "2h|Which color takes over the board? 🟥🟦🟩",
     "ttq|Comment your animal before the end 👀",
     "2t|Color War: Last Color Standing",
-    "yte|Did your pick survive the cuts?"
+    "yte|Did your pick survive the cuts?",
+    "3h|1 infected… then 2… then 7 😳",
+    "ttq|Did you guess the winner?",
+    "3t|Animal Infection – Pick Your Survivor",
+    "yte|Did your pick make it to the final duel?"
   ],
-  "updatedAt": "2026-12-07T21:50:37+01:00"
+  "updatedAt": "2026-12-07T21:52:16+01:00"
 }
