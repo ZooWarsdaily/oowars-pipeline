@@ -14965,6 +14965,328 @@
         },
         "at": "2026-12-05T21:04:13+01:00"
       }
+    },
+    "ZW-20261209-1": {
+      "id": "ZW-20261209-1",
+      "date": "2026-12-09",
+      "slot": 1,
+      "time": "12:30",
+      "game": "musical-chairs-3d",
+      "status": "validated",
+      "plan": {
+        "winner": "panda",
+        "theme": "space",
+        "roster": [
+          "lion",
+          "tiger",
+          "bear",
+          "wolf",
+          "gorilla",
+          "fox",
+          "bull",
+          "panda"
+        ]
+      },
+      "posts": {},
+      "history": [
+        {
+          "at": "2026-12-07T20:43:56+01:00",
+          "to": "planned"
+        },
+        {
+          "at": "2026-12-07T20:52:31+01:00",
+          "from": "planned",
+          "to": "produced",
+          "note": "render ok"
+        },
+        {
+          "at": "2026-12-07T20:52:44+01:00",
+          "from": "produced",
+          "to": "validated",
+          "note": "qc ok"
+        }
+      ],
+      "selection": {
+        "seed": 1621570093,
+        "metrics": {
+          "seed": 1621570093,
+          "winner": "panda",
+          "dur": 61.12,
+          "tags": 10,
+          "roundTags": [
+            2,
+            1,
+            1,
+            3,
+            1,
+            1,
+            1
+          ],
+          "gaps": [],
+          "calmHits": 0,
+          "order": [
+            "bear",
+            "wolf",
+            "lion",
+            "tiger",
+            "gorilla",
+            "fox",
+            "bull"
+          ],
+          "score": 33.94
+        },
+        "simulated": 600,
+        "runnersUp": [
+          {
+            "seed": 3479870571,
+            "score": 33.1
+          },
+          {
+            "seed": 494660551,
+            "score": 32.6
+          },
+          {
+            "seed": 3501452020,
+            "score": 31.89
+          }
+        ]
+      },
+      "render": {
+        "file": "production/2026-12-09/ZW-20261209-1.mp4",
+        "seconds": 505,
+        "info": {
+          "seed": 1621570093,
+          "theme": "space",
+          "vt": 61.133333333331144,
+          "phase": "win",
+          "tags": 10,
+          "winner": "panda",
+          "order": [
+            "bear",
+            "wolf",
+            "lion",
+            "tiger",
+            "gorilla",
+            "fox",
+            "bull"
+          ],
+          "kinds": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            1,
+            1
+          ]
+        }
+      },
+      "qc": {
+        "at": "2026-12-07T20:52:44+01:00",
+        "ok": true,
+        "problems": [],
+        "duration": 61.13,
+        "width": 1080,
+        "height": 1920,
+        "fps": 30,
+        "videoCodec": "h264",
+        "audioCodec": "aac",
+        "sizeMB": 75.47,
+        "sha256": "e9a71a3a08ccd39012218a12975aedb49af9c9a7ee61ed5ae0ee7131c4b71d6a",
+        "luminance": [
+          82.1,
+          104.2,
+          78.7,
+          80.3,
+          87
+        ]
+      },
+      "approvedFile": "approved/2026-12-09/ZW-20261209-1.mp4",
+      "fiche": "approved/2026-12-09/ZW-20261209-1.json"
+    },
+    "ZW-20261209-2": {
+      "id": "ZW-20261209-2",
+      "date": "2026-12-09",
+      "slot": 2,
+      "time": "19:00",
+      "game": "arena2d",
+      "status": "validated",
+      "plan": {
+        "winner": null,
+        "theme": "color"
+      },
+      "posts": {},
+      "history": [
+        {
+          "at": "2026-12-07T20:43:56+01:00",
+          "to": "planned"
+        },
+        {
+          "at": "2026-12-07T20:55:52+01:00",
+          "from": "planned",
+          "to": "produced",
+          "note": "render ok"
+        },
+        {
+          "at": "2026-12-07T20:55:58+01:00",
+          "from": "produced",
+          "to": "validated",
+          "note": "qc ok"
+        }
+      ],
+      "selection": {
+        "seed": 218977889,
+        "metrics": {
+          "game": "color",
+          "seed": 218977889,
+          "frames": 2006,
+          "seconds": 66.86666666666666,
+          "winner": "Lion",
+          "out": 5,
+          "gameT": 60.02222222222586,
+          "finalMargin": null,
+          "score": 15
+        },
+        "simulated": 6,
+        "runnersUp": [
+          {
+            "seed": 820117265,
+            "score": 15
+          },
+          {
+            "seed": 2985937461,
+            "score": 15
+          }
+        ]
+      },
+      "render": {
+        "file": "production/2026-12-09/ZW-20261209-2.mp4",
+        "seconds": 102,
+        "info": {
+          "game": "color",
+          "seed": 218977889,
+          "frames": 2006,
+          "seconds": 66.86666666666666,
+          "winner": "Lion",
+          "out": 5,
+          "gameT": 60.02222222222586,
+          "finalMargin": null
+        }
+      },
+      "qc": {
+        "at": "2026-12-07T20:55:58+01:00",
+        "ok": true,
+        "problems": [],
+        "duration": 66.9,
+        "width": 1080,
+        "height": 1920,
+        "fps": 30,
+        "videoCodec": "h264",
+        "audioCodec": "aac",
+        "sizeMB": 18.96,
+        "sha256": "f10df37da57a29376c1808fa0543e55f93aa4aa9b37ce2171c723fd8b58e449b",
+        "luminance": [
+          95.3,
+          86.2,
+          84.9,
+          82,
+          28.8
+        ]
+      },
+      "approvedFile": "approved/2026-12-09/ZW-20261209-2.mp4",
+      "fiche": "approved/2026-12-09/ZW-20261209-2.json"
+    },
+    "ZW-20261209-3": {
+      "id": "ZW-20261209-3",
+      "date": "2026-12-09",
+      "slot": 3,
+      "time": "16:00",
+      "game": "arena2d",
+      "status": "validated",
+      "plan": {
+        "winner": null,
+        "theme": "terr"
+      },
+      "posts": {},
+      "history": [
+        {
+          "at": "2026-12-07T20:43:56+01:00",
+          "to": "planned"
+        },
+        {
+          "at": "2026-12-07T20:59:24+01:00",
+          "from": "planned",
+          "to": "produced",
+          "note": "render ok"
+        },
+        {
+          "at": "2026-12-07T20:59:31+01:00",
+          "from": "produced",
+          "to": "validated",
+          "note": "qc ok"
+        }
+      ],
+      "selection": {
+        "seed": 2475034659,
+        "metrics": {
+          "game": "terr",
+          "seed": 2475034659,
+          "frames": 2006,
+          "seconds": 66.86666666666666,
+          "winner": "Wolf",
+          "out": 5,
+          "gameT": 60.02222222222586,
+          "finalMargin": null,
+          "score": 15
+        },
+        "simulated": 6,
+        "runnersUp": [
+          {
+            "seed": 693754391,
+            "score": 15
+          },
+          {
+            "seed": 2402620631,
+            "score": 15
+          }
+        ]
+      },
+      "render": {
+        "file": "production/2026-12-09/ZW-20261209-3.mp4",
+        "seconds": 100,
+        "info": {
+          "game": "terr",
+          "seed": 2475034659,
+          "frames": 2006,
+          "seconds": 66.86666666666666,
+          "winner": "Wolf",
+          "out": 5,
+          "gameT": 60.02222222222586,
+          "finalMargin": null
+        }
+      },
+      "qc": {
+        "at": "2026-12-07T20:59:30+01:00",
+        "ok": true,
+        "problems": [],
+        "duration": 66.9,
+        "width": 1080,
+        "height": 1920,
+        "fps": 30,
+        "videoCodec": "h264",
+        "audioCodec": "aac",
+        "sizeMB": 18.63,
+        "sha256": "56cf82705433a321c4cd6ac7996a0ef73f539404f761270eb6a4ef8fd0d3e9f3",
+        "luminance": [
+          52.2,
+          92.1,
+          99,
+          99.3,
+          36.6
+        ]
+      },
+      "approvedFile": "approved/2026-12-09/ZW-20261209-3.mp4",
+      "fiche": "approved/2026-12-09/ZW-20261209-3.json"
     }
   },
   "captionsUsed": [
@@ -15059,5 +15381,5 @@
     "2t|Animal Hot Potato – Run From the Bomb",
     "yte|Comment your animal for the next battle!"
   ],
-  "updatedAt": "2026-12-06T20:46:51+01:00"
+  "updatedAt": "2026-12-07T20:59:31+01:00"
 }

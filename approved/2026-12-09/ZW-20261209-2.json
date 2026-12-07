@@ -1,0 +1,38 @@
+{
+  "id": "ZW-20261209-2",
+  "game": "Color War",
+  "publishDate": "2026-12-09",
+  "slot": 2,
+  "time": "19:00",
+  "timezone": "Europe/Paris",
+  "seed": 218977889,
+  "winner": "Lion",
+  "highlights": {
+    "eliminations": 5,
+    "finalMargin": null,
+    "videoSeconds": 66.9,
+    "score": 15,
+    "gamesPreviewed": 6
+  },
+  "file": {
+    "name": "ZW-20261209-2.mp4",
+    "at": "2026-12-07T20:55:58+01:00",
+    "ok": true,
+    "problems": [],
+    "duration": 66.9,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "videoCodec": "h264",
+    "audioCodec": "aac",
+    "sizeMB": 18.96,
+    "sha256": "f10df37da57a29376c1808fa0543e55f93aa4aa9b37ce2171c723fd8b58e449b",
+    "luminance": [
+      95.3,
+      86.2,
+      84.9,
+      82,
+      28.8
+    ]
+  }
+}
