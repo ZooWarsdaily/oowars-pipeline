@@ -15480,7 +15480,7 @@
       "slot": 1,
       "time": "12:30",
       "game": "infection-3d",
-      "status": "error",
+      "status": "validated",
       "plan": {
         "winner": "gorilla",
         "theme": "volcano",
@@ -15530,71 +15530,106 @@
           "from": "produced",
           "to": "error",
           "note": "qc failed"
+        },
+        {
+          "at": "2026-12-07T21:36:01+01:00",
+          "from": "error",
+          "to": "planned",
+          "note": "retry 1"
+        },
+        {
+          "at": "2026-12-07T21:43:30+01:00",
+          "from": "planned",
+          "to": "produced",
+          "note": "render ok"
+        },
+        {
+          "at": "2026-12-07T21:43:42+01:00",
+          "from": "produced",
+          "to": "error",
+          "note": "qc failed"
+        },
+        {
+          "at": "2026-12-07T21:43:42+01:00",
+          "from": "error",
+          "to": "planned",
+          "note": "retry 2"
+        },
+        {
+          "at": "2026-12-07T21:50:26+01:00",
+          "from": "planned",
+          "to": "produced",
+          "note": "render ok"
+        },
+        {
+          "at": "2026-12-07T21:50:37+01:00",
+          "from": "produced",
+          "to": "validated",
+          "note": "qc ok"
         }
       ],
-      "lastError": "qc: size 109.9 MB",
       "selection": {
-        "seed": 954539209,
+        "seed": 2073144495,
         "metrics": {
-          "seed": 954539209,
+          "seed": 2073144495,
           "winner": "gorilla",
-          "dur": 67.1,
+          "dur": 55.55,
           "tags": 7,
           "roundTags": [],
           "gaps": [
-            11.03,
-            8.96,
-            7.67,
-            9.01,
-            9.59,
-            9.75
+            8.16,
+            7.34,
+            8.69,
+            6.97,
+            8.27,
+            6.92
           ],
           "calmHits": 0,
           "order": [
             "wolf",
-            "tiger",
-            "bull",
+            "panda",
             "fox",
+            "bull",
+            "tiger",
             "bear",
-            "lion",
-            "panda"
+            "lion"
           ],
-          "score": 32.48
+          "score": 33.52
         },
         "simulated": 600,
         "runnersUp": [
           {
-            "seed": 3474388205,
-            "score": 29.02
+            "seed": 3595572643,
+            "score": 32.49
           },
           {
-            "seed": 3740418117,
-            "score": 28.92
+            "seed": 1250329692,
+            "score": 32.37
           },
           {
-            "seed": 1812275221,
-            "score": 28.43
+            "seed": 2546747208,
+            "score": 29.49
           }
         ]
       },
       "render": {
         "file": "production/2026-12-10/ZW-20261210-1.mp4",
-        "seconds": 460,
+        "seconds": 353,
         "info": {
-          "seed": 954539209,
+          "seed": 2073144495,
           "theme": "volcano",
-          "vt": 67.09999999999748,
+          "vt": 55.566666666664794,
           "phase": "win",
           "tags": 7,
           "winner": "gorilla",
           "order": [
             "wolf",
-            "tiger",
-            "bull",
+            "panda",
             "fox",
+            "bull",
+            "tiger",
             "bear",
-            "lion",
-            "panda"
+            "lion"
           ],
           "kinds": [
             -1,
@@ -15608,27 +15643,27 @@
         }
       },
       "qc": {
-        "at": "2026-12-07T21:28:29+01:00",
-        "ok": false,
-        "problems": [
-          "size 109.9 MB"
-        ],
-        "duration": 67.1,
+        "at": "2026-12-07T21:50:37+01:00",
+        "ok": true,
+        "problems": [],
+        "duration": 55.57,
         "width": 1080,
         "height": 1920,
         "fps": 30,
         "videoCodec": "h264",
         "audioCodec": "aac",
-        "sizeMB": 109.93,
-        "sha256": "874e4cfa6d7a094c59663b2d03760b90316665fc4bfeac85d512b9547b5f9eb7",
+        "sizeMB": 91.2,
+        "sha256": "0953fbac5d5302a4474b4002835973bb03d82e8dfae75559bc7c03729fddaca9",
         "luminance": [
-          138.7,
-          154.3,
-          137.8,
-          134.8,
-          118
+          136.9,
+          140.1,
+          136.6,
+          110.1,
+          118.1
         ]
-      }
+      },
+      "approvedFile": "approved/2026-12-10/ZW-20261210-1.mp4",
+      "fiche": "approved/2026-12-10/ZW-20261210-1.json"
     },
     "ZW-20261210-2": {
       "id": "ZW-20261210-2",
@@ -15636,12 +15671,35 @@
       "slot": 2,
       "time": "19:00",
       "game": "arena2d",
-      "status": "validated",
+      "status": "scheduled",
       "plan": {
         "winner": null,
         "theme": "hot"
       },
-      "posts": {},
+      "posts": {
+        "tiktok": {
+          "status": "scheduled",
+          "dueAt": "2026-12-10T18:00:00.000Z",
+          "payload": "buffer/2026-12-10/ZW-20261210-2.tiktok.payload.json",
+          "mode": "live",
+          "at": "2026-12-07T21:36:12+01:00",
+          "bufferPostId": "6b1718c848e0166de66cc258",
+          "bufferStatus": "scheduled",
+          "recordedAt": "2026-12-07T21:36:33+01:00",
+          "simulated": false
+        },
+        "youtube": {
+          "status": "scheduled",
+          "dueAt": "2026-12-10T18:00:00.000Z",
+          "payload": "buffer/2026-12-10/ZW-20261210-2.youtube.payload.json",
+          "mode": "live",
+          "at": "2026-12-07T21:36:12+01:00",
+          "bufferPostId": "6b1718c902be411e077887b0",
+          "bufferStatus": "scheduled",
+          "recordedAt": "2026-12-07T21:36:33+01:00",
+          "simulated": false
+        }
+      },
       "history": [
         {
           "at": "2026-12-07T21:11:06+01:00",
@@ -15658,6 +15716,18 @@
           "from": "produced",
           "to": "validated",
           "note": "qc ok"
+        },
+        {
+          "at": "2026-12-07T21:36:04+01:00",
+          "from": "validated",
+          "to": "uploaded",
+          "note": "git blob ok (6baa0bb9d1)"
+        },
+        {
+          "at": "2026-12-07T21:36:33+01:00",
+          "from": "uploaded",
+          "to": "scheduled",
+          "note": "tiktok 6b1718c848e0166de66cc258 / youtube 6b1718c902be411e077887b0"
         }
       ],
       "selection": {
@@ -15720,7 +15790,34 @@
         ]
       },
       "approvedFile": "approved/2026-12-10/ZW-20261210-2.mp4",
-      "fiche": "approved/2026-12-10/ZW-20261210-2.json"
+      "fiche": "approved/2026-12-10/ZW-20261210-2.json",
+      "tiktokCut": {
+        "file": "approved/2026-12-10/ZW-20261210-2-tt.mp4",
+        "experiment": "T3-tiktok-debut-action",
+        "qc": {
+          "at": "2026-12-07T21:35:03+01:00",
+          "ok": true,
+          "problems": [],
+          "trimStartSec": 1.8,
+          "duration": 60.8,
+          "sizeMB": 65.63,
+          "sha256": "f948b3a9e6ca0bf7bdfae4f7c5b8af4791f619ae29cbc6777a70a0771e26b811"
+        }
+      },
+      "publicUrl": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-10/ZW-20261210-2.mp4",
+      "uploadCheck": "git blob ok (6baa0bb9d1)",
+      "publicUrlTiktok": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-10/ZW-20261210-2-tt.mp4",
+      "uploadCheckTiktok": "git blob ok (7dbc3976ff)",
+      "captions": {
+        "tiktok": {
+          "text": "Nobody wants this bomb 😬\n\nWho did you pick? 👇\n\n#zoowars #hotpotato #satisfying #simulation #whowouldwin"
+        },
+        "youtube": {
+          "title": "Six Animals, One Bomb",
+          "text": "A Zoo Wars hot potato chase: tag, run, and pray the bomb is not in your hands at zero.\nDid your pick survive the cuts?\n\n#shorts #zoowars #hotpotato #satisfying"
+        },
+        "at": "2026-12-07T21:36:04+01:00"
+      }
     },
     "ZW-20261210-3": {
       "id": "ZW-20261210-3",
@@ -15728,12 +15825,35 @@
       "slot": 3,
       "time": "16:00",
       "game": "arena2d",
-      "status": "validated",
+      "status": "scheduled",
       "plan": {
         "winner": null,
         "theme": "color"
       },
-      "posts": {},
+      "posts": {
+        "tiktok": {
+          "status": "scheduled",
+          "dueAt": "2026-12-10T15:00:00.000Z",
+          "payload": "buffer/2026-12-10/ZW-20261210-3.tiktok.payload.json",
+          "mode": "live",
+          "at": "2026-12-07T21:36:12+01:00",
+          "bufferPostId": "6b1718cb505fea916557b05c",
+          "bufferStatus": "scheduled",
+          "recordedAt": "2026-12-07T21:36:33+01:00",
+          "simulated": false
+        },
+        "youtube": {
+          "status": "scheduled",
+          "dueAt": "2026-12-10T15:00:00.000Z",
+          "payload": "buffer/2026-12-10/ZW-20261210-3.youtube.payload.json",
+          "mode": "live",
+          "at": "2026-12-07T21:36:12+01:00",
+          "bufferPostId": "6b1718cc02be411e07788923",
+          "bufferStatus": "scheduled",
+          "recordedAt": "2026-12-07T21:36:33+01:00",
+          "simulated": false
+        }
+      },
       "history": [
         {
           "at": "2026-12-07T21:11:06+01:00",
@@ -15750,6 +15870,18 @@
           "from": "produced",
           "to": "validated",
           "note": "qc ok"
+        },
+        {
+          "at": "2026-12-07T21:36:06+01:00",
+          "from": "validated",
+          "to": "uploaded",
+          "note": "git blob ok (0d169bdac2)"
+        },
+        {
+          "at": "2026-12-07T21:36:33+01:00",
+          "from": "uploaded",
+          "to": "scheduled",
+          "note": "tiktok 6b1718cb505fea916557b05c / youtube 6b1718cc02be411e07788923"
         }
       ],
       "selection": {
@@ -15812,18 +15944,37 @@
         ]
       },
       "approvedFile": "approved/2026-12-10/ZW-20261210-3.mp4",
-      "fiche": "approved/2026-12-10/ZW-20261210-3.json"
+      "fiche": "approved/2026-12-10/ZW-20261210-3.json",
+      "tiktokCut": {
+        "file": "approved/2026-12-10/ZW-20261210-3-tt.mp4",
+        "experiment": "T3-tiktok-debut-action",
+        "qc": {
+          "at": "2026-12-07T21:35:41+01:00",
+          "ok": true,
+          "problems": [],
+          "trimStartSec": 1.8,
+          "duration": 65.1,
+          "sizeMB": 49.01,
+          "sha256": "b85e79f9502f05312593a2c9c4a39cfe4d6ebdaf6e17e17dc8978c40781e87e1"
+        }
+      },
+      "publicUrl": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-10/ZW-20261210-3.mp4",
+      "uploadCheck": "git blob ok (0d169bdac2)",
+      "publicUrlTiktok": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-10/ZW-20261210-3-tt.mp4",
+      "uploadCheckTiktok": "git blob ok (039f37c145)",
+      "captions": {
+        "tiktok": {
+          "text": "Which color takes over the board? 🟥🟦🟩\n\nComment your animal before the end 👀\n\n#zoowars #colorwar #animalbattle #whowouldwin #simulation"
+        },
+        "youtube": {
+          "title": "Color War: Last Color Standing",
+          "text": "A Zoo Wars color battle: every hit steals a tile, only one color survives.\nDid your pick survive the cuts?\n\n#shorts #zoowars #colorwar #animalbattle"
+        },
+        "at": "2026-12-07T21:36:06+01:00"
+      }
     }
   },
   "captionsUsed": [
-    "3t|Animal Infection – Pick Your Survivor",
-    "yte|Comment your animal for the next battle!",
-    "3h|One cushion too few 😬",
-    "ttq|Which animal are you rooting for next time?",
-    "3t|When the Music Stops… Animal Musical Chairs",
-    "yte|Who did you pick? Tell us in the comments!",
-    "tt|This final was way too close 😤|Rate this final from 1 to 10 👇",
-    "tth|This final was way too close 😤",
     "ttq|Rate this final from 1 to 10 👇",
     "yt|Who Gets Caught With the Bomb?|Eight animals run around a floating arena {theme}. Whoever holds the bomb must tag someone else before the fuse runs out.",
     "ytt|Who Gets Caught With the Bomb?",
@@ -15905,7 +16056,15 @@
     "2h|Watch the map change hands 👀",
     "ttq|Rate this final from 1 to 10 👇",
     "2t|Which Animal Conquers the Map?",
+    "yte|Did your pick survive the cuts?",
+    "2h|Nobody wants this bomb 😬",
+    "ttq|Who did you pick? 👇",
+    "2t|Six Animals, One Bomb",
+    "yte|Did your pick survive the cuts?",
+    "2h|Which color takes over the board? 🟥🟦🟩",
+    "ttq|Comment your animal before the end 👀",
+    "2t|Color War: Last Color Standing",
     "yte|Did your pick survive the cuts?"
   ],
-  "updatedAt": "2026-12-07T21:34:13+01:00"
+  "updatedAt": "2026-12-07T21:50:37+01:00"
 }

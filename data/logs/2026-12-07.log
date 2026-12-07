@@ -137,3 +137,45 @@ error: failed to push some refs to 'https://github.com/ZooWarsdaily/oowars-pipel
 2026-12-07T21:34:08+01:00 [producer] ZW-20261210-3: rendered in 1 min
 2026-12-07T21:34:13+01:00 [producer] ZW-20261210-3: VALIDATED (66.9s, 13.61 MB)
 2026-12-07T21:34:13+01:00 [producer] run 2026-12-10 finished: ZW-20261210-1=error ZW-20261210-2=validated ZW-20261210-3=validated
+2026-12-07T21:35:03+01:00 [tiktokcut] ZW-20261210-2: TikTok cut -1.8s ok []
+2026-12-07T21:35:14+01:00 [orchestrator] ZW-20261210-2: pushed to media branch
+2026-12-07T21:35:41+01:00 [tiktokcut] ZW-20261210-3: TikTok cut -1.8s ok []
+2026-12-07T21:35:58+01:00 [orchestrator] ZW-20261210-3: pushed to media branch
+2026-12-07T21:36:04+01:00 [publisher] ZW-20261210-2: uploaded (git blob ok (6baa0bb9d1)) https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-10/ZW-20261210-2.mp4
+2026-12-07T21:36:04+01:00 [publisher] ZW-20261210-2: captions written
+2026-12-07T21:36:06+01:00 [publisher] ZW-20261210-3: uploaded (git blob ok (0d169bdac2)) https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-10/ZW-20261210-3.mp4
+2026-12-07T21:36:06+01:00 [publisher] ZW-20261210-3: captions written
+2026-12-07T21:36:12+01:00 [publisher] ZW-20261210-2: tiktok payload ready (live)
+2026-12-07T21:36:12+01:00 [publisher] ZW-20261210-2: youtube payload ready (live)
+2026-12-07T21:36:12+01:00 [publisher] ZW-20261210-3: tiktok payload ready (live)
+2026-12-07T21:36:12+01:00 [publisher] ZW-20261210-3: youtube payload ready (live)
+2026-12-07T21:36:33+01:00 [publisher] ZW-20261210-2: tiktok confirmed by Buffer, post 6b1718c848e0166de66cc258 (scheduled)
+2026-12-07T21:36:33+01:00 [publisher] ZW-20261210-2: youtube confirmed by Buffer, post 6b1718c902be411e077887b0 (scheduled)
+2026-12-07T21:36:33+01:00 [publisher] ZW-20261210-3: tiktok confirmed by Buffer, post 6b1718cb505fea916557b05c (scheduled)
+2026-12-07T21:36:33+01:00 [publisher] ZW-20261210-3: youtube confirmed by Buffer, post 6b1718cc02be411e07788923 (scheduled)
+2026-12-07T21:36:54+01:00 [producer] ZW-20261210-1: 600 games simulated in 50s, 37 valid with the planned winner
+2026-12-07T21:36:54+01:00 [producer] ZW-20261210-1: best seed 3773853130 score 36.68 {"tags":7,"dur":59.8}
+2026-12-07T21:36:54+01:00 [producer] ZW-20261210-1: render starts (seed 3773853130, volcano)
+2026-12-07T21:36:58+01:00 [producer] ZW-20261210-1 | seed 3773853130 frames 1794
+2026-12-07T21:37:13+01:00 [monitor] check 2026-12-08: OK (6/6) {"issues":0,"actions":0}
+2026-12-07T21:39:14+01:00 [producer] ZW-20261210-1 | part 1 frame 300 / 897
+2026-12-07T21:39:14+01:00 [producer] ZW-20261210-1 | part 0 frame 300 / 897
+2026-12-07T21:41:15+01:00 [producer] ZW-20261210-1 | part 0 frame 600 / 897
+2026-12-07T21:41:21+01:00 [producer] ZW-20261210-1 | part 1 frame 600 / 897
+2026-12-07T21:43:30+01:00 [producer] ZW-20261210-1 | DONE /home/claude/oowars-pipeline/production/2026-12-10/ZW-20261210-1.mp4 in 396 s {"seed":3773853130,"theme":"volcano","vt":59.79999999999789,"phase":"win","tags":7,"winner":"gorilla","order":["lion","panda","bull","bear","wolf","tiger","fox"],"kinds":[-1,-1,-1,-1,-1,-1,-1]}
+2026-12-07T21:43:30+01:00 [producer] ZW-20261210-1: rendered in 7 min
+2026-12-07T21:43:42+01:00 [producer] ZW-20261210-1: QC FAILED ["size 97.8 MB"]
+2026-12-07T21:44:33+01:00 [producer] ZW-20261210-1: 600 games simulated in 49s, 33 valid with the planned winner
+2026-12-07T21:44:33+01:00 [producer] ZW-20261210-1: best seed 2073144495 score 33.52 {"tags":7,"dur":55.55}
+2026-12-07T21:44:33+01:00 [producer] ZW-20261210-1: render starts (seed 2073144495, volcano)
+2026-12-07T21:44:38+01:00 [producer] ZW-20261210-1 | seed 2073144495 frames 1667
+2026-12-07T21:46:44+01:00 [producer] ZW-20261210-1 | part 1 frame 300 / 833
+2026-12-07T21:46:47+01:00 [producer] ZW-20261210-1 | part 0 frame 300 / 834
+2026-12-07T21:48:46+01:00 [producer] ZW-20261210-1 | part 0 frame 600 / 834
+2026-12-07T21:48:54+01:00 [producer] ZW-20261210-1 | part 1 frame 600 / 833
+2026-12-07T21:50:26+01:00 [producer] ZW-20261210-1 | DONE /home/claude/oowars-pipeline/production/2026-12-10/ZW-20261210-1.mp4 in 352 s {"seed":2073144495,"theme":"volcano","vt":55.566666666664794,"phase":"win","tags":7,"winner":"gorilla","order":["wolf","panda","fox","bull","tiger","bear","lion"],"kinds":[-1,-1,-1,-1,-1,-1,-1]}
+2026-12-07T21:50:26+01:00 [producer] ZW-20261210-1: rendered in 6 min
+2026-12-07T21:50:37+01:00 [producer] ZW-20261210-1: VALIDATED (55.57s, 91.2 MB)
+2026-12-07T21:50:37+01:00 [producer] ZW-20261210-2 already scheduled
+2026-12-07T21:50:37+01:00 [producer] ZW-20261210-3 already scheduled
+2026-12-07T21:50:37+01:00 [producer] run 2026-12-10 finished: ZW-20261210-1=validated ZW-20261210-2=scheduled ZW-20261210-3=scheduled
