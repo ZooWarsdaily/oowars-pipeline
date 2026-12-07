@@ -187,3 +187,10 @@ error: failed to push some refs to 'https://github.com/ZooWarsdaily/oowars-pipel
 2026-12-07T21:52:02+01:00 [publisher] ZW-20261210-1: youtube payload ready (live)
 2026-12-07T21:52:16+01:00 [publisher] ZW-20261210-1: tiktok confirmed by Buffer, post 6b171c7ac7bbb13d81daec84 (scheduled)
 2026-12-07T21:52:16+01:00 [publisher] ZW-20261210-1: youtube confirmed by Buffer, post 6b171c7b5e784f6756d2dcec (scheduled)
+2026-12-07T21:52:18+01:00 [publisher] ZW-20261207-1: tiktok published
+2026-12-07T21:52:18+01:00 [publisher] ZW-20261207-1: youtube published
+2026-12-07T21:52:18+01:00 [publisher] ZW-20261207-2: tiktok published
+2026-12-07T21:52:19+01:00 [publisher] ZW-20261207-2: youtube published
+2026-12-07T21:52:19+01:00 [publisher] ZW-20261207-3: tiktok published
+2026-12-07T21:52:19+01:00 [publisher] ZW-20261207-3: youtube published
+2026-12-07T21:52:21+01:00 [orchestrator] media pruned: ZW-20261206-1, ZW-20261206-3, ZW-20261207-1, ZW-20261207-2, ZW-20261207-3
