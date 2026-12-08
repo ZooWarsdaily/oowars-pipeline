@@ -13340,7 +13340,7 @@
           "bufferStatus": "sent",
           "recordedAt": "2026-12-03T21:14:04+01:00",
           "simulated": false,
-          "syncedAt": "2026-12-07T21:52:18+01:00",
+          "syncedAt": "2026-12-08T20:47:04+01:00",
           "sentAt": "2026-12-06T11:31:58.207Z"
         },
         "youtube": {
@@ -13353,7 +13353,7 @@
           "bufferStatus": "sent",
           "recordedAt": "2026-12-03T21:14:15+01:00",
           "simulated": false,
-          "syncedAt": "2026-12-07T21:52:18+01:00",
+          "syncedAt": "2026-12-08T20:47:04+01:00",
           "sentAt": "2026-12-06T11:30:45.159Z"
         }
       },
@@ -13540,7 +13540,7 @@
           "bufferStatus": "sent",
           "recordedAt": "2026-12-03T21:14:31+01:00",
           "simulated": false,
-          "syncedAt": "2026-12-07T21:52:18+01:00",
+          "syncedAt": "2026-12-08T20:47:04+01:00",
           "sentAt": "2026-12-06T18:05:27.895Z"
         },
         "youtube": {
@@ -13553,7 +13553,7 @@
           "bufferStatus": "error",
           "recordedAt": "2026-12-03T21:14:44+01:00",
           "simulated": false,
-          "syncedAt": "2026-12-07T21:52:18+01:00",
+          "syncedAt": "2026-12-08T20:47:04+01:00",
           "problems": [
             "{\"message\":\"The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.\"}"
           ]
@@ -13700,7 +13700,7 @@
           "bufferStatus": "sent",
           "recordedAt": "2026-12-03T21:14:59+01:00",
           "simulated": false,
-          "syncedAt": "2026-12-07T21:52:18+01:00",
+          "syncedAt": "2026-12-08T20:47:04+01:00",
           "sentAt": "2026-12-06T15:05:26.010Z"
         },
         "youtube": {
@@ -13713,7 +13713,7 @@
           "bufferStatus": "sent",
           "recordedAt": "2026-12-06T12:18:39+01:00",
           "simulated": false,
-          "syncedAt": "2026-12-07T21:52:18+01:00",
+          "syncedAt": "2026-12-08T20:47:04+01:00",
           "sentAt": "2026-12-06T15:00:40.243Z"
         }
       },
@@ -13865,7 +13865,7 @@
           "bufferStatus": "sent",
           "recordedAt": "2026-12-03T21:15:20+01:00",
           "simulated": false,
-          "syncedAt": "2026-12-07T21:52:18+01:00",
+          "syncedAt": "2026-12-08T20:47:04+01:00",
           "sentAt": "2026-12-06T17:05:30.737Z"
         },
         "youtube": {
@@ -13985,7 +13985,7 @@
           "bufferStatus": "sent",
           "recordedAt": "2026-12-04T21:01:03+01:00",
           "simulated": false,
-          "syncedAt": "2026-12-07T21:52:18+01:00",
+          "syncedAt": "2026-12-08T20:47:04+01:00",
           "sentAt": "2026-12-07T11:33:38.640Z"
         },
         "youtube": {
@@ -13998,7 +13998,7 @@
           "bufferStatus": "sent",
           "recordedAt": "2026-12-04T21:01:13+01:00",
           "simulated": false,
-          "syncedAt": "2026-12-07T21:52:18+01:00",
+          "syncedAt": "2026-12-08T20:47:04+01:00",
           "sentAt": "2026-12-07T11:31:21.626Z"
         }
       },
@@ -14186,7 +14186,7 @@
           "bufferStatus": "sent",
           "recordedAt": "2026-12-04T21:01:22+01:00",
           "simulated": false,
-          "syncedAt": "2026-12-07T21:52:18+01:00",
+          "syncedAt": "2026-12-08T20:47:04+01:00",
           "sentAt": "2026-12-07T18:06:51.311Z"
         },
         "youtube": {
@@ -14199,7 +14199,7 @@
           "bufferStatus": "sent",
           "recordedAt": "2026-12-04T21:01:32+01:00",
           "simulated": false,
-          "syncedAt": "2026-12-07T21:52:19+01:00",
+          "syncedAt": "2026-12-08T20:47:04+01:00",
           "sentAt": "2026-12-07T18:05:20.031Z"
         }
       },
@@ -14351,7 +14351,7 @@
           "bufferStatus": "sent",
           "recordedAt": "2026-12-04T21:01:41+01:00",
           "simulated": false,
-          "syncedAt": "2026-12-07T21:52:19+01:00",
+          "syncedAt": "2026-12-08T20:47:04+01:00",
           "sentAt": "2026-12-07T15:07:10.411Z"
         },
         "youtube": {
@@ -14364,7 +14364,7 @@
           "bufferStatus": "sent",
           "recordedAt": "2026-12-06T12:19:00+01:00",
           "simulated": false,
-          "syncedAt": "2026-12-07T21:52:19+01:00",
+          "syncedAt": "2026-12-08T20:47:04+01:00",
           "sentAt": "2026-12-07T15:04:17.700Z"
         }
       },
@@ -14517,26 +14517,32 @@
       },
       "posts": {
         "tiktok": {
-          "status": "scheduled",
+          "status": "published",
           "dueAt": "2026-12-08T11:30:00.000Z",
           "payload": "buffer/2026-12-08/ZW-20261208-1.tiktok.payload.json",
           "mode": "live",
           "at": "2026-12-05T21:04:19+01:00",
           "bufferPostId": "6b146e4a917a597feb536ed5",
-          "bufferStatus": "scheduled",
+          "bufferStatus": "sent",
           "recordedAt": "2026-12-05T21:04:33+01:00",
-          "simulated": false
+          "simulated": false,
+          "syncedAt": "2026-12-08T20:47:04+01:00",
+          "sentAt": "2026-12-08T11:32:51.197Z"
         },
         "youtube": {
-          "status": "scheduled",
+          "status": "error",
           "dueAt": "2026-12-08T11:30:00.000Z",
           "payload": "buffer/2026-12-08/ZW-20261208-1.youtube.payload.json",
           "mode": "live",
           "at": "2026-12-05T21:04:33+01:00",
           "bufferPostId": "6b146e561c202fc1dc1c49a4",
-          "bufferStatus": "scheduled",
+          "bufferStatus": "error",
           "recordedAt": "2026-12-05T21:04:45+01:00",
-          "simulated": false
+          "simulated": false,
+          "syncedAt": "2026-12-08T20:47:04+01:00",
+          "problems": [
+            "{\"message\":\"The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.\"}"
+          ]
         }
       },
       "history": [
@@ -14699,33 +14705,37 @@
       "slot": 2,
       "time": "19:00",
       "game": "arena2d",
-      "status": "scheduled",
+      "status": "published",
       "plan": {
         "winner": null,
         "theme": "terr"
       },
       "posts": {
         "tiktok": {
-          "status": "scheduled",
+          "status": "published",
           "dueAt": "2026-12-08T18:00:00.000Z",
           "payload": "buffer/2026-12-08/ZW-20261208-2.tiktok.payload.json",
           "mode": "live",
           "at": "2026-12-05T21:04:45+01:00",
           "bufferPostId": "6b146e618f3fff7d72843099",
-          "bufferStatus": "scheduled",
+          "bufferStatus": "sent",
           "recordedAt": "2026-12-05T21:04:54+01:00",
-          "simulated": false
+          "simulated": false,
+          "syncedAt": "2026-12-08T20:47:04+01:00",
+          "sentAt": "2026-12-08T18:07:29.350Z"
         },
         "youtube": {
-          "status": "scheduled",
+          "status": "published",
           "dueAt": "2026-12-08T18:00:00.000Z",
           "payload": "buffer/2026-12-08/ZW-20261208-2.youtube.payload.json",
           "mode": "live",
           "at": "2026-12-05T21:04:55+01:00",
           "bufferPostId": "6b146e6b8f3fff7d7284366e",
-          "bufferStatus": "scheduled",
+          "bufferStatus": "sent",
           "recordedAt": "2026-12-05T21:05:04+01:00",
-          "simulated": false
+          "simulated": false,
+          "syncedAt": "2026-12-08T20:47:04+01:00",
+          "sentAt": "2026-12-08T18:06:02.600Z"
         }
       },
       "history": [
@@ -14756,6 +14766,12 @@
           "from": "uploaded",
           "to": "scheduled",
           "note": "tiktok 6b146e618f3fff7d72843099 / youtube 6b146e6b8f3fff7d7284366e"
+        },
+        {
+          "at": "2026-12-08T20:46:58+01:00",
+          "from": "scheduled",
+          "to": "published",
+          "note": "both channels sent"
         }
       ],
       "selection": {
@@ -14853,33 +14869,37 @@
       "slot": 3,
       "time": "16:00",
       "game": "arena2d",
-      "status": "scheduled",
+      "status": "published",
       "plan": {
         "winner": null,
         "theme": "hot"
       },
       "posts": {
         "tiktok": {
-          "status": "scheduled",
+          "status": "published",
           "dueAt": "2026-12-08T15:00:00.000Z",
           "payload": "buffer/2026-12-08/ZW-20261208-3.tiktok.payload.json",
           "mode": "live",
           "at": "2026-12-05T21:05:04+01:00",
           "bufferPostId": "6b146e741c202fc1dc1c61d0",
-          "bufferStatus": "scheduled",
+          "bufferStatus": "sent",
           "recordedAt": "2026-12-05T21:05:15+01:00",
-          "simulated": false
+          "simulated": false,
+          "syncedAt": "2026-12-08T20:47:04+01:00",
+          "sentAt": "2026-12-08T15:07:23.311Z"
         },
         "youtube": {
-          "status": "scheduled",
+          "status": "published",
           "dueAt": "2026-12-08T15:00:00.000Z",
           "payload": "buffer/2026-12-08/ZW-20261208-3.youtube.payload.json",
           "mode": "live",
           "at": "2026-12-06T12:18:20+01:00",
           "bufferPostId": "6b15449eb4760ec00e71acd6",
-          "bufferStatus": "scheduled",
+          "bufferStatus": "sent",
           "recordedAt": "2026-12-06T12:19:00+01:00",
-          "simulated": false
+          "simulated": false,
+          "syncedAt": "2026-12-08T20:47:04+01:00",
+          "sentAt": "2026-12-08T15:05:18.507Z"
         }
       },
       "history": [
@@ -14910,6 +14930,12 @@
           "from": "uploaded",
           "to": "scheduled",
           "note": "tiktok 6b146e741c202fc1dc1c61d0 / youtube 6b15449eb4760ec00e71acd6"
+        },
+        {
+          "at": "2026-12-08T20:46:58+01:00",
+          "from": "scheduled",
+          "to": "published",
+          "note": "both channels sent"
         }
       ],
       "selection": {
@@ -16163,5 +16189,5 @@
     "3t|Animal Infection – Pick Your Survivor",
     "yte|Did your pick make it to the final duel?"
   ],
-  "updatedAt": "2026-12-07T21:52:21+01:00"
+  "updatedAt": "2026-12-08T20:47:04+01:00"
 }
