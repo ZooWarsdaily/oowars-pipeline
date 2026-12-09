@@ -1,0 +1,38 @@
+{
+  "id": "ZW-20261212-2",
+  "game": "Color War",
+  "publishDate": "2026-12-12",
+  "slot": 2,
+  "time": "19:00",
+  "timezone": "Europe/Paris",
+  "seed": 1279007647,
+  "winner": "Tiger",
+  "highlights": {
+    "eliminations": 5,
+    "finalMargin": null,
+    "videoSeconds": 66.9,
+    "score": 15,
+    "gamesPreviewed": 6
+  },
+  "file": {
+    "name": "ZW-20261212-2.mp4",
+    "at": "2026-12-09T21:16:03+01:00",
+    "ok": true,
+    "problems": [],
+    "duration": 66.9,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "videoCodec": "h264",
+    "audioCodec": "aac",
+    "sizeMB": 16.31,
+    "sha256": "36cecdc3ba74ff9bfb5d63157f34959c92ce3daa143f21c640393102dffe0cda",
+    "luminance": [
+      95.9,
+      88.5,
+      85.7,
+      87.6,
+      27.6
+    ]
+  }
+}
