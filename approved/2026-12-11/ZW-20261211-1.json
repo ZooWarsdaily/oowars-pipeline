@@ -1,0 +1,56 @@
+{
+  "id": "ZW-20261211-1",
+  "game": "Musical Chairs 3D",
+  "publishDate": "2026-12-11",
+  "slot": 1,
+  "time": "12:30",
+  "timezone": "Europe/Paris",
+  "seed": 1756171396,
+  "theme": "jungle",
+  "winner": "wolf",
+  "eliminationOrder": [
+    "fox",
+    "panda",
+    "lion",
+    "bull",
+    "gorilla",
+    "bear",
+    "tiger"
+  ],
+  "highlights": {
+    "shoves": 14,
+    "shovesPerRound": [
+      7,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "gameSeconds": 65.92,
+    "score": 35.54,
+    "gamesSimulated": 600
+  },
+  "file": {
+    "name": "ZW-20261211-1.mp4",
+    "at": "2026-12-09T20:52:55+01:00",
+    "ok": true,
+    "problems": [],
+    "duration": 65.93,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "videoCodec": "h264",
+    "audioCodec": "aac",
+    "sizeMB": 85.89,
+    "sha256": "48f5853687091ddeddb7ac3ea780eacc10e99cd29e86da3a6531f2c87da5215d",
+    "luminance": [
+      137.1,
+      140.4,
+      138.7,
+      153.4,
+      145.2
+    ]
+  }
+}

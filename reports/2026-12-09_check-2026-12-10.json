@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-10",
+  "mode": "live",
+  "verdict": "OK",
+  "confirmed": 6,
+  "expected": 6,
+  "ok": [
+    "ZW-20261210-1 (12:30, décor volcano) : vidéo validée, 55.57 s, 91.2 Mo",
+    "ZW-20261210-1 tiktok : programmée 10/12/2026 12:30:00 — post 6b171c7ac7bbb13d81daec84",
+    "ZW-20261210-1 youtube : programmée 10/12/2026 12:30:00 — post 6b171c7b5e784f6756d2dcec",
+    "ZW-20261210-2 (19:00, hot) : vidéo validée, 62.6 s, 15.21 Mo",
+    "ZW-20261210-2 tiktok : programmée 10/12/2026 19:00:00 — post 6b1718c848e0166de66cc258",
+    "ZW-20261210-2 youtube : programmée 10/12/2026 19:00:00 — post 6b1718c902be411e077887b0",
+    "ZW-20261210-3 (16:00, color) : vidéo validée, 66.9 s, 13.61 Mo",
+    "ZW-20261210-3 tiktok : programmée 10/12/2026 16:00:00 — post 6b1718cb505fea916557b05c",
+    "ZW-20261210-3 youtube : programmée 10/12/2026 16:00:00 — post 6b1718cc02be411e07788923"
+  ],
+  "issues": [],
+  "actions": [],
+  "manual": [],
+  "at": "2026-12-09T20:46:05+01:00"
+}
