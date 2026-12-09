@@ -1,0 +1,18 @@
+{
+  "channelId": "6af60dc162b70b94b00d05a1",
+  "schedulingType": "automatic",
+  "mode": "customScheduled",
+  "dueAt": "2026-12-12T12:30:00+01:00",
+  "text": "The final escape is insane 😤\nInfection chase on the frozen arena.\n\nWho deserved to win?\n🏆 Season 1 leader: Wolf (8 wins)\n\n#zoowars #infection #satisfying #simulation #whowouldwin",
+  "assets": [
+    {
+      "video": {
+        "url": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-12/ZW-20261212-1-tt.mp4",
+        "metadata": {
+          "thumbnailOffset": 3000
+        }
+      }
+    }
+  ],
+  "metadata": {}
+}
