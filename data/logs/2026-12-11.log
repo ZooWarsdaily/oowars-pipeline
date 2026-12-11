@@ -146,3 +146,11 @@
 2026-12-11T21:34:48+01:00 [publisher] ZW-20261214-3: youtube payload ready (live)
 2026-12-11T21:35:01+01:00 [publisher] ZW-20261214-3: youtube payload ready (live)
 2026-12-11T21:35:12+01:00 [publisher] ZW-20261214-3: youtube NOT confirmed ["no Buffer post id in the answer"]
+2026-12-11T21:36:12+01:00 [monitor] check 2026-12-12: OK (6/6) {"issues":0,"actions":0}
+2026-12-11T21:36:40+01:00 [publisher] ZW-20261211-1: tiktok published
+2026-12-11T21:36:40+01:00 [publisher] ZW-20261211-1: youtube published
+2026-12-11T21:36:40+01:00 [publisher] ZW-20261211-2: tiktok published
+2026-12-11T21:36:40+01:00 [publisher] ZW-20261211-2: youtube published
+2026-12-11T21:36:40+01:00 [publisher] ZW-20261211-3: tiktok published
+2026-12-11T21:37:07+01:00 [analytics] snapshot: 168 posts with metrics stored
+2026-12-11T21:37:14+01:00 [orchestrator] media pruned: ZW-20261211-1, ZW-20261211-2
