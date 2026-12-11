@@ -1,0 +1,37 @@
+{
+  "id": "ZW-20261213-4",
+  "game": "Weekly standings",
+  "publishDate": "2026-12-13",
+  "time": "18:00",
+  "timezone": "Europe/Paris",
+  "standings": {
+    "game": "standings",
+    "theme": "standings",
+    "season": 1,
+    "week": "2026-12-07",
+    "leader": "tiger",
+    "games": 44,
+    "weekGames": 7
+  },
+  "file": {
+    "name": "ZW-20261213-4.mp4",
+    "at": "2026-12-11T21:00:47+01:00",
+    "ok": true,
+    "problems": [],
+    "duration": 18,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "videoCodec": "h264",
+    "audioCodec": "aac",
+    "sizeMB": 3.01,
+    "sha256": "1c3c7f0b7823e1cc933433900e252a86f7eb2b1471553de6639ca4efcb622c57",
+    "luminance": [
+      51.6,
+      43.7,
+      null,
+      null,
+      43.7
+    ]
+  }
+}

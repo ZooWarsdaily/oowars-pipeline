@@ -1,0 +1,38 @@
+{
+  "id": "ZW-20261213-3",
+  "game": "Color War",
+  "publishDate": "2026-12-13",
+  "slot": 3,
+  "time": "16:00",
+  "timezone": "Europe/Paris",
+  "seed": 3491851983,
+  "winner": "Elephant",
+  "highlights": {
+    "eliminations": 5,
+    "finalMargin": null,
+    "videoSeconds": 66.9,
+    "score": 15,
+    "gamesPreviewed": 6
+  },
+  "file": {
+    "name": "ZW-20261213-3.mp4",
+    "at": "2026-12-11T21:00:29+01:00",
+    "ok": true,
+    "problems": [],
+    "duration": 66.9,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "videoCodec": "h264",
+    "audioCodec": "aac",
+    "sizeMB": 17.8,
+    "sha256": "8ed20ad0dc01ea73cb8e967e4e987bbfc0c63e9d89de802c0a30ec6407681613",
+    "luminance": [
+      95.8,
+      84.6,
+      83.7,
+      80,
+      28
+    ]
+  }
+}
