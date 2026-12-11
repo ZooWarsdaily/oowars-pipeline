@@ -1,0 +1,38 @@
+{
+  "id": "ZW-20261214-2",
+  "game": "Territory War",
+  "publishDate": "2026-12-14",
+  "slot": 2,
+  "time": "19:00",
+  "timezone": "Europe/Paris",
+  "seed": 1434840440,
+  "winner": "Tiger",
+  "highlights": {
+    "eliminations": 5,
+    "finalMargin": null,
+    "videoSeconds": 66.9,
+    "score": 15,
+    "gamesPreviewed": 6
+  },
+  "file": {
+    "name": "ZW-20261214-2.mp4",
+    "at": "2026-12-11T21:22:03+01:00",
+    "ok": true,
+    "problems": [],
+    "duration": 66.9,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "videoCodec": "h264",
+    "audioCodec": "aac",
+    "sizeMB": 16.66,
+    "sha256": "52047998c108da04640ae04ee474318ec31e818479c5a2bb42cdb15c6557312d",
+    "luminance": [
+      54.1,
+      85.2,
+      89.5,
+      92.3,
+      27.9
+    ]
+  }
+}

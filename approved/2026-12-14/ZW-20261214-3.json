@@ -1,0 +1,38 @@
+{
+  "id": "ZW-20261214-3",
+  "game": "Hot Potato 2D",
+  "publishDate": "2026-12-14",
+  "slot": 3,
+  "time": "16:00",
+  "timezone": "Europe/Paris",
+  "seed": 4235736844,
+  "winner": "Tiger",
+  "highlights": {
+    "eliminations": 5,
+    "finalMargin": null,
+    "videoSeconds": 65.2,
+    "score": 15,
+    "gamesPreviewed": 6
+  },
+  "file": {
+    "name": "ZW-20261214-3.mp4",
+    "at": "2026-12-11T21:24:28+01:00",
+    "ok": true,
+    "problems": [],
+    "duration": 65.3,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "videoCodec": "h264",
+    "audioCodec": "aac",
+    "sizeMB": 15.72,
+    "sha256": "8e6157c3028add5ffeb91239f1263477a9e8efe59e1463ccd4e92573e399e89e",
+    "luminance": [
+      34.5,
+      34.6,
+      37.6,
+      40.5,
+      20.1
+    ]
+  }
+}
