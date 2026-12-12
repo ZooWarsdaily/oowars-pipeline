@@ -56,3 +56,26 @@
 2026-12-12T21:06:31+01:00 [producer] ZW-20261215-3: rendered in 2 min
 2026-12-12T21:06:40+01:00 [producer] ZW-20261215-3: VALIDATED (66.9s, 17.46 MB)
 2026-12-12T21:06:40+01:00 [producer] run 2026-12-15 finished: ZW-20261215-1=validated ZW-20261215-2=validated ZW-20261215-3=validated
+2026-12-12T21:09:58+01:00 [tiktokcut] ZW-20261215-1: TikTok cut -1.8s ok []
+2026-12-12T21:10:14+01:00 [orchestrator] ZW-20261215-1: pushed to media branch
+2026-12-12T21:10:24+01:00 [publisher] ZW-20261215-1: uploaded (http sha256 ok) https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-15/ZW-20261215-1.mp4
+2026-12-12T21:10:24+01:00 [publisher] ZW-20261215-1: captions written
+2026-12-12T21:10:29+01:00 [publisher] ZW-20261215-1: tiktok payload ready (live)
+2026-12-12T21:10:45+01:00 [publisher] ZW-20261215-1: tiktok confirmed by Buffer, post 6b1daa3bbc9ba00e3286ead4 (scheduled)
+2026-12-12T21:10:49+01:00 [publisher] ZW-20261215-1: youtube payload ready (live)
+2026-12-12T21:11:03+01:00 [publisher] ZW-20261215-1: youtube confirmed by Buffer, post 6b1daa4ef30f22d706e753c5 (scheduled)
+2026-12-12T21:11:31+01:00 [tiktokcut] ZW-20261215-2: TikTok cut -1.8s ok []
+2026-12-12T21:11:40+01:00 [orchestrator] ZW-20261215-2: pushed to media branch
+2026-12-12T21:11:46+01:00 [publisher] ZW-20261215-2: uploaded (http sha256 ok) https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-15/ZW-20261215-2.mp4
+2026-12-12T21:11:46+01:00 [publisher] ZW-20261215-2: captions written
+2026-12-12T21:11:56+01:00 [publisher] ZW-20261215-2: tiktok payload ready (live)
+2026-12-12T21:12:10+01:00 [publisher] ZW-20261215-2: tiktok confirmed by Buffer, post 6b1daa91f30f22d706e76cd8 (scheduled)
+2026-12-12T21:12:20+01:00 [publisher] ZW-20261215-2: youtube payload ready (live)
+2026-12-12T21:12:35+01:00 [publisher] ZW-20261215-2: youtube confirmed by Buffer, post 6b1daaab466ad54a078af887 (scheduled)
+2026-12-12T21:13:06+01:00 [tiktokcut] ZW-20261215-3: TikTok cut -1.8s ok []
+2026-12-12T21:13:16+01:00 [orchestrator] ZW-20261215-3: pushed to media branch
+2026-12-12T21:13:23+01:00 [publisher] ZW-20261215-3: uploaded (http sha256 ok) https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-15/ZW-20261215-3.mp4
+2026-12-12T21:13:23+01:00 [publisher] ZW-20261215-3: captions written
+2026-12-12T21:13:38+01:00 [publisher] ZW-20261215-3: tiktok payload ready (live)
+2026-12-12T21:13:51+01:00 [publisher] ZW-20261215-3: tiktok confirmed by Buffer, post 6b1daaf6bc9ba00e32870bfd (scheduled)
+2026-12-12T21:14:05+01:00 [publisher] ZW-20261215-3: youtube payload ready (live)
