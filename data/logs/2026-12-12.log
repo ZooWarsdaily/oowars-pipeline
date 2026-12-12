@@ -79,3 +79,5 @@
 2026-12-12T21:13:38+01:00 [publisher] ZW-20261215-3: tiktok payload ready (live)
 2026-12-12T21:13:51+01:00 [publisher] ZW-20261215-3: tiktok confirmed by Buffer, post 6b1daaf6bc9ba00e32870bfd (scheduled)
 2026-12-12T21:14:05+01:00 [publisher] ZW-20261215-3: youtube payload ready (live)
+2026-12-12T21:14:42+01:00 [monitor] check 2026-12-13: À CORRIGER (6/8) {"issues":2,"actions":2}
+2026-12-12T21:14:48+01:00 [orchestrator] media pruned: ZW-20261212-3
