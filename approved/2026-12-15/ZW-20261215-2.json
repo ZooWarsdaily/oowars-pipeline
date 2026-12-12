@@ -1,0 +1,38 @@
+{
+  "id": "ZW-20261215-2",
+  "game": "Color War",
+  "publishDate": "2026-12-15",
+  "slot": 2,
+  "time": "19:00",
+  "timezone": "Europe/Paris",
+  "seed": 2638866167,
+  "winner": "Rhino",
+  "highlights": {
+    "eliminations": 5,
+    "finalMargin": null,
+    "videoSeconds": 66.9,
+    "score": 15,
+    "gamesPreviewed": 6
+  },
+  "file": {
+    "name": "ZW-20261215-2.mp4",
+    "at": "2026-12-12T21:03:17+01:00",
+    "ok": true,
+    "problems": [],
+    "duration": 66.9,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "videoCodec": "h264",
+    "audioCodec": "aac",
+    "sizeMB": 15.31,
+    "sha256": "64fc0151a3c9552d000a03720ed6eca4347256bbd7561efd97eedb14bd8ccabc",
+    "luminance": [
+      95.8,
+      83.5,
+      81.9,
+      80.1,
+      26.4
+    ]
+  }
+}
