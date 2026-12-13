@@ -1,0 +1,976 @@
+{
+  "weekStart": "2026-12-06",
+  "weekEnd": "2026-12-12",
+  "posts": 36,
+  "prevPosts": 34,
+  "totals": {
+    "views": 16583,
+    "prevViews": 16727,
+    "likes": 103,
+    "comments": 6
+  },
+  "byPlatform": {
+    "youtube": {
+      "n": 14,
+      "medianViews": 895,
+      "medianLikes": 5.5,
+      "medianAvgWatchSec": null,
+      "totalViews": 10729
+    },
+    "tiktok": {
+      "n": 22,
+      "medianViews": 225.5,
+      "medianLikes": 1,
+      "medianAvgWatchSec": 6.05,
+      "totalViews": 5854
+    }
+  },
+  "byGame": {
+    "infection3d": {
+      "n": 6,
+      "medianViews": 241.5,
+      "medianLikes": 1.5,
+      "medianAvgWatchSec": 6.025,
+      "totalViews": 2873
+    },
+    "territory": {
+      "n": 9,
+      "medianViews": 251,
+      "medianLikes": 3,
+      "medianAvgWatchSec": 7.33,
+      "totalViews": 3618
+    },
+    "hotpotato3d": {
+      "n": 1,
+      "medianViews": 237,
+      "medianLikes": 0,
+      "medianAvgWatchSec": 2.78,
+      "totalViews": 237
+    },
+    "colorwar": {
+      "n": 8,
+      "medianViews": 298,
+      "medianLikes": 1.5,
+      "medianAvgWatchSec": 6.54,
+      "totalViews": 3330
+    },
+    "musicalchairs3d": {
+      "n": 6,
+      "medianViews": 627.5,
+      "medianLikes": 3,
+      "medianAvgWatchSec": 4.28,
+      "totalViews": 3684
+    },
+    "hotpotato2d": {
+      "n": 6,
+      "medianViews": 375.5,
+      "medianLikes": 2,
+      "medianAvgWatchSec": 5.9350000000000005,
+      "totalViews": 2841
+    }
+  },
+  "byGamePlatform": {
+    "infection3d / youtube": {
+      "n": 2,
+      "medianViews": 1049,
+      "medianLikes": 7,
+      "medianAvgWatchSec": null,
+      "totalViews": 2115
+    },
+    "infection3d / tiktok": {
+      "n": 4,
+      "medianViews": 205.5,
+      "medianLikes": 0.5,
+      "medianAvgWatchSec": 6.025,
+      "totalViews": 758
+    },
+    "territory / youtube": {
+      "n": 4,
+      "medianViews": 493,
+      "medianLikes": 6,
+      "medianAvgWatchSec": null,
+      "totalViews": 2433
+    },
+    "territory / tiktok": {
+      "n": 5,
+      "medianViews": 228,
+      "medianLikes": 1,
+      "medianAvgWatchSec": 7.33,
+      "totalViews": 1185
+    },
+    "hotpotato3d / tiktok": {
+      "n": 1,
+      "medianViews": 237,
+      "medianLikes": 0,
+      "medianAvgWatchSec": 2.78,
+      "totalViews": 237
+    },
+    "colorwar / tiktok": {
+      "n": 5,
+      "medianViews": 236,
+      "medianLikes": 0,
+      "medianAvgWatchSec": 6.54,
+      "totalViews": 1612
+    },
+    "musicalchairs3d / youtube": {
+      "n": 3,
+      "medianViews": 928,
+      "medianLikes": 4,
+      "medianAvgWatchSec": null,
+      "totalViews": 2828
+    },
+    "musicalchairs3d / tiktok": {
+      "n": 3,
+      "medianViews": 265,
+      "medianLikes": 2,
+      "medianAvgWatchSec": 4.28,
+      "totalViews": 856
+    },
+    "colorwar / youtube": {
+      "n": 3,
+      "medianViews": 343,
+      "medianLikes": 3,
+      "medianAvgWatchSec": null,
+      "totalViews": 1718
+    },
+    "hotpotato2d / youtube": {
+      "n": 2,
+      "medianViews": 795.5,
+      "medianLikes": 7,
+      "medianAvgWatchSec": null,
+      "totalViews": 1635
+    },
+    "hotpotato2d / tiktok": {
+      "n": 4,
+      "medianViews": 200.5,
+      "medianLikes": 0.5,
+      "medianAvgWatchSec": 5.9350000000000005,
+      "totalViews": 1206
+    }
+  },
+  "bySlot": {
+    "12:30": {
+      "n": 3,
+      "medianViews": 1019,
+      "medianLikes": 7,
+      "medianAvgWatchSec": null,
+      "totalViews": 2984
+    },
+    "12:31": {
+      "n": 3,
+      "medianViews": 928,
+      "medianLikes": 4,
+      "medianAvgWatchSec": 8.26,
+      "totalViews": 2226
+    },
+    "16:00": {
+      "n": 1,
+      "medianViews": 1088,
+      "medianLikes": 9,
+      "medianAvgWatchSec": null,
+      "totalViews": 1092
+    },
+    "16:05": {
+      "n": 2,
+      "medianViews": 389.5,
+      "medianLikes": 2.5,
+      "medianAvgWatchSec": 9.84,
+      "totalViews": 814
+    },
+    "18:05": {
+      "n": 1,
+      "medianViews": 237,
+      "medianLikes": 0,
+      "medianAvgWatchSec": 2.78,
+      "totalViews": 237
+    },
+    "19:05": {
+      "n": 2,
+      "medianViews": 649.5,
+      "medianLikes": 5,
+      "medianAvgWatchSec": 6.54,
+      "totalViews": 1308
+    },
+    "12:33": {
+      "n": 1,
+      "medianViews": 393,
+      "medianLikes": 0,
+      "medianAvgWatchSec": 4.28,
+      "totalViews": 393
+    },
+    "16:04": {
+      "n": 1,
+      "medianViews": 1092,
+      "medianLikes": 8,
+      "medianAvgWatchSec": null,
+      "totalViews": 1098
+    },
+    "16:07": {
+      "n": 3,
+      "medianViews": 223,
+      "medianLikes": 0,
+      "medianAvgWatchSec": 6.77,
+      "totalViews": 762
+    },
+    "19:06": {
+      "n": 5,
+      "medianViews": 253,
+      "medianLikes": 3,
+      "medianAvgWatchSec": 7.11,
+      "totalViews": 1789
+    },
+    "12:32": {
+      "n": 5,
+      "medianViews": 197,
+      "medianLikes": 2,
+      "medianAvgWatchSec": 5.77,
+      "totalViews": 954
+    },
+    "19:07": {
+      "n": 2,
+      "medianViews": 203,
+      "medianLikes": 0.5,
+      "medianAvgWatchSec": 5.32,
+      "totalViews": 406
+    },
+    "16:06": {
+      "n": 3,
+      "medianViews": 343,
+      "medianLikes": 2,
+      "medianAvgWatchSec": 6.485,
+      "totalViews": 1084
+    },
+    "19:08": {
+      "n": 1,
+      "medianViews": 651,
+      "medianLikes": 4,
+      "medianAvgWatchSec": 6.84,
+      "totalViews": 651
+    },
+    "16:08": {
+      "n": 1,
+      "medianViews": 186,
+      "medianLikes": 1,
+      "medianAvgWatchSec": 6,
+      "totalViews": 186
+    },
+    "19:04": {
+      "n": 1,
+      "medianViews": 242,
+      "medianLikes": 3,
+      "medianAvgWatchSec": null,
+      "totalViews": 242
+    },
+    "16:03": {
+      "n": 1,
+      "medianViews": 357,
+      "medianLikes": 1,
+      "medianAvgWatchSec": null,
+      "totalViews": 357
+    }
+  },
+  "byWeekday": {
+    "Sun": {
+      "n": 6,
+      "medianViews": 258.5,
+      "medianLikes": 1,
+      "medianAvgWatchSec": 7.4,
+      "totalViews": 3119
+    },
+    "Mon": {
+      "n": 6,
+      "medianViews": 824.5,
+      "medianLikes": 3.5,
+      "medianAvgWatchSec": 6.77,
+      "totalViews": 4762
+    },
+    "Tue": {
+      "n": 5,
+      "medianViews": 228,
+      "medianLikes": 1,
+      "medianAvgWatchSec": 6.67,
+      "totalViews": 1950
+    },
+    "Wed": {
+      "n": 5,
+      "medianViews": 565,
+      "medianLikes": 4,
+      "medianAvgWatchSec": 6.84,
+      "totalViews": 2628
+    },
+    "Thu": {
+      "n": 5,
+      "medianViews": 217,
+      "medianLikes": 2,
+      "medianAvgWatchSec": 5.77,
+      "totalViews": 2003
+    },
+    "Fri": {
+      "n": 5,
+      "medianViews": 197,
+      "medianLikes": 3,
+      "medianAvgWatchSec": 4.76,
+      "totalViews": 1684
+    },
+    "Sat": {
+      "n": 4,
+      "medianViews": 40,
+      "medianLikes": 0,
+      "medianAvgWatchSec": 0,
+      "totalViews": 437
+    }
+  },
+  "byDecor": {
+    "standings": {
+      "n": 1,
+      "medianViews": 237,
+      "medianLikes": 0,
+      "medianAvgWatchSec": 2.78,
+      "totalViews": 237
+    }
+  },
+  "byHook": {
+    "Who Stays Clean the Longest?": {
+      "n": 1,
+      "medianViews": 1019,
+      "medianLikes": 7,
+      "medianAvgWatchSec": null,
+      "totalViews": 1036
+    },
+    "1 infected… then 2… then 7 😳": {
+      "n": 2,
+      "medianViews": 241.5,
+      "medianLikes": 1.5,
+      "medianAvgWatchSec": 7.015,
+      "totalViews": 484
+    },
+    "Territory War: Last Animal Standing": {
+      "n": 1,
+      "medianViews": 1088,
+      "medianLikes": 9,
+      "medianAvgWatchSec": null,
+      "totalViews": 1092
+    },
+    "Who will own the map? 🎨": {
+      "n": 1,
+      "medianViews": 251,
+      "medianLikes": 1,
+      "medianAvgWatchSec": 9.84,
+      "totalViews": 251
+    },
+    "Tiger leads Season 1! 👑": {
+      "n": 1,
+      "medianViews": 237,
+      "medianLikes": 0,
+      "medianAvgWatchSec": 2.78,
+      "totalViews": 237
+    },
+    "The board is a battlefield 🟦": {
+      "n": 1,
+      "medianViews": 236,
+      "medianLikes": 0,
+      "medianAvgWatchSec": 6.54,
+      "totalViews": 236
+    },
+    "Animal Musical Chairs – Who Gets Left Standing?": {
+      "n": 1,
+      "medianViews": 1020,
+      "medianLikes": 4,
+      "medianAvgWatchSec": null,
+      "totalViews": 1031
+    },
+    "Musical chairs, animal edition 🎶": {
+      "n": 1,
+      "medianViews": 393,
+      "medianLikes": 0,
+      "medianAvgWatchSec": 4.28,
+      "totalViews": 393
+    },
+    "Color War: Which Color Takes the Board?": {
+      "n": 1,
+      "medianViews": 1092,
+      "medianLikes": 8,
+      "medianAvgWatchSec": null,
+      "totalViews": 1098
+    },
+    "Six colors, one winner 🏆": {
+      "n": 1,
+      "medianViews": 539,
+      "medianLikes": 0,
+      "medianAvgWatchSec": 6.77,
+      "totalViews": 539
+    },
+    "Animal Hot Potato – Run From the Bomb": {
+      "n": 2,
+      "medianViews": 795.5,
+      "medianLikes": 7,
+      "medianAvgWatchSec": null,
+      "totalViews": 1635
+    },
+    "Tag, run, explode 💥": {
+      "n": 1,
+      "medianViews": 629,
+      "medianLikes": 3,
+      "medianAvgWatchSec": 7.11,
+      "totalViews": 629
+    },
+    "Run from the pack 🏃💨": {
+      "n": 1,
+      "medianViews": 194,
+      "medianLikes": 0,
+      "medianAvgWatchSec": 5.95,
+      "totalViews": 194
+    },
+    "Pass it or BOOM 💣": {
+      "n": 1,
+      "medianViews": 223,
+      "medianLikes": 0,
+      "medianAvgWatchSec": 7.34,
+      "totalViews": 223
+    },
+    "Who Will Own the Map? Animal Territory War": {
+      "n": 1,
+      "medianViews": 629,
+      "medianLikes": 9,
+      "medianAvgWatchSec": null,
+      "totalViews": 742
+    },
+    "Biggest territory wins 🗺️": {
+      "n": 2,
+      "medianViews": 184.5,
+      "medianLikes": 2,
+      "medianAvgWatchSec": 7,
+      "totalViews": 369
+    },
+    "Zoo Wars: Musical Chairs Showdown": {
+      "n": 1,
+      "medianViews": 862,
+      "medianLikes": 7,
+      "medianAvgWatchSec": null,
+      "totalViews": 869
+    },
+    "8 animals, 7 cushions 🪑": {
+      "n": 1,
+      "medianViews": 265,
+      "medianLikes": 2,
+      "medianAvgWatchSec": 5.71,
+      "totalViews": 266
+    },
+    "Watch the map change hands 👀": {
+      "n": 1,
+      "medianViews": 565,
+      "medianLikes": 4,
+      "medianAvgWatchSec": 8.21,
+      "totalViews": 565
+    },
+    "Every Hit Steals a Tile! Color War": {
+      "n": 1,
+      "medianViews": 253,
+      "medianLikes": 3,
+      "medianAvgWatchSec": null,
+      "totalViews": 277
+    },
+    "Watch the colors fight 👀": {
+      "n": 1,
+      "medianViews": 651,
+      "medianLikes": 4,
+      "medianAvgWatchSec": 6.84,
+      "totalViews": 651
+    },
+    "Animal Infection – Pick Your Survivor": {
+      "n": 1,
+      "medianViews": 1079,
+      "medianLikes": 7,
+      "medianAvgWatchSec": null,
+      "totalViews": 1079
+    },
+    "Color War: Last Color Standing": {
+      "n": 1,
+      "medianViews": 343,
+      "medianLikes": 2,
+      "medianAvgWatchSec": null,
+      "totalViews": 343
+    },
+    "Which color takes over the board? 🟥🟦🟩": {
+      "n": 1,
+      "medianViews": 186,
+      "medianLikes": 1,
+      "medianAvgWatchSec": 6,
+      "totalViews": 186
+    },
+    "Nobody wants this bomb 😬": {
+      "n": 1,
+      "medianViews": 178,
+      "medianLikes": 0,
+      "medianAvgWatchSec": 3.97,
+      "totalViews": 178
+    },
+    "Animal Musical Chairs – Pick Your Fighter": {
+      "n": 1,
+      "medianViews": 928,
+      "medianLikes": 4,
+      "medianAvgWatchSec": null,
+      "totalViews": 928
+    },
+    "The last cushion is a war zone 😤": {
+      "n": 1,
+      "medianViews": 197,
+      "medianLikes": 2,
+      "medianAvgWatchSec": 3.93,
+      "totalViews": 197
+    },
+    "Who survives the last explosion? 💣": {
+      "n": 1,
+      "medianViews": 176,
+      "medianLikes": 1,
+      "medianAvgWatchSec": 4.76,
+      "totalViews": 176
+    },
+    "6 Animals Fight for the Map": {
+      "n": 1,
+      "medianViews": 242,
+      "medianLikes": 3,
+      "medianAvgWatchSec": null,
+      "totalViews": 242
+    },
+    "The final escape is insane 😤": {
+      "n": 1,
+      "medianViews": 80,
+      "medianLikes": 0,
+      "medianAvgWatchSec": 6.1,
+      "totalViews": 80
+    },
+    "Which Animal Conquers the Map?": {
+      "n": 1,
+      "medianViews": 357,
+      "medianLikes": 1,
+      "medianAvgWatchSec": null,
+      "totalViews": 357
+    },
+    "The map keeps shrinking… 😳": {
+      "n": 1,
+      "medianViews": 0,
+      "medianLikes": 0,
+      "medianAvgWatchSec": 0,
+      "totalViews": 0
+    },
+    "Last place is out every 12 seconds ⏱️": {
+      "n": 1,
+      "medianViews": 0,
+      "medianLikes": 0,
+      "medianAvgWatchSec": 0,
+      "totalViews": 0
+    }
+  },
+  "byQuestion": {
+    "Which animal should get a rematch?\n🏆 Season 1 leader: Tiger (7 wins)": {
+      "n": 1,
+      "medianViews": 266,
+      "medianLikes": 1,
+      "medianAvgWatchSec": 8.26,
+      "totalViews": 267
+    },
+    "Who deserved to win?": {
+      "n": 1,
+      "medianViews": 251,
+      "medianLikes": 1,
+      "medianAvgWatchSec": 9.84,
+      "totalViews": 251
+    },
+    "Who wins next week? Comment your animal 👇": {
+      "n": 1,
+      "medianViews": 237,
+      "medianLikes": 0,
+      "medianAvgWatchSec": 2.78,
+      "totalViews": 237
+    },
+    "Rate this final from 1 to 10 👇": {
+      "n": 2,
+      "medianViews": 400.5,
+      "medianLikes": 2,
+      "medianAvgWatchSec": 7.375,
+      "totalViews": 801
+    },
+    "Who was the sneakiest player?\n🏆 Season 1 leader: Tiger (7 wins)": {
+      "n": 1,
+      "medianViews": 393,
+      "medianLikes": 0,
+      "medianAvgWatchSec": 4.28,
+      "totalViews": 393
+    },
+    "Which animal are you rooting for next time?": {
+      "n": 1,
+      "medianViews": 539,
+      "medianLikes": 0,
+      "medianAvgWatchSec": 6.77,
+      "totalViews": 539
+    },
+    "Comment your animal before the end 👀": {
+      "n": 3,
+      "medianViews": 186,
+      "medianLikes": 1,
+      "medianAvgWatchSec": 6,
+      "totalViews": 815
+    },
+    "Did your animal survive? 👇\n🏆 Season 1: Tiger & Wolf tied at the top (7 wins)": {
+      "n": 1,
+      "medianViews": 194,
+      "medianLikes": 0,
+      "medianAvgWatchSec": 5.95,
+      "totalViews": 194
+    },
+    "Which animal should get a rematch?": {
+      "n": 2,
+      "medianViews": 182,
+      "medianLikes": 1.5,
+      "medianAvgWatchSec": 7.335,
+      "totalViews": 364
+    },
+    "Did you guess the winner?": {
+      "n": 2,
+      "medianViews": 114,
+      "medianLikes": 0.5,
+      "medianAvgWatchSec": 3.335,
+      "totalViews": 228
+    },
+    "Who was the sneakiest player?\n🏆 Season 1: Tiger & Wolf tied at the top (7 wins)": {
+      "n": 1,
+      "medianViews": 265,
+      "medianLikes": 2,
+      "medianAvgWatchSec": 5.71,
+      "totalViews": 266
+    },
+    "Call your winner in the comments 👇": {
+      "n": 2,
+      "medianViews": 413.5,
+      "medianLikes": 2.5,
+      "medianAvgWatchSec": 5.8,
+      "totalViews": 827
+    },
+    "Did you guess the winner?\n🏆 Season 1: Tiger & Panda & Wolf tied at the top (7 wins)": {
+      "n": 1,
+      "medianViews": 217,
+      "medianLikes": 2,
+      "medianAvgWatchSec": 5.77,
+      "totalViews": 217
+    },
+    "Who did you pick? 👇": {
+      "n": 1,
+      "medianViews": 178,
+      "medianLikes": 0,
+      "medianAvgWatchSec": 3.97,
+      "totalViews": 178
+    },
+    "Who was the sneakiest player?\n🏆 Season 1: Tiger & Panda & Wolf tied at the top (7 wins)": {
+      "n": 1,
+      "medianViews": 197,
+      "medianLikes": 2,
+      "medianAvgWatchSec": 3.93,
+      "totalViews": 197
+    },
+    "Who deserved to win?\n🏆 Season 1 leader: Wolf (8 wins)": {
+      "n": 1,
+      "medianViews": 80,
+      "medianLikes": 0,
+      "medianAvgWatchSec": 6.1,
+      "totalViews": 80
+    }
+  },
+  "top": [
+    {
+      "postId": "6b15449d6f7991d6c53c281f",
+      "platform": "youtube",
+      "date": "2026-12-07",
+      "weekday": "Mon",
+      "time": "16:04",
+      "inWeek": true,
+      "videoId": "ZW-20261207-3",
+      "auto": true,
+      "game": "colorwar",
+      "decor": "",
+      "winner": "Gorilla",
+      "slot": "16:00",
+      "hook": "Color War: Which Color Takes the Board?",
+      "question": "",
+      "intensity": 15,
+      "duration": 66.9,
+      "views": 1098,
+      "likes": 8,
+      "comments": 0,
+      "shares": null,
+      "reach": null,
+      "avgWatchSec": null,
+      "watchMin": null,
+      "ageHours": 138.9,
+      "views48h": 1092,
+      "views7d": 1098,
+      "likes48h": 8
+    },
+    {
+      "postId": "6b15448a1835e1e9e9421b2f",
+      "platform": "youtube",
+      "date": "2026-12-06",
+      "weekday": "Sun",
+      "time": "16:00",
+      "inWeek": true,
+      "videoId": "ZW-20261206-3",
+      "auto": true,
+      "game": "territory",
+      "decor": "",
+      "winner": "Tiger",
+      "slot": "16:00",
+      "hook": "Territory War: Last Animal Standing",
+      "question": "",
+      "intensity": 15,
+      "duration": 66.9,
+      "views": 1092,
+      "likes": 9,
+      "comments": 0,
+      "shares": null,
+      "reach": null,
+      "avgWatchSec": null,
+      "watchMin": null,
+      "ageHours": 163,
+      "views48h": 1088,
+      "views7d": 1092,
+      "likes48h": 9
+    },
+    {
+      "postId": "6b171c7b5e784f6756d2dcec",
+      "platform": "youtube",
+      "date": "2026-12-10",
+      "weekday": "Thu",
+      "time": "12:30",
+      "inWeek": true,
+      "videoId": "ZW-20261210-1",
+      "auto": true,
+      "game": "infection3d",
+      "decor": "volcano",
+      "winner": "gorilla",
+      "slot": "12:30",
+      "hook": "Animal Infection – Pick Your Survivor",
+      "question": "",
+      "intensity": 33.52,
+      "duration": 55.57,
+      "views": 1079,
+      "likes": 7,
+      "comments": 0,
+      "shares": null,
+      "reach": null,
+      "avgWatchSec": null,
+      "watchMin": null,
+      "ageHours": 70.5,
+      "views48h": 1079,
+      "views7d": null,
+      "likes48h": 7
+    },
+    {
+      "postId": "6b131c18e6d8f4e4b9a54b0d",
+      "platform": "youtube",
+      "date": "2026-12-07",
+      "weekday": "Mon",
+      "time": "19:05",
+      "inWeek": true,
+      "videoId": "ZW-20261207-2",
+      "auto": true,
+      "game": "hotpotato2d",
+      "decor": "",
+      "winner": "Snake",
+      "slot": "19:00",
+      "hook": "Animal Hot Potato – Run From the Bomb",
+      "question": "",
+      "intensity": 15,
+      "duration": 62.3,
+      "views": 1072,
+      "likes": 10,
+      "comments": 1,
+      "shares": null,
+      "reach": null,
+      "avgWatchSec": null,
+      "watchMin": null,
+      "ageHours": 135.9,
+      "views48h": 1063,
+      "views7d": 1072,
+      "likes48h": 10
+    },
+    {
+      "postId": "6b131c046a4ff8487faff6d7",
+      "platform": "youtube",
+      "date": "2026-12-07",
+      "weekday": "Mon",
+      "time": "12:31",
+      "inWeek": true,
+      "videoId": "ZW-20261207-1",
+      "auto": true,
+      "game": "musicalchairs3d",
+      "decor": "jungle",
+      "winner": "wolf",
+      "slot": "12:30",
+      "hook": "Animal Musical Chairs – Who Gets Left Standing?",
+      "question": "",
+      "intensity": 33.72,
+      "duration": 61.57,
+      "views": 1031,
+      "likes": 4,
+      "comments": 0,
+      "shares": null,
+      "reach": null,
+      "avgWatchSec": null,
+      "watchMin": null,
+      "ageHours": 142.5,
+      "views48h": 1020,
+      "views7d": 1031,
+      "likes48h": 3
+    }
+  ],
+  "flop": [
+    {
+      "postId": "6b19b85bc4e74e9961ac9594",
+      "platform": "tiktok",
+      "date": "2026-12-12",
+      "weekday": "Sat",
+      "time": "16:07",
+      "inWeek": true,
+      "videoId": "ZW-20261212-3",
+      "auto": true,
+      "game": "territory",
+      "decor": "",
+      "winner": "Lion",
+      "slot": "16:00",
+      "hook": "The map keeps shrinking… 😳",
+      "question": "Did you guess the winner?",
+      "intensity": 15,
+      "duration": 66.9,
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "reach": 0,
+      "avgWatchSec": 0,
+      "watchMin": 0,
+      "ageHours": 18.9,
+      "views48h": null,
+      "views7d": null,
+      "likes48h": null
+    },
+    {
+      "postId": "6b19b859c4e74e9961ac94c0",
+      "platform": "tiktok",
+      "date": "2026-12-12",
+      "weekday": "Sat",
+      "time": "19:06",
+      "inWeek": true,
+      "videoId": "ZW-20261212-2",
+      "auto": true,
+      "game": "colorwar",
+      "decor": "",
+      "winner": "Tiger",
+      "slot": "19:00",
+      "hook": "Last place is out every 12 seconds ⏱️",
+      "question": "Comment your animal before the end 👀",
+      "intensity": 15,
+      "duration": 66.9,
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "reach": 0,
+      "avgWatchSec": 0,
+      "watchMin": 0,
+      "ageHours": 15.9,
+      "views48h": null,
+      "views7d": null,
+      "likes48h": null
+    },
+    {
+      "postId": "6b19b8570fc1e806a47741f9",
+      "platform": "tiktok",
+      "date": "2026-12-12",
+      "weekday": "Sat",
+      "time": "12:32",
+      "inWeek": true,
+      "videoId": "ZW-20261212-1",
+      "auto": true,
+      "game": "infection3d",
+      "decor": "ice",
+      "winner": "fox",
+      "slot": "12:30",
+      "hook": "The final escape is insane 😤",
+      "question": "Who deserved to win?\n🏆 Season 1 leader: Wolf (8 wins)",
+      "intensity": 32.59,
+      "duration": 57.67,
+      "views": 80,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "reach": 0,
+      "avgWatchSec": 6.1,
+      "watchMin": 8.85,
+      "ageHours": 22.4,
+      "views48h": null,
+      "views7d": null,
+      "likes48h": null
+    },
+    {
+      "postId": "6b19b4cfa7edc30928c196b6",
+      "platform": "tiktok",
+      "date": "2026-12-11",
+      "weekday": "Fri",
+      "time": "19:06",
+      "inWeek": true,
+      "videoId": "ZW-20261211-2",
+      "auto": true,
+      "game": "territory",
+      "decor": "",
+      "winner": "Snake",
+      "slot": "19:00",
+      "hook": "Biggest territory wins 🗺️",
+      "question": "Which animal should get a rematch?",
+      "intensity": 15,
+      "duration": 66.9,
+      "views": 141,
+      "likes": 3,
+      "comments": 0,
+      "shares": 0,
+      "reach": 0,
+      "avgWatchSec": 7.33,
+      "watchMin": 18.68,
+      "ageHours": 39.9,
+      "views48h": 141,
+      "views7d": null,
+      "likes48h": 3
+    },
+    {
+      "postId": "6b19b4d1c4e74e9961ab905d",
+      "platform": "tiktok",
+      "date": "2026-12-11",
+      "weekday": "Fri",
+      "time": "16:06",
+      "inWeek": true,
+      "videoId": "ZW-20261211-3",
+      "auto": true,
+      "game": "hotpotato2d",
+      "decor": "",
+      "winner": "Lion",
+      "slot": "16:00",
+      "hook": "Who survives the last explosion? 💣",
+      "question": "Call your winner in the comments 👇",
+      "intensity": 15,
+      "duration": 63.4,
+      "views": 176,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "reach": 0,
+      "avgWatchSec": 4.76,
+      "watchMin": 16.18,
+      "ageHours": 42.9,
+      "views48h": 176,
+      "views7d": null,
+      "likes48h": 1
+    }
+  ],
+  "dataWarnings": [
+    "4 posts have no 48 h capture yet: latest value used."
+  ]
+}

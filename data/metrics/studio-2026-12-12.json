@@ -1,0 +1,483 @@
+{
+ "capturedAt": "2026-12-13T11:40:00+01:00",
+ "source": "navigateur integre, lecture seule ; TikTok Studio : 22/22 videos (page Analytics de chaque video) ; YouTube Studio : liste Shorts (vues) + 'ont continue de regarder' des 14 Shorts + apercu de la chaine",
+ "tiktok": {
+  "newFollowersWeek": 2,
+  "videos": [
+   {
+    "platform": "tiktok",
+    "date": "2026-12-06",
+    "time": "12:31",
+    "videoId": "ZW-20261206-1",
+    "tiktokId": "7716152107027483937",
+    "cut": true,
+    "views": 267,
+    "avgWatchSec": 8.26,
+    "fullWatchPct": 1.3,
+    "newFollowers": 0,
+    "dropOff": "0:01",
+    "traffic": {
+     "pourToi": 0.997
+    }
+   },
+   {
+    "platform": "tiktok",
+    "date": "2026-12-06",
+    "time": "16:03",
+    "videoId": "ZW-20261206-3",
+    "tiktokId": "7716207034420448551",
+    "cut": true,
+    "views": 254,
+    "avgWatchSec": 9.96,
+    "fullWatchPct": 1.0,
+    "newFollowers": 0,
+    "dropOff": "0:01",
+    "traffic": {
+     "pourToi": 1.0
+    }
+   },
+   {
+    "platform": "tiktok",
+    "date": "2026-12-06",
+    "time": "18:04",
+    "videoId": "ZW-20261206-4",
+    "tiktokId": "7716238137504189735",
+    "cut": true,
+    "views": 237,
+    "avgWatchSec": 2.78,
+    "fullWatchPct": 0.7,
+    "newFollowers": 1,
+    "dropOff": "0:01",
+    "traffic": {
+     "pourToi": 1.0
+    }
+   },
+   {
+    "platform": "tiktok",
+    "date": "2026-12-06",
+    "time": "19:04",
+    "videoId": "ZW-20261206-2",
+    "tiktokId": "7716253487394245921",
+    "cut": true,
+    "views": 237,
+    "avgWatchSec": 6.7,
+    "fullWatchPct": 0.7,
+    "newFollowers": 0,
+    "dropOff": "0:01",
+    "traffic": {
+     "pourToi": 0.9940000000000001
+    }
+   },
+   {
+    "platform": "tiktok",
+    "date": "2026-12-07",
+    "time": "12:33",
+    "videoId": "ZW-20261207-1",
+    "tiktokId": "7716523396518956321",
+    "cut": true,
+    "views": 393,
+    "avgWatchSec": 4.28,
+    "fullWatchPct": 0.4,
+    "newFollowers": 0,
+    "dropOff": "0:01",
+    "traffic": {
+     "pourToi": 0.998
+    }
+   },
+   {
+    "platform": "tiktok",
+    "date": "2026-12-07",
+    "time": "16:05",
+    "videoId": "ZW-20261207-3",
+    "tiktokId": "7716578486739160359",
+    "cut": true,
+    "views": 539,
+    "avgWatchSec": 6.77,
+    "fullWatchPct": 0.3,
+    "newFollowers": 0,
+    "dropOff": "0:01",
+    "traffic": {
+     "pourToi": 1.0
+    }
+   },
+   {
+    "platform": "tiktok",
+    "date": "2026-12-07",
+    "time": "19:05",
+    "videoId": "ZW-20261207-2",
+    "tiktokId": "7716624917860519201",
+    "cut": true,
+    "views": 629,
+    "avgWatchSec": 7.11,
+    "fullWatchPct": 0.3,
+    "newFollowers": 0,
+    "dropOff": "0:01",
+    "traffic": {
+     "pourToi": 1.0
+    }
+   },
+   {
+    "platform": "tiktok",
+    "date": "2026-12-08",
+    "time": "12:32",
+    "videoId": "ZW-20261208-1",
+    "tiktokId": "7716894305503268135",
+    "cut": true,
+    "views": 194,
+    "avgWatchSec": 5.95,
+    "fullWatchPct": 0.5,
+    "newFollowers": 0,
+    "dropOff": "0:01",
+    "traffic": {
+     "pourToi": 1.0
+    }
+   },
+   {
+    "platform": "tiktok",
+    "date": "2026-12-08",
+    "time": "16:05",
+    "videoId": "ZW-20261208-3",
+    "tiktokId": "7716949633666223393",
+    "cut": true,
+    "views": 223,
+    "avgWatchSec": 7.34,
+    "fullWatchPct": 1.2,
+    "newFollowers": 0,
+    "dropOff": "0:01",
+    "traffic": {
+     "pourToi": 1.0
+    }
+   },
+   {
+    "platform": "tiktok",
+    "date": "2026-12-08",
+    "time": "19:05",
+    "videoId": "ZW-20261208-2",
+    "tiktokId": "7716996106504211745",
+    "cut": true,
+    "views": 228,
+    "avgWatchSec": 6.67,
+    "fullWatchPct": 0.4,
+    "newFollowers": 0,
+    "dropOff": "0:01",
+    "traffic": {
+     "pourToi": 1.0
+    }
+   },
+   {
+    "platform": "tiktok",
+    "date": "2026-12-09",
+    "time": "12:32",
+    "videoId": "ZW-20261209-1",
+    "tiktokId": "7717265384969080097",
+    "cut": true,
+    "views": 267,
+    "avgWatchSec": 5.82,
+    "fullWatchPct": 0.6,
+    "newFollowers": 0,
+    "dropOff": "0:01",
+    "traffic": {
+     "pourToi": 1.0
+    }
+   },
+   {
+    "platform": "tiktok",
+    "date": "2026-12-09",
+    "time": "16:04",
+    "videoId": "ZW-20261209-3",
+    "tiktokId": "7717320514124909857",
+    "cut": true,
+    "views": 566,
+    "avgWatchSec": 8.2,
+    "fullWatchPct": 0.5,
+    "newFollowers": 0,
+    "dropOff": "0:01",
+    "traffic": {
+     "pourToi": 0.998
+    }
+   },
+   {
+    "platform": "tiktok",
+    "date": "2026-12-09",
+    "time": "19:06",
+    "videoId": "ZW-20261209-2",
+    "tiktokId": "7717367377368763687",
+    "cut": true,
+    "views": 651,
+    "avgWatchSec": 6.84,
+    "fullWatchPct": 0.8,
+    "newFollowers": 0,
+    "dropOff": "0:01",
+    "traffic": {
+     "pourToi": 1.0
+    }
+   },
+   {
+    "platform": "tiktok",
+    "date": "2026-12-10",
+    "time": "12:32",
+    "videoId": "ZW-20261210-1",
+    "tiktokId": "7717636408076258593",
+    "cut": true,
+    "views": 217,
+    "avgWatchSec": 5.77,
+    "fullWatchPct": 0.8,
+    "newFollowers": 0,
+    "dropOff": "0:01",
+    "traffic": {
+     "pourToi": 1.0
+    }
+   },
+   {
+    "platform": "tiktok",
+    "date": "2026-12-10",
+    "time": "16:06",
+    "videoId": "ZW-20261210-3",
+    "tiktokId": "7717691898579782945",
+    "cut": true,
+    "views": 186,
+    "avgWatchSec": 6.0,
+    "fullWatchPct": 0.5,
+    "newFollowers": 0,
+    "dropOff": "0:01",
+    "traffic": {
+     "pourToi": 1.0
+    }
+   },
+   {
+    "platform": "tiktok",
+    "date": "2026-12-10",
+    "time": "19:06",
+    "videoId": "ZW-20261210-2",
+    "tiktokId": "7717738402250001703",
+    "cut": true,
+    "views": 178,
+    "avgWatchSec": 3.97,
+    "fullWatchPct": 0.0,
+    "newFollowers": 0,
+    "dropOff": "0:01",
+    "traffic": {
+     "pourToi": 0.995
+    }
+   },
+   {
+    "platform": "tiktok",
+    "date": "2026-12-11",
+    "time": "12:31",
+    "videoId": "ZW-20261211-1",
+    "tiktokId": "7718007593075051809",
+    "cut": true,
+    "views": 197,
+    "avgWatchSec": 3.93,
+    "fullWatchPct": 0.0,
+    "newFollowers": 0,
+    "dropOff": "0:01",
+    "traffic": {
+     "pourToi": 1.0
+    }
+   },
+   {
+    "platform": "tiktok",
+    "date": "2026-12-11",
+    "time": "16:04",
+    "videoId": "ZW-20261211-3",
+    "tiktokId": "7718062596812721447",
+    "cut": true,
+    "views": 176,
+    "avgWatchSec": 4.76,
+    "fullWatchPct": 0.5,
+    "newFollowers": 0,
+    "dropOff": "0:01",
+    "traffic": {
+     "pourToi": 1.0
+    }
+   },
+   {
+    "platform": "tiktok",
+    "date": "2026-12-11",
+    "time": "19:05",
+    "videoId": "ZW-20261211-2",
+    "tiktokId": "7718109197312740641",
+    "cut": true,
+    "views": 211,
+    "avgWatchSec": 7.41,
+    "fullWatchPct": 0.0,
+    "newFollowers": 0,
+    "dropOff": "0:01",
+    "traffic": {
+     "pourToi": 0.996
+    }
+   },
+   {
+    "platform": "tiktok",
+    "date": "2026-12-12",
+    "time": "12:30",
+    "videoId": "ZW-20261212-1",
+    "tiktokId": "7718378627452161313",
+    "cut": true,
+    "views": 207,
+    "avgWatchSec": 8.6,
+    "fullWatchPct": 2.6,
+    "newFollowers": 1,
+    "dropOff": "0:01",
+    "traffic": {
+     "pourToi": 1.0
+    }
+   },
+   {
+    "platform": "tiktok",
+    "date": "2026-12-12",
+    "time": "16:04",
+    "videoId": "ZW-20261212-3",
+    "tiktokId": "7718433772865146151",
+    "cut": true,
+    "views": 203,
+    "avgWatchSec": 10.82,
+    "fullWatchPct": 1.3,
+    "newFollowers": 0,
+    "dropOff": "0:01",
+    "traffic": {
+     "pourToi": 1.0
+    }
+   },
+   {
+    "platform": "tiktok",
+    "date": "2026-12-12",
+    "time": "19:03",
+    "videoId": "ZW-20261212-2",
+    "tiktokId": "7718479907709340967",
+    "cut": true,
+    "views": 214,
+    "avgWatchSec": 7.01,
+    "fullWatchPct": 1.7,
+    "newFollowers": 0,
+    "dropOff": "0:01",
+    "traffic": {
+     "pourToi": 1.0
+    }
+   }
+  ]
+ },
+ "youtube": {
+  "subscribers": 30,
+  "subscribersPrevWeek": 23,
+  "subscribers28d": 25,
+  "views28d": 48200,
+  "watchHours28d": 266.9,
+  "failedShortsWeek": 7,
+  "videos": [
+   {
+    "platform": "youtube",
+    "date": "2026-12-06",
+    "videoId": "ZW-20261206-1",
+    "youtubeId": "sDp8LMyTVJg",
+    "views": 1038,
+    "keptWatchingPct": 39.0
+   },
+   {
+    "platform": "youtube",
+    "date": "2026-12-06",
+    "videoId": "ZW-20261206-3",
+    "youtubeId": "J6TrH-nEPes",
+    "views": 1098,
+    "keptWatchingPct": 54.0
+   },
+   {
+    "platform": "youtube",
+    "date": "2026-12-07",
+    "videoId": "ZW-20261207-1",
+    "youtubeId": "BgECvinN58M",
+    "views": 1037,
+    "keptWatchingPct": 45.5
+   },
+   {
+    "platform": "youtube",
+    "date": "2026-12-07",
+    "videoId": "ZW-20261207-3",
+    "youtubeId": "t-VUX6nQNZo",
+    "views": 1100,
+    "keptWatchingPct": 57.6
+   },
+   {
+    "platform": "youtube",
+    "date": "2026-12-07",
+    "videoId": "ZW-20261207-2",
+    "youtubeId": "eoC9zq-aP3A",
+    "views": 1074,
+    "keptWatchingPct": 53.7
+   },
+   {
+    "platform": "youtube",
+    "date": "2026-12-08",
+    "videoId": "ZW-20261208-3",
+    "youtubeId": "kF5LzSij9Rs",
+    "views": 564,
+    "keptWatchingPct": 61.0
+   },
+   {
+    "platform": "youtube",
+    "date": "2026-12-08",
+    "videoId": "ZW-20261208-2",
+    "youtubeId": "W0fN4sYpW7c",
+    "views": 745,
+    "keptWatchingPct": 55.0
+   },
+   {
+    "platform": "youtube",
+    "date": "2026-12-09",
+    "videoId": "ZW-20261209-1",
+    "youtubeId": "CF0CuVT2R5M",
+    "views": 882,
+    "keptWatchingPct": 48.6
+   },
+   {
+    "platform": "youtube",
+    "date": "2026-12-09",
+    "videoId": "ZW-20261209-2",
+    "youtubeId": "b1JCP8cqYZw",
+    "views": 282,
+    "keptWatchingPct": 53.6
+   },
+   {
+    "platform": "youtube",
+    "date": "2026-12-10",
+    "videoId": "ZW-20261210-1",
+    "youtubeId": "yA7j7AWy3Wo",
+    "views": 1099,
+    "keptWatchingPct": 54.1
+   },
+   {
+    "platform": "youtube",
+    "date": "2026-12-10",
+    "videoId": "ZW-20261210-3",
+    "youtubeId": "P2C4gL8Rlm8",
+    "views": 355,
+    "keptWatchingPct": 66.9
+   },
+   {
+    "platform": "youtube",
+    "date": "2026-12-11",
+    "videoId": "ZW-20261211-1",
+    "youtubeId": "4YnCxpyH-RE",
+    "views": 1043,
+    "keptWatchingPct": 50.0
+   },
+   {
+    "platform": "youtube",
+    "date": "2026-12-11",
+    "videoId": "ZW-20261211-2",
+    "youtubeId": "wqFU8_M6Q-k",
+    "views": 371,
+    "keptWatchingPct": 56.8
+   },
+   {
+    "platform": "youtube",
+    "date": "2026-12-12",
+    "videoId": "ZW-20261212-3",
+    "youtubeId": "h285BdKf-uA",
+    "views": 925,
+    "keptWatchingPct": 58.0
+   }
+  ]
+ }
+}
