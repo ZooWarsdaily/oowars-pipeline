@@ -192,9 +192,11 @@ function render(id) {
 // Post-production only (the game is untouched): the audio track is normalised to production.arena2d.loudness, video copied as is.
 function loudnorm2d(v, file) {
   const A = cfg.production.arena2d.loudness; if (!A || !A.targetLUFS || (A.from && v.date < A.from)) return;
+  // test T10 (validated by the owner on 13/12/2026): another target level for the videos dated inside loudness.test
+  const T = A.test, target = T && T.targetLUFS && v.date >= T.from && v.date <= T.to ? T.targetLUFS : A.targetLUFS;
   const tmp = file.replace(/\.mp4$/, '.ln.mp4');
-  execFileSync('ffmpeg', ['-v', 'error', '-y', '-i', file, '-c:v', 'copy', '-af', `loudnorm=I=${A.targetLUFS}:TP=${A.truePeak || -1.5}:LRA=11`, '-ar', '48000', '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', tmp], { stdio: ['ignore', 'pipe', 'pipe'] });
-  fs.renameSync(tmp, file); L.log(AG, `${v.id}: 2D audio normalised to ${A.targetLUFS} LUFS`);
+  execFileSync('ffmpeg', ['-v', 'error', '-y', '-i', file, '-c:v', 'copy', '-af', `loudnorm=I=${target}:TP=${A.truePeak || -1.5}:LRA=11`, '-ar', '48000', '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', tmp], { stdio: ['ignore', 'pipe', 'pipe'] });
+  fs.renameSync(tmp, file); L.log(AG, `${v.id}: 2D audio normalised to ${target} LUFS`);
 }
 // end-screen line for a 3D video: the winner's season rank once this win is counted, e.g. "SEASON 1 · #2 · 5 WINS"
 function standingLine(v) {

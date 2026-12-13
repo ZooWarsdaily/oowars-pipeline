@@ -95,6 +95,47 @@
       "indicateur": "mediane des vues a 48 h des Shorts 3D YouTube, nombre de Shorts sous 100 vues",
       "seuil": "on garde si la mediane progresse de plus de 15 % par rapport aux 14 jours precedents, sur au moins 12 Shorts 3D, sans Short bloque ; sinon on remet l'espace",
       "statut": "planifie"
+    },
+    {
+      "id": "T8-youtube-2-shorts-par-jour",
+      "plateforme": "youtube",
+      "valide_le": "2026-12-13",
+      "debut": "2026-12-16",
+      "fin_prevue": "2026-12-31",
+      "hypothese": "la limite quotidienne de Buffer refuse 1 Short sur 3 (7 refus du 06 au 12/12) ; 2 Shorts par jour a 12:30 et 19:00 suppriment les refus et rendent le creneau 19:00 mesurable pour T4",
+      "changement": "config.buffer.channels.youtube.skipSlots = {from 2026-12-16, to 2026-12-31, times [16:00]} (src/lib.js isSkipped, src/publisher.js skipSlot, src/orchestrator.js et src/monitor.js : jour complet = 5 publications) ; la 2D de 16:00 reste publiee sur TikTok ; videos deja programmees (jusqu'au 15/12) non touchees",
+      "indicateur": "Shorts refuses par Buffer, vues YouTube de la semaine, mediane des vues a 48 h des Shorts",
+      "reference": "semaine du 06 au 12/12 : 11 613 vues YouTube, 14 Shorts publies sur 21, 7 refus",
+      "seuil": "on garde si 0 Short refuse et au moins 11 600 vues YouTube par semaine sur 2 semaines ; sinon retour a 3 creneaux",
+      "note": "chevauche la fin de T4 et T5 sur YouTube : correction de diffusion, T5 se lit sur 2 Shorts par jour",
+      "statut": "planifie"
+    },
+    {
+      "id": "T9-tiktok-bandeau-choix",
+      "plateforme": "tiktok",
+      "valide_le": "2026-12-13",
+      "debut": "2026-12-25",
+      "fin_prevue": "2026-12-31",
+      "hypothese": "22 videos sur 22 decrochent a 0:01 ; un texte 'PICK YOUR ANIMAL' bien visible les 2 premieres secondes donne une raison de rester",
+      "changement": "config.buffer.channels.tiktok.overlayHook (src/tiktokcut.js, drawtext sur la copie TikTok seulement) : videos du 25 au 31/12 ; jeux, YouTube et legendes inchanges ; depend de la copie TikTok (trimStartSec)",
+      "indicateur": "visionnage moyen median et part regardee en entier (TikTok Studio), vues a 48 h medianes",
+      "reference": "semaine du 06 au 12/12 : visionnage moyen median 6,8 s (n = 21), mediane 226 vues (n = 22)",
+      "seuil": "on garde si le visionnage moyen median depasse 7,5 s ou si la mediane a 48 h depasse 260 vues, sur au moins 15 videos",
+      "mesure": "registre : tiktokCut.overlay",
+      "statut": "planifie"
+    },
+    {
+      "id": "T10-son-2d-moins-fort",
+      "plateforme": "tiktok+youtube",
+      "valide_le": "2026-12-13",
+      "debut": "2027-01-15",
+      "fin_prevue": "2027-01-28",
+      "hypothese": "piste faible : depuis le son 2D a -14 LUFS, le visionnage TikTok de la 2D a 16:00 est passe de 10,1 s (n = 5) a 7,3 s (n = 7) ; un niveau intermediaire retiendrait mieux",
+      "changement": "config.production.arena2d.loudness.test = {from 2027-01-15, to 2027-01-28, targetLUFS -20} (src/producer.js loudnorm2d) ; montage seulement, jeu inchange",
+      "indicateur": "visionnage moyen median TikTok des videos 2D, 'ont continue de regarder' YouTube des Shorts 2D",
+      "reference": "06 au 12/12 : TikTok 2D 6,8 s (n = 14), YouTube 2D 56,8 % (n = 9)",
+      "seuil": "on garde -20 si le visionnage TikTok 2D depasse 8,5 s sur au moins 20 videos, sans baisse de plus de 3 points sur YouTube ; sinon retour a -14",
+      "statut": "planifie"
     }
   ],
   "_help": "tests valides par le proprietaire : {id, debut, fin_prevue, changement, indicateur, seuil, statut}"

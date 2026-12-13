@@ -92,8 +92,14 @@ function isManual(ch, date, time) {
   const c = config().buffer.channels[ch], m = c && c.manualSlots;
   return !!(m && date >= m.from && date <= m.to && (m.times || []).includes(time));
 }
+// test T8 (validated by the owner on 13/12/2026): some slots of a channel are not published at all on that channel
+// config.buffer.channels.<ch>.skipSlots = { from, to, times: ["HH:MM"], experiment }
+function isSkipped(ch, date, time) {
+  const c = config().buffer.channels[ch], m = c && c.skipSlots;
+  return !!(m && date >= m.from && date <= m.to && (m.times || []).includes(time));
+}
 const videoId = (date, slot) => `ZW-${date.replace(/-/g, '')}-${slot}`;
 
 function die(msg) { console.error('ERROR: ' + msg); process.exit(1); }
 
-module.exports = { daySlots, P, readJSON, writeJSON, config, todayParis, nowParisISO, addDays, dueAtFor, offsetFor, log, withRegistry, loadRegistry, setVideoStatus, videoId, die, isManual };
+module.exports = { daySlots, P, readJSON, writeJSON, config, todayParis, nowParisISO, addDays, dueAtFor, offsetFor, log, withRegistry, loadRegistry, setVideoStatus, videoId, die, isManual, isSkipped };

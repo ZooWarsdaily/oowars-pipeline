@@ -9,7 +9,7 @@ Choix du propriétaire le 14/11/2026 : une des deux Hot Potato du jour est rempl
 
 - **dimanche 18:00** (à partir du 22/11/2026) : la vidéo **Classement** de la semaine (`standings/`), 4e vidéo du dimanche.
 
-Cela fait 22 vidéos uniques et 44 publications par semaine.
+Cela fait 22 vidéos uniques et 44 publications par semaine (37 du 16 au 31/12, test T8).
 
 ### Saison et classement (validés par le propriétaire le 13/11/2026, élargis aux 3 jeux 3D le 14/11/2026)
 - **Gagnants naturels.** Le gagnant de chaque vidéo 3D est tiré au sort avec les vraies chances de son jeu (`production.games.<jeu>.winOdds`, environ 1/8 chacun). On garde ensuite la meilleure des 600 parties gagnées par cet animal (pour Infection, seules les parties de 55 à 68 s sont gardées, et les chances sont mesurées sur celles-là). Il ne faut jamais choisir un gagnant pour équilibrer ou arranger le classement.
@@ -28,6 +28,9 @@ Claude est l'orchestrateur. Il lance les trois agents, dans `.claude/agents/`, d
 - **T5, YouTube, du 18 au 31/12** (validé le 06/12/2026) : les Shorts datés de ces jours passent en catégorie Jeux vidéo (`buffer.channels.youtube.categoryIdTest`, 20 au lieu de 24). Automatique, rien à faire.
 - **T6, TikTok, du 18 au 24/12** (validé le 06/12/2026) : la première ligne de la légende TikTok est une accroche qui fait choisir son animal tout de suite (`captions.tiktokHookTest`, tous les jeux sauf Classement). Automatique, rien à faire.
 - **T7, TikTok et YouTube, du 01 au 14/01/2027** (validé le 06/12/2026) : pas de décor espace pour les vidéos 3D (`production.themesTest`). Automatique, rien à faire.
+- **T8, YouTube, du 16 au 31/12** (validé le 13/12/2026) : 2 Shorts par jour seulement, à 12:30 et 19:00. La vidéo 2D de 16:00 n'est publiée que sur TikTok (`buffer.channels.youtube.skipSlots`) : `payload` répond `SKIPPED_SLOT`, sans appel Buffer, et un jour est complet avec 5 publications. Automatique, rien à faire.
+- **T9, TikTok, du 25 au 31/12** (validé le 13/12/2026) : bandeau « PICK YOUR ANIMAL ↓ » sur les 2 premières secondes de la copie TikTok (`buffer.channels.tiktok.overlayHook`, `src/tiktokcut.js`). Jeux et YouTube inchangés. Automatique, rien à faire.
+- **T10, TikTok et YouTube, du 15 au 28/01/2027** (validé le 13/12/2026) : son des vidéos 2D normalisé à −20 LUFS au lieu de −14 (`production.arena2d.loudness.test`). Jeu inchangé. Automatique, rien à faire.
 - **T2, YouTube, du 17 au 30/11** : titres YouTube « Jeu : accroche + emoji » les jours pairs aux créneaux 16:00 et 19:00 (`captions.youtubeTitleTest`), titres normaux les jours impairs. Automatique, rien à faire.
 
 ## Règles absolues

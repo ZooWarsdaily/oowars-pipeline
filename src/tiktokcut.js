@@ -19,6 +19,16 @@ function trimFor(cfg, v) {
   return s;
 }
 
+// test T9 (validated by the owner on 13/12/2026): a text banner on the first seconds of the TikTok copy only.
+// config.buffer.channels.tiktok.overlayHook = { from, to, text, seconds, experiment }. Post-production, the game is untouched.
+const FONT = '/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf';
+function overlayFor(cfg, v) {
+  const o = cfg.buffer.channels.tiktok.overlayHook;
+  if (!o || !o.text || v.game === 'standings' || v.date < o.from || v.date > o.to) return null;
+  if (!fs.existsSync(FONT)) { L.log(AG, `${v.id}: overlay font missing (${FONT}), no banner`); return null; }
+  return { text: o.text, seconds: +(o.seconds || 2), experiment: o.experiment || null };
+}
+
 function check(cfg, f, v) {
   const Q = cfg.qc, problems = []; let pr = {};
   try { pr = JSON.parse(execFileSync('ffprobe', ['-v', 'error', '-print_format', 'json', '-show_format', '-show_streams', f]).toString()); } catch (e) { problems.push('ffprobe cannot read the cut'); }
@@ -48,16 +58,23 @@ function make(id) {
   const s = trimFor(cfg, v); if (!s) return null;
   if (!v.qc || !v.qc.ok || !v.approvedFile) L.die(`${id}: not validated, no TikTok cut`);
   const src = path.join(L.P.root, v.approvedFile), out = path.join(path.dirname(src), cutName(id));
-  if (v.tiktokCut && v.tiktokCut.qc && v.tiktokCut.qc.ok && fs.existsSync(out)) return v.tiktokCut;
-  execFileSync('ffmpeg', ['-v', 'error', '-y', '-ss', String(s), '-i', src, '-map', '0:v:0', '-map', '0:a:0',
+  const ov = overlayFor(cfg, v);
+  if (v.tiktokCut && v.tiktokCut.qc && v.tiktokCut.qc.ok && fs.existsSync(out) && !!v.tiktokCut.overlay === !!ov) return v.tiktokCut;
+  const vf = [];
+  if (ov) {
+    const tf = path.join(path.dirname(src), id + '-tt-hook.txt'); fs.writeFileSync(tf, ov.text);
+    vf.push('-vf', `drawtext=fontfile=${FONT}:textfile=${tf}:fontsize=72:fontcolor=white:borderw=7:bordercolor=black:x=(w-text_w)/2:y=h*0.17:enable='lt(t,${ov.seconds})'`);
+  }
+  try { execFileSync('ffmpeg', ['-v', 'error', '-y', '-ss', String(s), '-i', src, '-map', '0:v:0', '-map', '0:a:0', ...vf,
     '-c:v', 'libx264', '-preset', 'veryfast', '-b:v', '10M', '-maxrate', '12M', '-bufsize', '24M', '-pix_fmt', 'yuv420p', '-r', '30',
-    '-c:a', 'aac', '-b:a', '256k', '-movflags', '+faststart', out], { stdio: ['ignore', 'pipe', 'pipe'] });
+    '-c:a', 'aac', '-b:a', '256k', '-movflags', '+faststart', out], { stdio: ['ignore', 'pipe', 'pipe'] }); }
+  finally { const tf = path.join(path.dirname(src), id + '-tt-hook.txt'); if (fs.existsSync(tf)) fs.unlinkSync(tf); }
   const qc = check(cfg, out, v);
-  const cut = { file: path.relative(L.P.root, out), experiment: cfg.buffer.channels.tiktok.trimExperiment || null, qc };
+  const cut = { file: path.relative(L.P.root, out), experiment: cfg.buffer.channels.tiktok.trimExperiment || null, overlay: ov, qc };
   L.withRegistry(r => { r.videos[id].tiktokCut = cut; });
   L.log(AG, `${id}: TikTok cut -${s}s ${qc.ok ? 'ok' : 'QC FAILED'}`, qc.problems);
   return cut;
 }
 
-module.exports = { make, trimFor, cutName };
+module.exports = { make, trimFor, cutName, overlayFor };
 if (require.main === module) { const c = make(process.argv[2]); console.log(JSON.stringify(c, null, 1)); }

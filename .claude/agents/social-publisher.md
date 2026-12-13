@@ -18,6 +18,7 @@ Pour chaque vidéo `<id>` validée de la date demandée :
       - S'il refuse, n'appelle **pas** Buffer.
       - Sur un refus `DUPLICATE BLOCKED` avec un post existant, lance `record` avec ce post (copie-le dans un fichier).
       - Sur `MANUAL_SLOT` (test T1, TikTok 19:00) : n'appelle **pas** Buffer et ne lance pas `record`. Le fichier `buffer/<date>/<id>.tiktok.manual.json` est prêt pour le propriétaire ; passe au canal suivant.
+      - Sur `SKIPPED_SLOT` (test T8, YouTube 16:00 du 16 au 31/12) : n'appelle **pas** Buffer et ne lance pas `record`. Cette vidéo n'est pas publiée sur ce canal ; passe au canal suivant.
    3. **Mode test** : lance `node src/publisher.js record <id> <canal> --simulate`, sans aucun appel Buffer.
    4. **Mode draft ou live** :
       - appelle `create_post` avec **exactement** le JSON de la ligne `CREATE_POST_ARGS` ;

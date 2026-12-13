@@ -101,6 +101,7 @@ function payload(id, ch) {
   const post = (v.posts || {})[ch];
   if (post && post.bufferPostId) L.die(`DUPLICATE BLOCKED: ${id} already has ${ch} post ${post.bufferPostId} (${post.status})`);
   const chan = cfg.buffer.channels[ch], dueAt = L.dueAtFor(v.date, v.time);
+  if (L.isSkipped(ch, v.date, v.time)) return skipSlot(v, ch, dueAt);
   if (L.isManual(ch, v.date, v.time)) return manualSlot(v, ch, dueAt);
   if (new Date(dueAt) <= new Date(Date.now() + 15 * 60000)) L.die(`${id}: ${dueAt} is too close or in the past`);
   if (cfg.mode !== 'test') {
@@ -146,10 +147,18 @@ function manualSlot(v, ch, dueAt) {
   L.log(AG, `${v.id}: ${ch} is a MANUAL slot (${todo.experiment}) — no Buffer post`);
   console.log(`MANUAL_SLOT ${v.id} ${ch} ${dueAt} -> do NOT call Buffer. The owner publishes it by hand: ${path.relative(L.P.root, f)}`);
 }
+// skipped slot (test T8): this video is not published on this channel at all. No Buffer call.
+function skipSlot(v, ch, dueAt) {
+  const m = cfg.buffer.channels[ch].skipSlots;
+  L.withRegistry(r => { const x = r.videos[v.id]; x.posts = x.posts || {}; x.posts[ch] = { status: 'skipped', dueAt, experiment: m.experiment || null, at: L.nowParisISO() };
+    if (x.status === 'uploaded' && CHANNELS.every(c => done(x, c, 'scheduled'))) L.setVideoStatus(r, v.id, 'scheduled', 'skipped ' + ch); });
+  L.log(AG, `${v.id}: ${ch} slot ${v.time} is SKIPPED (${m.experiment}) — no Buffer post`);
+  console.log(`SKIPPED_SLOT ${v.id} ${ch} ${dueAt} -> do NOT call Buffer (test ${m.experiment}: no ${ch} post for this slot)`);
+}
 // a channel counts as done when its post reached the status, or when it is a manual slot (published by the owner)
 function done(x, c, st) {
   const p = x.posts && x.posts[c]; if (!p) return false;
-  if (p.status === 'manual' || p.status === 'published') return true;
+  if (p.status === 'manual' || p.status === 'published' || p.status === 'skipped') return true;
   return st === 'scheduled' ? p.status === 'scheduled' : false;
 }
 // the owner confirms he published a manual slot: manual-done <id> <channel>
@@ -157,7 +166,7 @@ function manualDone(id, ch) {
   L.withRegistry(r => { const x = r.videos[id], p = x && x.posts && x.posts[ch];
     if (!p || p.status !== 'manual') L.die(`${id} ${ch}: not a manual slot (${p && p.status})`);
     p.status = 'published'; p.manual = true; p.confirmedAt = L.nowParisISO();
-    if (x.status === 'scheduled' && CHANNELS.every(c => x.posts[c] && x.posts[c].status === 'published')) L.setVideoStatus(r, id, 'published', 'both channels sent (one by hand)'); });
+    if (x.status === 'scheduled' && CHANNELS.every(c => x.posts[c] && ['published', 'skipped'].includes(x.posts[c].status))) L.setVideoStatus(r, id, 'published', 'both channels sent (one by hand)'); });
   L.log(AG, `${id}: ${ch} published by hand (confirmed)`);
 }
 
@@ -203,7 +212,7 @@ function sync(src) {
       const b = byId.get(p.bufferPostId); p.bufferStatus = b.status; p.syncedAt = L.nowParisISO();
       if (b.status === 'sent' && p.status !== 'published') { p.status = 'published'; p.sentAt = b.sentAt || null; L.log(AG, `${x.id}: ${ch} published`); }
       if (b.status === 'error') { p.status = 'error'; p.problems = [JSON.stringify(b.error || 'Buffer error').slice(0, 300)]; }
-      if (CHANNELS.every(c => x.posts[c] && x.posts[c].status === 'published') && x.status === 'scheduled') L.setVideoStatus(r, x.id, 'published', 'both channels sent');
+      if (CHANNELS.every(c => x.posts[c] && ['published', 'skipped'].includes(x.posts[c].status)) && x.status === 'scheduled') L.setVideoStatus(r, x.id, 'published', 'both channels sent');
     }
   });
 }

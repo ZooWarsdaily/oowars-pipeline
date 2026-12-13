@@ -63,6 +63,7 @@ function check(date) {
         }
       }
       const b = live.find(x => x.id === p.bufferPostId) || live[0];
+      if (!b && L.isSkipped(c, date, time)) { ok.push(`${id} ${c} : pas de publication prévue (créneau ${time} retiré, test ${cfg.buffer.channels[c].skipSlots.experiment})`); continue; }
       if (!b && L.isManual(c, date, time)) {
         if (['manual', 'published'].includes(p.status)) { ok.push(`${id} ${c} : publication MANUELLE (test ${cfg.buffer.channels[c].manualSlots.experiment}) à ${time}, à faire par le propriétaire depuis l'app — ${p.file}`); manual.push({ id, channel: c, time, file: p.file, videoUrl: v.publicUrl, caption: v.captions && v.captions[c] && v.captions[c].text }); }
         else { issues.push(`${id} ${c} : créneau manuel pas encore préparé`); actions.push({ type: 'schedule', safe: true, id, channel: c, note: 'manual slot: payload prepares the file for the owner, no Buffer call' }); }
@@ -85,7 +86,7 @@ function check(date) {
   // posts of that day that belong to no known video
   for (const b of onDay) if (!vidOf(b) || !reg.videos[vidOf(b)]) issues.push(`post inconnu ${b.id} (${b.status}, ${paris(b.dueAt)}) : non créé par le système, laissé tel quel`);
 
-  const expected = slots.length * CH.length, good = ok.filter(x => /programmée|déjà publiée|MANUELLE/.test(x)).length;
+  const expected = slots.length * CH.length, good = ok.filter(x => /programmée|déjà publiée|MANUELLE|pas de publication prévue/.test(x)).length;
   const verdict = good === expected && !issues.length ? 'OK' : actions.some(a => !a.safe) ? 'ALERTE' : 'À CORRIGER';
   const now = L.todayParis(), stamp = L.nowParisISO();
   const md = [`# Rapport Zoo Wars du ${now} — contrôle du ${date}`, '', `Mode : **${cfg.mode}**. Verdict : **${verdict}** (${good}/${expected} publications confirmées).`, '',
