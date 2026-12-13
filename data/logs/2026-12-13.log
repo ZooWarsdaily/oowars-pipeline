@@ -1,2 +1,89 @@
 2026-12-13T10:59:01+01:00 [analytics] snapshot: 172 posts with metrics stored
 2026-12-13T10:59:01+01:00 [analytics] dataset 2026-12-06..2026-12-12: 36 posts this week, 172 in history
+2026-12-13T20:57:49+01:00 [orchestrator] plan: D+1 2026-12-14 NOT complete | D+2 2026-12-15 NOT complete | D+3 2026-12-16 not complete -> produce 2026-12-14, 2026-12-15, 2026-12-16
+2026-12-13T20:58:01+01:00 [producer] ZW-20261214-1 already scheduled
+2026-12-13T20:58:01+01:00 [producer] ZW-20261214-2 already scheduled
+2026-12-13T20:58:01+01:00 [producer] ZW-20261214-3 already uploaded
+2026-12-13T20:58:01+01:00 [producer] run 2026-12-14 finished: ZW-20261214-1=scheduled ZW-20261214-2=scheduled ZW-20261214-3=uploaded
+2026-12-13T20:58:01+01:00 [producer] ZW-20261215-1 already scheduled
+2026-12-13T20:58:01+01:00 [producer] ZW-20261215-2 already scheduled
+2026-12-13T20:58:01+01:00 [producer] ZW-20261215-3 already uploaded
+2026-12-13T20:58:01+01:00 [producer] run 2026-12-15 finished: ZW-20261215-1=scheduled ZW-20261215-2=scheduled ZW-20261215-3=uploaded
+2026-12-13T20:58:03+01:00 [producer] planned ZW-20261216-1 {"slot":"12:30","game":"infection-3d","theme":"volcano","winner":"random draw"}
+2026-12-13T20:58:03+01:00 [producer] planned ZW-20261216-2 {"slot":"19:00","game":"hot"}
+2026-12-13T20:58:03+01:00 [producer] planned ZW-20261216-3 {"slot":"16:00","game":"color"}
+2026-12-13T20:58:41+01:00 [publisher] ZW-20261213-1: tiktok published
+2026-12-13T20:58:41+01:00 [publisher] ZW-20261213-1: youtube published
+2026-12-13T20:58:41+01:00 [publisher] ZW-20261213-2: tiktok published
+2026-12-13T20:58:41+01:00 [publisher] ZW-20261213-2: youtube published
+2026-12-13T20:58:41+01:00 [publisher] ZW-20261213-3: tiktok published
+2026-12-13T20:58:41+01:00 [publisher] ZW-20261213-4: tiktok published
+2026-12-13T20:59:07+01:00 [producer] ZW-20261216-1: 600 games simulated in 59s, 33 valid with the planned winner
+2026-12-13T20:59:07+01:00 [producer] ZW-20261216-1: best seed 578947797 score 28.9 {"tags":7,"dur":64.12}
+2026-12-13T20:59:07+01:00 [producer] ZW-20261216-1: render starts (seed 578947797, volcano)
+2026-12-13T20:59:11+01:00 [producer] ZW-20261216-1 | seed 578947797 frames 1924
+2026-12-13T21:01:42+01:00 [producer] ZW-20261216-1 | part 1 frame 300 / 962
+2026-12-13T21:01:45+01:00 [producer] ZW-20261216-1 | part 0 frame 300 / 962
+2026-12-13T21:04:37+01:00 [producer] ZW-20261216-1 | part 0 frame 600 / 962
+2026-12-13T21:04:44+01:00 [producer] ZW-20261216-1 | part 1 frame 600 / 962
+2026-12-13T21:06:45+01:00 [producer] ZW-20261216-1 | part 0 frame 900 / 962
+2026-12-13T21:07:00+01:00 [producer] ZW-20261216-1 | part 1 frame 900 / 962
+2026-12-13T21:07:22+01:00 [producer] ZW-20261216-1 | DONE /home/claude/oowars-pipeline/production/2026-12-16/ZW-20261216-1.mp4 in 495 s {"seed":578947797,"theme":"volcano","vt":64.13333333333098,"phase":"win","tags":7,"winner":"wolf","order":["fox","bear","tiger","lion","bull","panda","gorilla"],"kinds":[-1,-1,-1,-1,-1,-1,-1]}
+2026-12-13T21:07:22+01:00 [producer] ZW-20261216-1: rendered in 8 min
+2026-12-13T21:07:35+01:00 [producer] ZW-20261216-1: QC FAILED ["size 101.3 MB"]
+2026-12-13T21:08:28+01:00 [producer] ZW-20261216-1: 600 games simulated in 50s, 30 valid with the planned winner
+2026-12-13T21:08:28+01:00 [producer] ZW-20261216-1: best seed 3464964736 score 32.18 {"tags":7,"dur":64.47}
+2026-12-13T21:08:28+01:00 [producer] ZW-20261216-1: render starts (seed 3464964736, volcano)
+2026-12-13T21:08:32+01:00 [producer] ZW-20261216-1 | seed 3464964736 frames 1934
+2026-12-13T21:10:44+01:00 [producer] ZW-20261216-1 | part 1 frame 300 / 967
+2026-12-13T21:10:47+01:00 [producer] ZW-20261216-1 | part 0 frame 300 / 967
+2026-12-13T21:12:49+01:00 [producer] ZW-20261216-1 | part 0 frame 600 / 967
+2026-12-13T21:12:54+01:00 [producer] ZW-20261216-1 | part 1 frame 600 / 967
+2026-12-13T21:15:01+01:00 [producer] ZW-20261216-1 | part 0 frame 900 / 967
+2026-12-13T21:15:14+01:00 [producer] ZW-20261216-1 | part 1 frame 900 / 967
+2026-12-13T21:15:43+01:00 [producer] ZW-20261216-1 | DONE /home/claude/oowars-pipeline/production/2026-12-16/ZW-20261216-1.mp4 in 435 s {"seed":3464964736,"theme":"volcano","vt":64.4666666666643,"phase":"win","tags":7,"winner":"wolf","order":["fox","bull","bear","panda","lion","tiger","gorilla"],"kinds":[-1,-1,-1,-1,-1,-1,-1]}
+2026-12-13T21:15:43+01:00 [producer] ZW-20261216-1: rendered in 7 min
+2026-12-13T21:15:58+01:00 [producer] ZW-20261216-1: QC FAILED ["size 104.3 MB"]
+2026-12-13T21:17:19+01:00 [producer] ZW-20261216-2: 6 hot games previewed in 81s
+2026-12-13T21:17:19+01:00 [producer] ZW-20261216-2: best seed 2596447573 score 15
+2026-12-13T21:17:19+01:00 [producer] ZW-20261216-2: render starts (seed 2596447573, hot)
+2026-12-13T21:17:30+01:00 [producer] ZW-20261216-2 | frame 300
+2026-12-13T21:17:41+01:00 [producer] ZW-20261216-2 | frame 600
+2026-12-13T21:17:51+01:00 [producer] ZW-20261216-2 | frame 900
+2026-12-13T21:18:01+01:00 [producer] ZW-20261216-2 | frame 1200
+2026-12-13T21:18:10+01:00 [producer] ZW-20261216-2 | frame 1500
+2026-12-13T21:18:20+01:00 [producer] ZW-20261216-2 | frame 1800
+2026-12-13T21:18:28+01:00 [producer] ZW-20261216-2 | DONE /home/claude/oowars-pipeline/production/2026-12-16/ZW-20261216-2.mp4 in 69 s {"game":"hot","seed":2596447573,"frames":1872,"seconds":62.4,"winner":"Rhino","out":5,"gameT":55.566666666669605,"finalMargin":null}
+2026-12-13T21:18:32+01:00 [producer] ZW-20261216-2: 2D audio normalised to -14 LUFS
+2026-12-13T21:18:32+01:00 [producer] ZW-20261216-2: rendered in 1 min
+2026-12-13T21:18:37+01:00 [producer] ZW-20261216-2: VALIDATED (62.4s, 14.33 MB)
+2026-12-13T21:19:53+01:00 [producer] ZW-20261216-3: 6 color games previewed in 76s
+2026-12-13T21:19:53+01:00 [producer] ZW-20261216-3: best seed 2826569276 score 15
+2026-12-13T21:19:53+01:00 [producer] ZW-20261216-3: render starts (seed 2826569276, color)
+2026-12-13T21:20:05+01:00 [producer] ZW-20261216-3 | frame 300
+2026-12-13T21:20:16+01:00 [producer] ZW-20261216-3 | frame 600
+2026-12-13T21:20:27+01:00 [producer] ZW-20261216-3 | frame 900
+2026-12-13T21:20:37+01:00 [producer] ZW-20261216-3 | frame 1200
+2026-12-13T21:20:47+01:00 [producer] ZW-20261216-3 | frame 1500
+2026-12-13T21:20:57+01:00 [producer] ZW-20261216-3 | frame 1800
+2026-12-13T21:21:17+01:00 [producer] ZW-20261216-3 | DONE /home/claude/oowars-pipeline/production/2026-12-16/ZW-20261216-3.mp4 in 83 s {"game":"color","seed":2826569276,"frames":2006,"seconds":66.86666666666666,"winner":"Crocodile","out":5,"gameT":60.02222222222586,"finalMargin":null}
+2026-12-13T21:21:22+01:00 [producer] ZW-20261216-3: 2D audio normalised to -14 LUFS
+2026-12-13T21:21:22+01:00 [producer] ZW-20261216-3: rendered in 1 min
+2026-12-13T21:21:29+01:00 [producer] ZW-20261216-3: VALIDATED (66.9s, 17.65 MB)
+2026-12-13T21:21:29+01:00 [producer] run 2026-12-16 finished: ZW-20261216-1=error ZW-20261216-2=validated ZW-20261216-3=validated
+2026-12-13T21:23:25+01:00 [tiktokcut] ZW-20261216-2: TikTok cut -1.8s ok []
+2026-12-13T21:23:36+01:00 [orchestrator] ZW-20261216-2: pushed to media branch
+2026-12-13T21:24:05+01:00 [tiktokcut] ZW-20261216-3: TikTok cut -1.8s ok []
+2026-12-13T21:24:15+01:00 [orchestrator] ZW-20261216-3: pushed to media branch
+2026-12-13T21:24:21+01:00 [publisher] ZW-20261216-2: uploaded (http sha256 ok) https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-16/ZW-20261216-2.mp4
+2026-12-13T21:24:21+01:00 [publisher] ZW-20261216-2: captions written
+2026-12-13T21:24:25+01:00 [publisher] ZW-20261216-3: uploaded (http sha256 ok) https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-16/ZW-20261216-3.mp4
+2026-12-13T21:24:25+01:00 [publisher] ZW-20261216-3: captions written
+2026-12-13T21:24:32+01:00 [publisher] ZW-20261216-2: tiktok payload ready (live)
+2026-12-13T21:24:32+01:00 [publisher] ZW-20261216-2: youtube payload ready (live)
+2026-12-13T21:24:32+01:00 [publisher] ZW-20261216-3: tiktok payload ready (live)
+2026-12-13T21:24:32+01:00 [publisher] ZW-20261216-3: youtube slot 16:00 is SKIPPED (T8-youtube-2-shorts-par-jour) — no Buffer post
+2026-12-13T21:24:42+01:00 [publisher] ZW-20261216-2: tiktok confirmed by Buffer, post 6b1eff0557640054289c2e2d (scheduled)
+2026-12-13T21:24:51+01:00 [publisher] ZW-20261216-2: youtube confirmed by Buffer, post 6b1eff0e409ff957988ff11f (scheduled)
+2026-12-13T21:24:58+01:00 [publisher] ZW-20261216-3: tiktok payload ready (live)
+2026-12-13T21:25:08+01:00 [publisher] ZW-20261216-3: tiktok confirmed by Buffer, post 6b1eff1f4e5641fbcce3a168 (scheduled)
