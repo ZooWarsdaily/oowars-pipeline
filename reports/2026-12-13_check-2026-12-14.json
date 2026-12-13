@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-14",
+  "mode": "live",
+  "verdict": "À CORRIGER",
+  "confirmed": 5,
+  "expected": 6,
+  "ok": [
+    "ZW-20261214-1 (12:30, décor ice) : vidéo validée, 57.4 s, 88.62 Mo",
+    "ZW-20261214-1 tiktok : programmée 14/12/2026 12:30:00 — post 6b1c5df1a005c256b60fe933",
+    "ZW-20261214-1 youtube : programmée 14/12/2026 12:30:00 — post 6b1c5e05f0acc85bade1728c",
+    "ZW-20261214-2 (19:00, terr) : vidéo validée, 66.9 s, 16.66 Mo",
+    "ZW-20261214-2 tiktok : programmée 14/12/2026 19:00:00 — post 6b1c5e1f493a6639d49410f7",
+    "ZW-20261214-2 youtube : programmée 14/12/2026 19:00:00 — post 6b1c5e352db604a5089f663f",
+    "ZW-20261214-3 (16:00, hot) : vidéo validée, 65.3 s, 15.72 Mo",
+    "ZW-20261214-3 tiktok : programmée 14/12/2026 16:00:00 — post 6b1c5e50a005c256b60ffc3b"
+  ],
+  "issues": [
+    "ZW-20261214-3 youtube : publication MANQUANTE"
+  ],
+  "actions": [
+    {
+      "type": "schedule",
+      "safe": true,
+      "id": "ZW-20261214-3",
+      "channel": "youtube"
+    }
+  ],
+  "manual": [],
+  "at": "2026-12-13T21:25:32+01:00"
+}
