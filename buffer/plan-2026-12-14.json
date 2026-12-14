@@ -1,0 +1,143 @@
+{
+"edges": [
+{
+"node": {
+"id": "6b1daa4ef30f22d706e753c5",
+"status": "scheduled",
+"dueAt": "2026-12-15T11:30:00.000Z",
+"channelId": "6af611d662b70b94b00d5648",
+"channelService": "youtube",
+"sentAt": null,
+"error": null,
+"assets": [
+{
+"type": "video",
+"source": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-15/ZW-20261215-1.mp4"
+}
+]
+}
+},
+{
+"node": {
+"id": "6b1daa3bbc9ba00e3286ead4",
+"status": "scheduled",
+"dueAt": "2026-12-15T11:30:00.000Z",
+"channelId": "6af60dc162b70b94b00d05a1",
+"channelService": "tiktok",
+"sentAt": null,
+"error": null,
+"assets": [
+{
+"type": "video",
+"source": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-15/ZW-20261215-1-tt.mp4"
+}
+]
+}
+},
+{
+"node": {
+"id": "6b1daaf6bc9ba00e32870bfd",
+"status": "scheduled",
+"dueAt": "2026-12-15T15:00:00.000Z",
+"channelId": "6af60dc162b70b94b00d05a1",
+"channelService": "tiktok",
+"sentAt": null,
+"error": null,
+"assets": [
+{
+"type": "video",
+"source": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-15/ZW-20261215-3-tt.mp4"
+}
+]
+}
+},
+{
+"node": {
+"id": "6b1daaab466ad54a078af887",
+"status": "scheduled",
+"dueAt": "2026-12-15T18:00:00.000Z",
+"channelId": "6af611d662b70b94b00d5648",
+"channelService": "youtube",
+"sentAt": null,
+"error": null,
+"assets": [
+{
+"type": "video",
+"source": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-15/ZW-20261215-2.mp4"
+}
+]
+}
+},
+{
+"node": {
+"id": "6b1daa91f30f22d706e76cd8",
+"status": "scheduled",
+"dueAt": "2026-12-15T18:00:00.000Z",
+"channelId": "6af60dc162b70b94b00d05a1",
+"channelService": "tiktok",
+"sentAt": null,
+"error": null,
+"assets": [
+{
+"type": "video",
+"source": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-15/ZW-20261215-2-tt.mp4"
+}
+]
+}
+},
+{
+"node": {
+"id": "6b1eff1f4e5641fbcce3a168",
+"status": "scheduled",
+"dueAt": "2026-12-16T15:00:00.000Z",
+"channelId": "6af60dc162b70b94b00d05a1",
+"channelService": "tiktok",
+"sentAt": null,
+"error": null,
+"assets": [
+{
+"type": "video",
+"source": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-16/ZW-20261216-3-tt.mp4"
+}
+]
+}
+},
+{
+"node": {
+"id": "6b1eff0e409ff957988ff11f",
+"status": "scheduled",
+"dueAt": "2026-12-16T18:00:00.000Z",
+"channelId": "6af611d662b70b94b00d5648",
+"channelService": "youtube",
+"sentAt": null,
+"error": null,
+"assets": [
+{
+"type": "video",
+"source": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-16/ZW-20261216-2.mp4"
+}
+]
+}
+},
+{
+"node": {
+"id": "6b1eff0557640054289c2e2d",
+"status": "scheduled",
+"dueAt": "2026-12-16T18:00:00.000Z",
+"channelId": "6af60dc162b70b94b00d05a1",
+"channelService": "tiktok",
+"sentAt": null,
+"error": null,
+"assets": [
+{
+"type": "video",
+"source": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-16/ZW-20261216-2-tt.mp4"
+}
+]
+}
+}
+],
+"pageInfo": {
+"hasNextPage": false
+}
+}
