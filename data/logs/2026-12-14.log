@@ -100,3 +100,8 @@
 2026-12-14T21:24:29+01:00 [publisher] ZW-20261217-2: tiktok confirmed by Buffer, post 6b2050766a6778747be5afb0 (scheduled)
 2026-12-14T21:24:29+01:00 [publisher] ZW-20261217-2: youtube confirmed by Buffer, post 6b205076f48c02a6112456e6 (scheduled)
 2026-12-14T21:24:29+01:00 [publisher] ZW-20261217-3: tiktok confirmed by Buffer, post 6b2050780dd3df40c0c2a808 (scheduled)
+2026-12-14T21:24:35+01:00 [monitor] check 2026-12-15: À CORRIGER (5/6) {"issues":1,"actions":1}
+2026-12-14T21:24:40+01:00 [publisher] ZW-20261215-3: youtube payload ready (live)
+2026-12-14T21:24:49+01:00 [publisher] ZW-20261215-3: youtube NOT confirmed ["no Buffer post id in the answer"]
+2026-12-14T21:24:49+01:00 [monitor] check 2026-12-15: À CORRIGER (5/6) {"issues":1,"actions":1}
+2026-12-14T21:24:52+01:00 [orchestrator] media pruned: ZW-20261214-1, ZW-20261214-2

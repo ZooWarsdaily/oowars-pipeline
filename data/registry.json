@@ -18057,7 +18057,8 @@
           "text": "A Zoo Wars infection chase on slippery ice: the pack grows with every catch until only one animal is left clean.\nWho did you pick? Tell us in the comments!\n\n#shorts #zoowars #infection #animalbattle"
         },
         "at": "2026-12-11T21:32:38+01:00"
-      }
+      },
+      "mediaPruned": "2026-12-14T21:24:52+01:00"
     },
     "ZW-20261214-2": {
       "id": "ZW-20261214-2",
@@ -18221,7 +18222,8 @@
           "text": "A Zoo Wars territory battle: grab tiles, survive the cuts, own the map.\nDid your pick survive the cuts?\n\n#shorts #zoowars #territorywar #satisfying"
         },
         "at": "2026-12-11T21:32:38+01:00"
-      }
+      },
+      "mediaPruned": "2026-12-14T21:24:52+01:00"
     },
     "ZW-20261214-3": {
       "id": "ZW-20261214-3",
@@ -18752,11 +18754,16 @@
           "simulated": false
         },
         "youtube": {
-          "status": "prepared",
+          "status": "error",
           "dueAt": "2026-12-15T16:00:00+01:00",
           "payload": "buffer/2026-12-15/ZW-20261215-3.youtube.payload.json",
           "mode": "live",
-          "at": "2026-12-12T21:14:05+01:00"
+          "at": "2026-12-14T21:24:40+01:00",
+          "recordedAt": "2026-12-14T21:24:49+01:00",
+          "simulated": false,
+          "problems": [
+            "no Buffer post id in the answer"
+          ]
         }
       },
       "history": [
@@ -19968,5 +19975,5 @@
     "2t|Who Survives the Last Explosion?",
     "yte|Who did you pick? Tell us in the comments!"
   ],
-  "updatedAt": "2026-12-14T21:24:29+01:00"
+  "updatedAt": "2026-12-14T21:24:52+01:00"
 }
