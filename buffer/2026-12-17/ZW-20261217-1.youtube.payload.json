@@ -1,0 +1,25 @@
+{
+  "channelId": "6af611d662b70b94b00d5648",
+  "schedulingType": "automatic",
+  "mode": "customScheduled",
+  "dueAt": "2026-12-17T12:30:00+01:00",
+  "text": "A Zoo Wars musical chairs battle in the jungle arena: one cushion too few every round, one winner at the end.\nNew Zoo Wars battle every day.\n🏆 Season 2: Lion & Fox tied at the top (1 wins)\n\n#shorts #zoowars #musicalchairs #animalbattle",
+  "assets": [
+    {
+      "video": {
+        "url": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-17/ZW-20261217-1.mp4",
+        "metadata": {}
+      }
+    }
+  ],
+  "metadata": {
+    "youtube": {
+      "type": "short",
+      "title": "Zoo Wars: Musical Chairs Showdown",
+      "categoryId": "24",
+      "madeForKids": false,
+      "privacy": "public",
+      "notifySubscribers": true
+    }
+  }
+}

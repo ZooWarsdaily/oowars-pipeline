@@ -19375,7 +19375,7 @@
       "slot": 1,
       "time": "12:30",
       "game": "musical-chairs-3d",
-      "status": "validated",
+      "status": "scheduled",
       "plan": {
         "winner": "tiger",
         "theme": "jungle",
@@ -19390,7 +19390,30 @@
           "panda"
         ]
       },
-      "posts": {},
+      "posts": {
+        "tiktok": {
+          "status": "scheduled",
+          "dueAt": "2026-12-17T11:30:00.000Z",
+          "payload": "buffer/2026-12-17/ZW-20261217-1.tiktok.payload.json",
+          "mode": "live",
+          "at": "2026-12-14T21:23:55+01:00",
+          "bufferPostId": "6b2050610dd3df40c0c2a0cc",
+          "bufferStatus": "scheduled",
+          "recordedAt": "2026-12-14T21:24:05+01:00",
+          "simulated": false
+        },
+        "youtube": {
+          "status": "scheduled",
+          "dueAt": "2026-12-17T11:30:00.000Z",
+          "payload": "buffer/2026-12-17/ZW-20261217-1.youtube.payload.json",
+          "mode": "live",
+          "at": "2026-12-14T21:23:55+01:00",
+          "bufferPostId": "6b205069348828615c888c9a",
+          "bufferStatus": "scheduled",
+          "recordedAt": "2026-12-14T21:24:13+01:00",
+          "simulated": false
+        }
+      },
       "history": [
         {
           "at": "2026-12-14T21:07:13+01:00",
@@ -19407,6 +19430,18 @@
           "from": "produced",
           "to": "validated",
           "note": "qc ok"
+        },
+        {
+          "at": "2026-12-14T21:22:15+01:00",
+          "from": "validated",
+          "to": "uploaded",
+          "note": "http sha256 ok"
+        },
+        {
+          "at": "2026-12-14T21:24:13+01:00",
+          "from": "uploaded",
+          "to": "scheduled",
+          "note": "tiktok 6b2050610dd3df40c0c2a0cc / youtube 6b205069348828615c888c9a"
         }
       ],
       "selection": {
@@ -19505,7 +19540,35 @@
         ]
       },
       "approvedFile": "approved/2026-12-17/ZW-20261217-1.mp4",
-      "fiche": "approved/2026-12-17/ZW-20261217-1.json"
+      "fiche": "approved/2026-12-17/ZW-20261217-1.json",
+      "tiktokCut": {
+        "file": "approved/2026-12-17/ZW-20261217-1-tt.mp4",
+        "experiment": "T3-tiktok-debut-action",
+        "overlay": null,
+        "qc": {
+          "at": "2026-12-14T21:21:50+01:00",
+          "ok": true,
+          "problems": [],
+          "trimStartSec": 1.8,
+          "duration": 59.07,
+          "sizeMB": 72.41,
+          "sha256": "98211705474757c69237535720ca0cca62a931c93e4841bbf3b87035fd30fc12"
+        }
+      },
+      "publicUrl": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-17/ZW-20261217-1.mp4",
+      "uploadCheck": "http sha256 ok",
+      "publicUrlTiktok": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-17/ZW-20261217-1-tt.mp4",
+      "uploadCheckTiktok": "http sha256 ok",
+      "captions": {
+        "tiktok": {
+          "text": "The last cushion is a war zone 😤\nMusical chairs in the jungle arena.\n\nCall your winner in the comments 👇\n🏆 Season 2: Lion & Fox tied at the top (1 wins)\n\n#zoowars #musicalchairs #animalbattle #whowouldwin #satisfying"
+        },
+        "youtube": {
+          "title": "Zoo Wars: Musical Chairs Showdown",
+          "text": "A Zoo Wars musical chairs battle in the jungle arena: one cushion too few every round, one winner at the end.\nNew Zoo Wars battle every day.\n🏆 Season 2: Lion & Fox tied at the top (1 wins)\n\n#shorts #zoowars #musicalchairs #animalbattle"
+        },
+        "at": "2026-12-14T21:22:15+01:00"
+      }
     },
     "ZW-20261217-2": {
       "id": "ZW-20261217-2",
@@ -19513,12 +19576,35 @@
       "slot": 2,
       "time": "19:00",
       "game": "arena2d",
-      "status": "validated",
+      "status": "scheduled",
       "plan": {
         "winner": null,
         "theme": "terr"
       },
-      "posts": {},
+      "posts": {
+        "tiktok": {
+          "status": "scheduled",
+          "dueAt": "2026-12-17T18:00:00.000Z",
+          "payload": "buffer/2026-12-17/ZW-20261217-2.tiktok.payload.json",
+          "mode": "live",
+          "at": "2026-12-14T21:23:55+01:00",
+          "bufferPostId": "6b2050766a6778747be5afb0",
+          "bufferStatus": "scheduled",
+          "recordedAt": "2026-12-14T21:24:29+01:00",
+          "simulated": false
+        },
+        "youtube": {
+          "status": "scheduled",
+          "dueAt": "2026-12-17T18:00:00.000Z",
+          "payload": "buffer/2026-12-17/ZW-20261217-2.youtube.payload.json",
+          "mode": "live",
+          "at": "2026-12-14T21:23:55+01:00",
+          "bufferPostId": "6b205076f48c02a6112456e6",
+          "bufferStatus": "scheduled",
+          "recordedAt": "2026-12-14T21:24:29+01:00",
+          "simulated": false
+        }
+      },
       "history": [
         {
           "at": "2026-12-14T21:07:13+01:00",
@@ -19535,6 +19621,18 @@
           "from": "produced",
           "to": "validated",
           "note": "qc ok"
+        },
+        {
+          "at": "2026-12-14T21:23:03+01:00",
+          "from": "validated",
+          "to": "uploaded",
+          "note": "http sha256 ok"
+        },
+        {
+          "at": "2026-12-14T21:24:29+01:00",
+          "from": "uploaded",
+          "to": "scheduled",
+          "note": "tiktok 6b2050766a6778747be5afb0 / youtube 6b205076f48c02a6112456e6"
         }
       ],
       "selection": {
@@ -19597,7 +19695,35 @@
         ]
       },
       "approvedFile": "approved/2026-12-17/ZW-20261217-2.mp4",
-      "fiche": "approved/2026-12-17/ZW-20261217-2.json"
+      "fiche": "approved/2026-12-17/ZW-20261217-2.json",
+      "tiktokCut": {
+        "file": "approved/2026-12-17/ZW-20261217-2-tt.mp4",
+        "experiment": "T3-tiktok-debut-action",
+        "overlay": null,
+        "qc": {
+          "at": "2026-12-14T21:22:47+01:00",
+          "ok": true,
+          "problems": [],
+          "trimStartSec": 1.8,
+          "duration": 65.1,
+          "sizeMB": 65.06,
+          "sha256": "22fdacf35ef3e6a625ef330f6cee9d998be065636a63678c09873542961bcbac"
+        }
+      },
+      "publicUrl": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-17/ZW-20261217-2.mp4",
+      "uploadCheck": "http sha256 ok",
+      "publicUrlTiktok": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-17/ZW-20261217-2-tt.mp4",
+      "uploadCheckTiktok": "http sha256 ok",
+      "captions": {
+        "tiktok": {
+          "text": "Last place is out every 12 seconds ⏱️\n\nRate this final from 1 to 10 👇\n\n#zoowars #territorywar #simulation #whowouldwin #satisfying"
+        },
+        "youtube": {
+          "title": "Animal Territory Battle – Pick Your Fighter",
+          "text": "Power-ups, freezes and paint bombs: who will control the whole map?\nNew Zoo Wars battle every day.\n\n#shorts #zoowars #territorywar #simulation"
+        },
+        "at": "2026-12-14T21:23:03+01:00"
+      }
     },
     "ZW-20261217-3": {
       "id": "ZW-20261217-3",
@@ -19605,12 +19731,30 @@
       "slot": 3,
       "time": "16:00",
       "game": "arena2d",
-      "status": "validated",
+      "status": "scheduled",
       "plan": {
         "winner": null,
         "theme": "hot"
       },
-      "posts": {},
+      "posts": {
+        "tiktok": {
+          "status": "scheduled",
+          "dueAt": "2026-12-17T15:00:00.000Z",
+          "payload": "buffer/2026-12-17/ZW-20261217-3.tiktok.payload.json",
+          "mode": "live",
+          "at": "2026-12-14T21:23:55+01:00",
+          "bufferPostId": "6b2050780dd3df40c0c2a808",
+          "bufferStatus": "scheduled",
+          "recordedAt": "2026-12-14T21:24:29+01:00",
+          "simulated": false
+        },
+        "youtube": {
+          "status": "skipped",
+          "dueAt": "2026-12-17T16:00:00+01:00",
+          "experiment": "T8-youtube-2-shorts-par-jour",
+          "at": "2026-12-14T21:23:55+01:00"
+        }
+      },
       "history": [
         {
           "at": "2026-12-14T21:07:13+01:00",
@@ -19627,6 +19771,18 @@
           "from": "produced",
           "to": "validated",
           "note": "qc ok"
+        },
+        {
+          "at": "2026-12-14T21:23:50+01:00",
+          "from": "validated",
+          "to": "uploaded",
+          "note": "http sha256 ok"
+        },
+        {
+          "at": "2026-12-14T21:24:29+01:00",
+          "from": "uploaded",
+          "to": "scheduled",
+          "note": "tiktok 6b2050780dd3df40c0c2a808 / youtube skipped"
         }
       ],
       "selection": {
@@ -19689,22 +19845,38 @@
         ]
       },
       "approvedFile": "approved/2026-12-17/ZW-20261217-3.mp4",
-      "fiche": "approved/2026-12-17/ZW-20261217-3.json"
+      "fiche": "approved/2026-12-17/ZW-20261217-3.json",
+      "tiktokCut": {
+        "file": "approved/2026-12-17/ZW-20261217-3-tt.mp4",
+        "experiment": "T3-tiktok-debut-action",
+        "overlay": null,
+        "qc": {
+          "at": "2026-12-14T21:23:34+01:00",
+          "ok": true,
+          "problems": [],
+          "trimStartSec": 1.8,
+          "duration": 62.3,
+          "sizeMB": 68,
+          "sha256": "644b31c967628cd22078f5d0f2e0d48e9ff79c6ffd9c6cced60a9a5a2d03cef3"
+        }
+      },
+      "publicUrl": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-17/ZW-20261217-3.mp4",
+      "uploadCheck": "http sha256 ok",
+      "publicUrlTiktok": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-17/ZW-20261217-3-tt.mp4",
+      "uploadCheckTiktok": "http sha256 ok",
+      "captions": {
+        "tiktok": {
+          "text": "Pass it or BOOM 💣\n\nComment your animal before the end 👀\n\n#zoowars #hotpotato #animalbattle #whowouldwin #satisfying"
+        },
+        "youtube": {
+          "title": "Who Survives the Last Explosion?",
+          "text": "The bomb keeps changing hands until only one animal is left standing.\nWho did you pick? Tell us in the comments!\n\n#shorts #zoowars #hotpotato #animalbattle"
+        },
+        "at": "2026-12-14T21:23:50+01:00"
+      }
     }
   },
   "captionsUsed": [
-    "3t|Zoo Wars: Musical Chairs Showdown",
-    "yte|New Zoo Wars battle every day.",
-    "2h|Watch the colors fight 👀",
-    "ttq|Call your winner in the comments 👇",
-    "2t|Every Hit Steals a Tile! Color War",
-    "yte|Who did you pick? Tell us in the comments!",
-    "2h|Watch the map change hands 👀",
-    "ttq|Rate this final from 1 to 10 👇",
-    "2t|Which Animal Conquers the Map?",
-    "yte|Did your pick survive the cuts?",
-    "2h|Nobody wants this bomb 😬",
-    "ttq|Who did you pick? 👇",
     "2t|Six Animals, One Bomb",
     "yte|Did your pick survive the cuts?",
     "2h|Which color takes over the board? 🟥🟦🟩",
@@ -19782,7 +19954,19 @@
     "2h|Which color takes over the board? 🟥🟦🟩",
     "ttq|Which animal should get a rematch?",
     "2t|Every Hit Steals a Tile! Color War",
-    "yte|Did your pick survive the cuts?"
+    "yte|Did your pick survive the cuts?",
+    "3h|The last cushion is a war zone 😤",
+    "ttq|Call your winner in the comments 👇",
+    "3t|Zoo Wars: Musical Chairs Showdown",
+    "yte|New Zoo Wars battle every day.",
+    "2h|Last place is out every 12 seconds ⏱️",
+    "ttq|Rate this final from 1 to 10 👇",
+    "2t|Animal Territory Battle – Pick Your Fighter",
+    "yte|New Zoo Wars battle every day.",
+    "2h|Pass it or BOOM 💣",
+    "ttq|Comment your animal before the end 👀",
+    "2t|Who Survives the Last Explosion?",
+    "yte|Who did you pick? Tell us in the comments!"
   ],
-  "updatedAt": "2026-12-14T21:20:46+01:00"
+  "updatedAt": "2026-12-14T21:24:29+01:00"
 }
