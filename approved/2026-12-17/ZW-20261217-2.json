@@ -1,0 +1,38 @@
+{
+  "id": "ZW-20261217-2",
+  "game": "Territory War",
+  "publishDate": "2026-12-17",
+  "slot": 2,
+  "time": "19:00",
+  "timezone": "Europe/Paris",
+  "seed": 459760926,
+  "winner": "Gorilla",
+  "highlights": {
+    "eliminations": 5,
+    "finalMargin": null,
+    "videoSeconds": 66.9,
+    "score": 15,
+    "gamesPreviewed": 6
+  },
+  "file": {
+    "name": "ZW-20261217-2.mp4",
+    "at": "2026-12-14T21:18:03+01:00",
+    "ok": true,
+    "problems": [],
+    "duration": 66.9,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "videoCodec": "h264",
+    "audioCodec": "aac",
+    "sizeMB": 15.71,
+    "sha256": "2a4d5b01e831f005acd1ad7740817cc20d5f06fad81513ff89573ec6c8113536",
+    "luminance": [
+      53.2,
+      89.6,
+      91.6,
+      94.2,
+      28.2
+    ]
+  }
+}
