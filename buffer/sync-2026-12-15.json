@@ -1,0 +1,184 @@
+{
+ "edges": [
+  {
+   "node": {
+    "id": "6b1daaf6bc9ba00e32870bfd",
+    "status": "sent",
+    "dueAt": "2026-12-15T15:00:00.000Z",
+    "channelId": "6af60dc162b70b94b00d05a1",
+    "channelService": "tiktok",
+    "sentAt": "2026-12-15T15:07:40.267Z",
+    "error": null
+   }
+  },
+  {
+   "node": {
+    "id": "6b1daaab466ad54a078af887",
+    "status": "error",
+    "dueAt": "2026-12-15T18:00:00.000Z",
+    "channelId": "6af611d662b70b94b00d5648",
+    "channelService": "youtube",
+    "sentAt": null,
+    "error": {
+     "message": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
+    }
+   }
+  },
+  {
+   "node": {
+    "id": "6b1daa91f30f22d706e76cd8",
+    "status": "sent",
+    "dueAt": "2026-12-15T18:00:00.000Z",
+    "channelId": "6af60dc162b70b94b00d05a1",
+    "channelService": "tiktok",
+    "sentAt": "2026-12-15T18:08:13.925Z",
+    "error": null
+   }
+  },
+  {
+   "node": {
+    "id": "6b1daa4ef30f22d706e753c5",
+    "status": "error",
+    "dueAt": "2026-12-15T11:30:00.000Z",
+    "channelId": "6af611d662b70b94b00d5648",
+    "channelService": "youtube",
+    "sentAt": null,
+    "error": {
+     "message": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
+    }
+   }
+  },
+  {
+   "node": {
+    "id": "6b1daa3bbc9ba00e3286ead4",
+    "status": "sent",
+    "dueAt": "2026-12-15T11:30:00.000Z",
+    "channelId": "6af60dc162b70b94b00d05a1",
+    "channelService": "tiktok",
+    "sentAt": "2026-12-15T11:33:20.951Z",
+    "error": null
+   }
+  },
+  {
+   "node": {
+    "id": "6b1c5e50a005c256b60ffc3b",
+    "status": "sent",
+    "dueAt": "2026-12-14T15:00:00.000Z",
+    "channelId": "6af60dc162b70b94b00d05a1",
+    "channelService": "tiktok",
+    "sentAt": "2026-12-14T15:07:32.222Z",
+    "error": null
+   }
+  },
+  {
+   "node": {
+    "id": "6b1c5e352db604a5089f663f",
+    "status": "sent",
+    "dueAt": "2026-12-14T18:00:00.000Z",
+    "channelId": "6af611d662b70b94b00d5648",
+    "channelService": "youtube",
+    "sentAt": "2026-12-14T18:07:52.776Z",
+    "error": null
+   }
+  },
+  {
+   "node": {
+    "id": "6b1c5e1f493a6639d49410f7",
+    "status": "sent",
+    "dueAt": "2026-12-14T18:00:00.000Z",
+    "channelId": "6af60dc162b70b94b00d05a1",
+    "channelService": "tiktok",
+    "sentAt": "2026-12-14T18:08:55.378Z",
+    "error": null
+   }
+  },
+  {
+   "node": {
+    "id": "6b1c5e05f0acc85bade1728c",
+    "status": "sent",
+    "dueAt": "2026-12-14T11:30:00.000Z",
+    "channelId": "6af611d662b70b94b00d5648",
+    "channelService": "youtube",
+    "sentAt": "2026-12-14T11:31:04.370Z",
+    "error": null
+   }
+  },
+  {
+   "node": {
+    "id": "6b1c5df1a005c256b60fe933",
+    "status": "sent",
+    "dueAt": "2026-12-14T11:30:00.000Z",
+    "channelId": "6af60dc162b70b94b00d05a1",
+    "channelService": "tiktok",
+    "sentAt": "2026-12-14T11:32:55.087Z",
+    "error": null
+   }
+  },
+  {
+   "node": {
+    "id": "6b1c58f9f0acc85baddfd704",
+    "status": "sent",
+    "dueAt": "2026-12-13T17:00:00.000Z",
+    "channelId": "6af60dc162b70b94b00d05a1",
+    "channelService": "tiktok",
+    "sentAt": "2026-12-13T17:05:52.248Z",
+    "error": null
+   }
+  },
+  {
+   "node": {
+    "id": "6b1c58b02db604a5089d97f9",
+    "status": "sent",
+    "dueAt": "2026-12-13T15:00:00.000Z",
+    "channelId": "6af60dc162b70b94b00d05a1",
+    "channelService": "tiktok",
+    "sentAt": "2026-12-13T15:05:56.211Z",
+    "error": null
+   }
+  },
+  {
+   "node": {
+    "id": "6b1c5896a005c256b60e77a1",
+    "status": "sent",
+    "dueAt": "2026-12-13T18:00:00.000Z",
+    "channelId": "6af611d662b70b94b00d5648",
+    "channelService": "youtube",
+    "sentAt": "2026-12-13T18:03:15.677Z",
+    "error": null
+   }
+  },
+  {
+   "node": {
+    "id": "6b1c5880f0acc85baddfa2ae",
+    "status": "sent",
+    "dueAt": "2026-12-13T18:00:00.000Z",
+    "channelId": "6af60dc162b70b94b00d05a1",
+    "channelService": "tiktok",
+    "sentAt": "2026-12-13T18:05:31.543Z",
+    "error": null
+   }
+  },
+  {
+   "node": {
+    "id": "6b1c58692db604a5089d82b7",
+    "status": "sent",
+    "dueAt": "2026-12-13T11:30:00.000Z",
+    "channelId": "6af611d662b70b94b00d5648",
+    "channelService": "youtube",
+    "sentAt": "2026-12-13T11:30:41.526Z",
+    "error": null
+   }
+  },
+  {
+   "node": {
+    "id": "6b1c5856b64bd9c0f1e43b3f",
+    "status": "sent",
+    "dueAt": "2026-12-13T11:30:00.000Z",
+    "channelId": "6af60dc162b70b94b00d05a1",
+    "channelService": "tiktok",
+    "sentAt": "2026-12-13T11:32:16.055Z",
+    "error": null
+   }
+  }
+ ]
+}
