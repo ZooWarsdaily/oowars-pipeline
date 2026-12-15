@@ -19995,7 +19995,7 @@
       "slot": 1,
       "time": "12:30",
       "game": "infection-3d",
-      "status": "planned",
+      "status": "validated",
       "plan": {
         "winner": "bear",
         "theme": "ice",
@@ -20033,9 +20033,20 @@
           "from": "error",
           "to": "planned",
           "note": "retry 2"
+        },
+        {
+          "at": "2026-12-15T21:26:37+01:00",
+          "from": "planned",
+          "to": "produced",
+          "note": "render ok"
+        },
+        {
+          "at": "2026-12-15T21:26:48+01:00",
+          "from": "produced",
+          "to": "validated",
+          "note": "qc ok"
         }
       ],
-      "lastError": "qc: size 97.4 MB",
       "selection": {
         "seed": 2457403948,
         "metrics": {
@@ -20079,7 +20090,59 @@
             "score": 27.32
           }
         ]
-      }
+      },
+      "render": {
+        "file": "production/2026-12-18/ZW-20261218-1.mp4",
+        "seconds": 351,
+        "info": {
+          "seed": 2457403948,
+          "theme": "ice",
+          "vt": 59.83333333333122,
+          "phase": "win",
+          "tags": 7,
+          "winner": "bear",
+          "order": [
+            "wolf",
+            "tiger",
+            "fox",
+            "gorilla",
+            "panda",
+            "lion",
+            "bull"
+          ],
+          "kinds": [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ]
+        }
+      },
+      "qc": {
+        "at": "2026-12-15T21:26:48+01:00",
+        "ok": true,
+        "problems": [],
+        "duration": 59.83,
+        "width": 1080,
+        "height": 1920,
+        "fps": 30,
+        "videoCodec": "h264",
+        "audioCodec": "aac",
+        "sizeMB": 92.52,
+        "sha256": "bb3087cfa7a9371be31857877244dc36d6d296fc6d39a53c4adba45540bb6ff0",
+        "luminance": [
+          158.1,
+          157.6,
+          159.8,
+          153,
+          165.7
+        ]
+      },
+      "approvedFile": "approved/2026-12-18/ZW-20261218-1.mp4",
+      "fiche": "approved/2026-12-18/ZW-20261218-1.json"
     },
     "ZW-20261218-2": {
       "id": "ZW-20261218-2",
@@ -20087,7 +20150,7 @@
       "slot": 2,
       "time": "19:00",
       "game": "arena2d",
-      "status": "planned",
+      "status": "validated",
       "plan": {
         "winner": null,
         "theme": "color"
@@ -20097,8 +20160,81 @@
         {
           "at": "2026-12-15T21:11:53+01:00",
           "to": "planned"
+        },
+        {
+          "at": "2026-12-15T21:29:06+01:00",
+          "from": "planned",
+          "to": "produced",
+          "note": "render ok"
+        },
+        {
+          "at": "2026-12-15T21:29:11+01:00",
+          "from": "produced",
+          "to": "validated",
+          "note": "qc ok"
         }
-      ]
+      ],
+      "selection": {
+        "seed": 1553405380,
+        "metrics": {
+          "game": "color",
+          "seed": 1553405380,
+          "frames": 2006,
+          "seconds": 66.86666666666666,
+          "winner": "Lion",
+          "out": 5,
+          "gameT": 60.02222222222586,
+          "finalMargin": null,
+          "score": 15
+        },
+        "simulated": 6,
+        "runnersUp": [
+          {
+            "seed": 555539230,
+            "score": 15
+          },
+          {
+            "seed": 3690169724,
+            "score": 15
+          }
+        ]
+      },
+      "render": {
+        "file": "production/2026-12-18/ZW-20261218-2.mp4",
+        "seconds": 74,
+        "info": {
+          "game": "color",
+          "seed": 1553405380,
+          "frames": 2006,
+          "seconds": 66.86666666666666,
+          "winner": "Lion",
+          "out": 5,
+          "gameT": 60.02222222222586,
+          "finalMargin": null
+        }
+      },
+      "qc": {
+        "at": "2026-12-15T21:29:11+01:00",
+        "ok": true,
+        "problems": [],
+        "duration": 66.9,
+        "width": 1080,
+        "height": 1920,
+        "fps": 30,
+        "videoCodec": "h264",
+        "audioCodec": "aac",
+        "sizeMB": 19.55,
+        "sha256": "d5cfa4eb7c4d741619b55c254c0b1ca11db4037f963f3716f37418b6d9c8a5aa",
+        "luminance": [
+          96,
+          90.3,
+          85.8,
+          85,
+          28.1
+        ]
+      },
+      "approvedFile": "approved/2026-12-18/ZW-20261218-2.mp4",
+      "fiche": "approved/2026-12-18/ZW-20261218-2.json"
     },
     "ZW-20261218-3": {
       "id": "ZW-20261218-3",
@@ -20106,7 +20242,7 @@
       "slot": 3,
       "time": "16:00",
       "game": "arena2d",
-      "status": "planned",
+      "status": "validated",
       "plan": {
         "winner": null,
         "theme": "terr"
@@ -20116,8 +20252,81 @@
         {
           "at": "2026-12-15T21:11:53+01:00",
           "to": "planned"
+        },
+        {
+          "at": "2026-12-15T21:31:30+01:00",
+          "from": "planned",
+          "to": "produced",
+          "note": "render ok"
+        },
+        {
+          "at": "2026-12-15T21:31:35+01:00",
+          "from": "produced",
+          "to": "validated",
+          "note": "qc ok"
         }
-      ]
+      ],
+      "selection": {
+        "seed": 3112999580,
+        "metrics": {
+          "game": "terr",
+          "seed": 3112999580,
+          "frames": 2006,
+          "seconds": 66.86666666666666,
+          "winner": "Wolf",
+          "out": 5,
+          "gameT": 60.02222222222586,
+          "finalMargin": null,
+          "score": 15
+        },
+        "simulated": 6,
+        "runnersUp": [
+          {
+            "seed": 2523368220,
+            "score": 15
+          },
+          {
+            "seed": 1595383342,
+            "score": 15
+          }
+        ]
+      },
+      "render": {
+        "file": "production/2026-12-18/ZW-20261218-3.mp4",
+        "seconds": 67,
+        "info": {
+          "game": "terr",
+          "seed": 3112999580,
+          "frames": 2006,
+          "seconds": 66.86666666666666,
+          "winner": "Wolf",
+          "out": 5,
+          "gameT": 60.02222222222586,
+          "finalMargin": null
+        }
+      },
+      "qc": {
+        "at": "2026-12-15T21:31:35+01:00",
+        "ok": true,
+        "problems": [],
+        "duration": 66.9,
+        "width": 1080,
+        "height": 1920,
+        "fps": 30,
+        "videoCodec": "h264",
+        "audioCodec": "aac",
+        "sizeMB": 15.96,
+        "sha256": "dcfa8f194d069762859d9321b9ab04978cf8e40384a1684a256f1b4a77991902",
+        "luminance": [
+          53.5,
+          88.7,
+          98,
+          90.4,
+          28.3
+        ]
+      },
+      "approvedFile": "approved/2026-12-18/ZW-20261218-3.mp4",
+      "fiche": "approved/2026-12-18/ZW-20261218-3.json"
     }
   },
   "captionsUsed": [
@@ -20212,5 +20421,5 @@
     "3t|Zoo Wars: Infection Showdown",
     "yte|Comment your animal for the next battle!"
   ],
-  "updatedAt": "2026-12-15T21:21:47+01:00"
+  "updatedAt": "2026-12-15T21:31:35+01:00"
 }
