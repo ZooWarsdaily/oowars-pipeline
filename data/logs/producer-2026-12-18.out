@@ -1,0 +1,20 @@
+2026-12-15T21:11:53+01:00 [producer] planned ZW-20261218-1 {"slot":"12:30","game":"infection-3d","theme":"ice","winner":"random draw"}
+2026-12-15T21:11:53+01:00 [producer] planned ZW-20261218-2 {"slot":"19:00","game":"color"}
+2026-12-15T21:11:53+01:00 [producer] planned ZW-20261218-3 {"slot":"16:00","game":"terr"}
+2026-12-15T21:12:39+01:00 [producer] ZW-20261218-1: 600 games simulated in 44s, 30 valid with the planned winner
+2026-12-15T21:12:39+01:00 [producer] ZW-20261218-1: best seed 2710605505 score 30.47 {"tags":7,"dur":62.2}
+2026-12-15T21:12:39+01:00 [producer] ZW-20261218-1: render starts (seed 2710605505, ice)
+2026-12-15T21:12:43+01:00 [producer] ZW-20261218-1 | seed 2710605505 frames 1866
+2026-12-15T21:14:55+01:00 [producer] ZW-20261218-1 | part 1 frame 300 / 933
+2026-12-15T21:14:56+01:00 [producer] ZW-20261218-1 | part 0 frame 300 / 933
+2026-12-15T21:17:01+01:00 [producer] ZW-20261218-1 | part 0 frame 600 / 933
+2026-12-15T21:17:03+01:00 [producer] ZW-20261218-1 | part 1 frame 600 / 933
+2026-12-15T21:19:05+01:00 [producer] ZW-20261218-1 | part 0 frame 900 / 933
+2026-12-15T21:19:21+01:00 [producer] ZW-20261218-1 | part 1 frame 900 / 933
+2026-12-15T21:19:35+01:00 [producer] ZW-20261218-1 | DONE /home/claude/oowars-pipeline/production/2026-12-18/ZW-20261218-1.mp4 in 416 s {"seed":2710605505,"theme":"ice","vt":62.19999999999775,"phase":"win","tags":7,"winner":"bear","order":["lion","wolf","panda","bull","fox","gorilla","tiger"],"kinds":[-1,-1,-1,-1,-1,-1,-1]}
+2026-12-15T21:19:35+01:00 [producer] ZW-20261218-1: rendered in 7 min
+2026-12-15T21:19:54+01:00 [producer] ZW-20261218-1: QC FAILED ["size 97.4 MB"]
+2026-12-15T21:20:46+01:00 [producer] ZW-20261218-1: 600 games simulated in 47s, 24 valid with the planned winner
+2026-12-15T21:20:46+01:00 [producer] ZW-20261218-1: best seed 2457403948 score 33.66 {"tags":7,"dur":59.83}
+2026-12-15T21:20:46+01:00 [producer] ZW-20261218-1: render starts (seed 2457403948, ice)
+2026-12-15T21:20:50+01:00 [producer] ZW-20261218-1 | seed 2457403948 frames 1795

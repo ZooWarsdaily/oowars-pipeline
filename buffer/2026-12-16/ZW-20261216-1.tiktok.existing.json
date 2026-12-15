@@ -1,0 +1,38 @@
+{
+ "edges": [
+  {
+   "node": {
+    "id": "6b1eff1f4e5641fbcce3a168",
+    "status": "scheduled",
+    "dueAt": "2026-12-16T15:00:00.000Z",
+    "channelId": "6af60dc162b70b94b00d05a1",
+    "channelService": "tiktok",
+    "sentAt": null,
+    "error": null,
+    "assets": [
+     {
+      "type": "video",
+      "source": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-16/ZW-20261216-3-tt.mp4"
+     }
+    ]
+   }
+  },
+  {
+   "node": {
+    "id": "6b1eff0557640054289c2e2d",
+    "status": "scheduled",
+    "dueAt": "2026-12-16T18:00:00.000Z",
+    "channelId": "6af60dc162b70b94b00d05a1",
+    "channelService": "tiktok",
+    "sentAt": null,
+    "error": null,
+    "assets": [
+     {
+      "type": "video",
+      "source": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-16/ZW-20261216-2-tt.mp4"
+     }
+    ]
+   }
+  }
+ ]
+}

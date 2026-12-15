@@ -18899,7 +18899,7 @@
       "slot": 1,
       "time": "12:30",
       "game": "infection-3d",
-      "status": "validated",
+      "status": "uploaded",
       "plan": {
         "winner": "wolf",
         "theme": "volcano",
@@ -18914,7 +18914,31 @@
           "panda"
         ]
       },
-      "posts": {},
+      "posts": {
+        "tiktok": {
+          "status": "scheduled",
+          "dueAt": "2026-12-16T11:30:00.000Z",
+          "payload": "buffer/2026-12-16/ZW-20261216-1.tiktok.payload.json",
+          "mode": "live",
+          "at": "2026-12-15T21:21:21+01:00",
+          "bufferPostId": "6b21a147c91e8ca822442c12",
+          "bufferStatus": "scheduled",
+          "recordedAt": "2026-12-15T21:21:32+01:00",
+          "simulated": false
+        },
+        "youtube": {
+          "status": "error",
+          "dueAt": "2026-12-16T12:30:00+01:00",
+          "payload": "buffer/2026-12-16/ZW-20261216-1.youtube.payload.json",
+          "mode": "live",
+          "at": "2026-12-15T21:21:38+01:00",
+          "recordedAt": "2026-12-15T21:21:47+01:00",
+          "simulated": false,
+          "problems": [
+            "no Buffer post id in the answer"
+          ]
+        }
+      },
       "history": [
         {
           "at": "2026-12-13T20:58:03+01:00",
@@ -19021,6 +19045,12 @@
           "from": "produced",
           "to": "validated",
           "note": "qc ok"
+        },
+        {
+          "at": "2026-12-15T21:21:14+01:00",
+          "from": "validated",
+          "to": "uploaded",
+          "note": "http sha256 ok"
         }
       ],
       "selection": {
@@ -19118,7 +19148,35 @@
         ]
       },
       "approvedFile": "approved/2026-12-16/ZW-20261216-1.mp4",
-      "fiche": "approved/2026-12-16/ZW-20261216-1.json"
+      "fiche": "approved/2026-12-16/ZW-20261216-1.json",
+      "tiktokCut": {
+        "file": "approved/2026-12-16/ZW-20261216-1-tt.mp4",
+        "experiment": "T3-tiktok-debut-action",
+        "overlay": null,
+        "qc": {
+          "at": "2026-12-15T21:20:45+01:00",
+          "ok": true,
+          "problems": [],
+          "trimStartSec": 1.8,
+          "duration": 53.3,
+          "sizeMB": 65.69,
+          "sha256": "76c7dc603d44ac1b5472e976be03564fdd9a83ba94bc35bb7bce2a260af49782"
+        }
+      },
+      "publicUrl": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-16/ZW-20261216-1.mp4",
+      "uploadCheck": "http sha256 ok",
+      "publicUrlTiktok": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-16/ZW-20261216-1-tt.mp4",
+      "uploadCheckTiktok": "http sha256 ok",
+      "captions": {
+        "tiktok": {
+          "text": "Who stays clean the longest? 👀\nInfection chase over the lava.\n\nWho deserved to win?\n🏆 Season 2: Lion & Fox tied at the top (1 wins)\n\n#zoowars #infection #whowouldwin #simulation #animalbattle"
+        },
+        "youtube": {
+          "title": "Zoo Wars: Infection Showdown",
+          "text": "A Zoo Wars infection chase over the lava: the pack grows with every catch until only one animal is left clean.\nComment your animal for the next battle!\n🏆 Season 2: Lion & Fox tied at the top (1 wins)\n\n#shorts #zoowars #infection #whowouldwin"
+        },
+        "at": "2026-12-15T21:21:14+01:00"
+      }
     },
     "ZW-20261216-2": {
       "id": "ZW-20261216-2",
@@ -19930,13 +19988,139 @@
         },
         "at": "2026-12-14T21:23:50+01:00"
       }
+    },
+    "ZW-20261218-1": {
+      "id": "ZW-20261218-1",
+      "date": "2026-12-18",
+      "slot": 1,
+      "time": "12:30",
+      "game": "infection-3d",
+      "status": "planned",
+      "plan": {
+        "winner": "bear",
+        "theme": "ice",
+        "roster": [
+          "lion",
+          "tiger",
+          "bear",
+          "wolf",
+          "gorilla",
+          "fox",
+          "bull",
+          "panda"
+        ]
+      },
+      "posts": {},
+      "history": [
+        {
+          "at": "2026-12-15T21:11:53+01:00",
+          "to": "planned"
+        },
+        {
+          "at": "2026-12-15T21:19:35+01:00",
+          "from": "planned",
+          "to": "produced",
+          "note": "render ok"
+        },
+        {
+          "at": "2026-12-15T21:19:54+01:00",
+          "from": "produced",
+          "to": "error",
+          "note": "qc failed"
+        },
+        {
+          "at": "2026-12-15T21:19:54+01:00",
+          "from": "error",
+          "to": "planned",
+          "note": "retry 2"
+        }
+      ],
+      "lastError": "qc: size 97.4 MB",
+      "selection": {
+        "seed": 2457403948,
+        "metrics": {
+          "seed": 2457403948,
+          "winner": "bear",
+          "dur": 59.83,
+          "tags": 7,
+          "roundTags": [],
+          "gaps": [
+            8.56,
+            10.53,
+            7.97,
+            7.91,
+            7.27,
+            8.1
+          ],
+          "calmHits": 0,
+          "order": [
+            "wolf",
+            "tiger",
+            "fox",
+            "gorilla",
+            "panda",
+            "lion",
+            "bull"
+          ],
+          "score": 33.66
+        },
+        "simulated": 600,
+        "runnersUp": [
+          {
+            "seed": 1443499722,
+            "score": 33.47
+          },
+          {
+            "seed": 1599667936,
+            "score": 28.7
+          },
+          {
+            "seed": 973040627,
+            "score": 27.32
+          }
+        ]
+      }
+    },
+    "ZW-20261218-2": {
+      "id": "ZW-20261218-2",
+      "date": "2026-12-18",
+      "slot": 2,
+      "time": "19:00",
+      "game": "arena2d",
+      "status": "planned",
+      "plan": {
+        "winner": null,
+        "theme": "color"
+      },
+      "posts": {},
+      "history": [
+        {
+          "at": "2026-12-15T21:11:53+01:00",
+          "to": "planned"
+        }
+      ]
+    },
+    "ZW-20261218-3": {
+      "id": "ZW-20261218-3",
+      "date": "2026-12-18",
+      "slot": 3,
+      "time": "16:00",
+      "game": "arena2d",
+      "status": "planned",
+      "plan": {
+        "winner": null,
+        "theme": "terr"
+      },
+      "posts": {},
+      "history": [
+        {
+          "at": "2026-12-15T21:11:53+01:00",
+          "to": "planned"
+        }
+      ]
     }
   },
   "captionsUsed": [
-    "2t|Six Animals, One Bomb",
-    "yte|Did your pick survive the cuts?",
-    "2h|Which color takes over the board? 🟥🟦🟩",
-    "ttq|Comment your animal before the end 👀",
     "2t|Color War: Last Color Standing",
     "yte|Did your pick survive the cuts?",
     "3h|1 infected… then 2… then 7 😳",
@@ -20022,7 +20206,11 @@
     "2h|Pass it or BOOM 💣",
     "ttq|Comment your animal before the end 👀",
     "2t|Who Survives the Last Explosion?",
-    "yte|Who did you pick? Tell us in the comments!"
+    "yte|Who did you pick? Tell us in the comments!",
+    "3h|Who stays clean the longest? 👀",
+    "ttq|Who deserved to win?",
+    "3t|Zoo Wars: Infection Showdown",
+    "yte|Comment your animal for the next battle!"
   ],
-  "updatedAt": "2026-12-15T21:11:38+01:00"
+  "updatedAt": "2026-12-15T21:21:47+01:00"
 }
