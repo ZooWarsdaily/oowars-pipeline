@@ -1,0 +1,38 @@
+{
+  "id": "ZW-20261219-2",
+  "game": "Hot Potato 2D",
+  "publishDate": "2026-12-19",
+  "slot": 2,
+  "time": "19:00",
+  "timezone": "Europe/Paris",
+  "seed": 2064361829,
+  "winner": "Lion",
+  "highlights": {
+    "eliminations": 5,
+    "finalMargin": null,
+    "videoSeconds": 65.5,
+    "score": 15,
+    "gamesPreviewed": 6
+  },
+  "file": {
+    "name": "ZW-20261219-2.mp4",
+    "at": "2026-12-16T20:59:05+01:00",
+    "ok": true,
+    "problems": [],
+    "duration": 65.5,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "videoCodec": "h264",
+    "audioCodec": "aac",
+    "sizeMB": 16.47,
+    "sha256": "068b1f3598ee8c410c20fdf9b526d6a7670844eb302fa5e3ea51d3f6a1060bd4",
+    "luminance": [
+      34.6,
+      34.4,
+      38.3,
+      39.6,
+      19.8
+    ]
+  }
+}
