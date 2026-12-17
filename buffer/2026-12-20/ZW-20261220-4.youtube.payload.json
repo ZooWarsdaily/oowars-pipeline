@@ -1,0 +1,25 @@
+{
+  "channelId": "6af611d662b70b94b00d5648",
+  "schedulingType": "automatic",
+  "mode": "customScheduled",
+  "dueAt": "2026-12-20T18:00:00+01:00",
+  "text": "Weekly Zoo Wars standings: every win of the week (Hot Potato, Musical Chairs, Infection) and the season ranking.\nWho wins next week? Comment your animal!\n\n#shorts #zoowars #animalbattle #leaderboard",
+  "assets": [
+    {
+      "video": {
+        "url": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-20/ZW-20261220-4.mp4",
+        "metadata": {}
+      }
+    }
+  ],
+  "metadata": {
+    "youtube": {
+      "type": "short",
+      "title": "Zoo Wars Season 2 Standings – Wolf on Top!",
+      "categoryId": "20",
+      "madeForKids": false,
+      "privacy": "public",
+      "notifySubscribers": true
+    }
+  }
+}

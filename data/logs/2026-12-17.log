@@ -58,3 +58,46 @@
 2026-12-17T21:02:16+01:00 [producer] ZW-20261220-4: rendered in 0 min
 2026-12-17T21:02:19+01:00 [producer] ZW-20261220-4: VALIDATED (18s, 3 MB)
 2026-12-17T21:02:19+01:00 [producer] run 2026-12-20 finished: ZW-20261220-1=validated ZW-20261220-2=validated ZW-20261220-3=validated ZW-20261220-4=validated
+2026-12-17T21:02:32+01:00 [orchestrator] FATAL error: The destination you provided is not a full refname (i.e.,
+starting with "refs/"). We tried to guess what you meant by:
+
+- Looking for a ref that matches 'HEAD' on the remote side.
+- Checking if the <src> being pushed ('HEAD')
+  is a ref in "refs/{heads,tags}/". If so we add a corresponding
+  refs/{heads,tags}/ prefix on the remote side.
+
+Neither worked, so we gave up. You must fully qualify the ref.
+hint: The <src> part of the refspec is a commit object.
+hint: Did you mean to create a new branch by pushing to
+hint: 'HEAD:refs/heads/HEAD'?
+error: failed to push some refs to 'https://github.com/ZooWarsdaily/oowars-pipeline'
+
+2026-12-17T21:25:55+01:00 [tiktokcut] ZW-20261220-1: TikTok cut -1.8s ok []
+2026-12-17T21:26:16+01:00 [orchestrator] ZW-20261220-1: pushed to media branch
+2026-12-17T21:26:45+01:00 [tiktokcut] ZW-20261220-2: TikTok cut -1.8s ok []
+2026-12-17T21:26:56+01:00 [orchestrator] ZW-20261220-2: pushed to media branch
+2026-12-17T21:27:23+01:00 [tiktokcut] ZW-20261220-3: TikTok cut -1.8s ok []
+2026-12-17T21:27:34+01:00 [orchestrator] ZW-20261220-3: pushed to media branch
+2026-12-17T21:27:37+01:00 [orchestrator] ZW-20261220-4: pushed to media branch
+2026-12-17T21:27:47+01:00 [publisher] ZW-20261220-1: uploaded (http sha256 ok) https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-20/ZW-20261220-1.mp4
+2026-12-17T21:27:47+01:00 [publisher] ZW-20261220-1: captions written
+2026-12-17T21:27:52+01:00 [publisher] ZW-20261220-2: uploaded (http sha256 ok) https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-20/ZW-20261220-2.mp4
+2026-12-17T21:27:52+01:00 [publisher] ZW-20261220-2: captions written
+2026-12-17T21:27:56+01:00 [publisher] ZW-20261220-3: uploaded (http sha256 ok) https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-20/ZW-20261220-3.mp4
+2026-12-17T21:27:56+01:00 [publisher] ZW-20261220-3: captions written
+2026-12-17T21:27:57+01:00 [publisher] ZW-20261220-4: uploaded (http sha256 ok) https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-20/ZW-20261220-4.mp4
+2026-12-17T21:27:57+01:00 [publisher] ZW-20261220-4: captions written
+2026-12-17T21:28:01+01:00 [publisher] ZW-20261220-1: tiktok payload ready (live)
+2026-12-17T21:28:11+01:00 [publisher] ZW-20261220-1: tiktok confirmed by Buffer, post 6b2445d7ae657caab692e3cc (scheduled)
+2026-12-17T21:28:15+01:00 [publisher] ZW-20261220-1: youtube payload ready (live)
+2026-12-17T21:28:24+01:00 [publisher] ZW-20261220-1: youtube confirmed by Buffer, post 6b2445e501f7744e667179b1 (scheduled)
+2026-12-17T21:28:29+01:00 [publisher] ZW-20261220-2: tiktok payload ready (live)
+2026-12-17T21:28:36+01:00 [publisher] ZW-20261220-2: tiktok confirmed by Buffer, post 6b2445f1d7349bdc428f9150 (scheduled)
+2026-12-17T21:28:41+01:00 [publisher] ZW-20261220-2: youtube payload ready (live)
+2026-12-17T21:28:50+01:00 [publisher] ZW-20261220-2: youtube NOT confirmed ["no Buffer post id in the answer"]
+2026-12-17T21:28:55+01:00 [publisher] ZW-20261220-3: tiktok payload ready (live)
+2026-12-17T21:29:05+01:00 [publisher] ZW-20261220-3: tiktok confirmed by Buffer, post 6b24460bae657caab692f6d1 (scheduled)
+2026-12-17T21:29:05+01:00 [publisher] ZW-20261220-3: youtube slot 16:00 is SKIPPED (T8-youtube-2-shorts-par-jour) — no Buffer post
+2026-12-17T21:29:10+01:00 [publisher] ZW-20261220-4: tiktok payload ready (live)
+2026-12-17T21:29:18+01:00 [publisher] ZW-20261220-4: tiktok confirmed by Buffer, post 6b24461a01f7744e66718a0f (scheduled)
+2026-12-17T21:29:18+01:00 [publisher] ZW-20261220-4: youtube payload ready (live)

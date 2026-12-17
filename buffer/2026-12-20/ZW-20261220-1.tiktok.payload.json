@@ -1,0 +1,18 @@
+{
+  "channelId": "6af60dc162b70b94b00d05a1",
+  "schedulingType": "automatic",
+  "mode": "customScheduled",
+  "dueAt": "2026-12-20T12:30:00+01:00",
+  "text": "Lock in your pick 👇 then watch till the end\nInfection chase floating in space.\n\nDid your animal survive? 👇\n🏆 Season 2 leader: Wolf (2 wins)\n\n#zoowars #infection #animalbattle #satisfying #whowouldwin",
+  "assets": [
+    {
+      "video": {
+        "url": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-20/ZW-20261220-1-tt.mp4",
+        "metadata": {
+          "thumbnailOffset": 3000
+        }
+      }
+    }
+  ],
+  "metadata": {}
+}

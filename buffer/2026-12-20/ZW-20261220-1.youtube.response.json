@@ -1,0 +1,106 @@
+{
+  "id": "6b2445e501f7744e667179b1",
+  "allowedActions": [
+    "publishPostNow",
+    "updatePost",
+    "movePostToDraft",
+    "publishPostNext",
+    "updatePostSchedule",
+    "removePostScheduledTime",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink",
+    "createPostRecurrence"
+  ],
+  "status": "scheduled",
+  "text": "One animal is infected floating in space. Every animal it touches turns green and joins the pack. The last clean animal wins.\nDid your pick make it to the final duel?\n🏆 Season 2 leader: Wolf (2 wins)\n\n#shorts #zoowars #infection #animalbattle",
+  "channelId": "6af611d662b70b94b00d5648",
+  "channelService": "youtube",
+  "dueAt": "2026-12-20T11:30:00.000Z",
+  "sentAt": null,
+  "schedulingType": "automatic",
+  "shareMode": "customScheduled",
+  "sharedNow": false,
+  "isCustomScheduled": true,
+  "createdAt": "2026-12-17T20:28:21.131Z",
+  "updatedAt": "2026-12-17T20:28:21.165Z",
+  "tags": [],
+  "assets": [
+    {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-20/ZW-20261220-1.mp4",
+      "thumbnail": "https://images.buffer.com/thumbnail/yzgSUBkkCaWaTgNRvB1g4sRbI9JmJMblvexMcwhlYZE?url=https%3A%2F%2Fraw.githubusercontent.com%2FZooWarsdaily%2Foowars-pipeline%2Fmedia%2F2026-12-20%2FZW-20261220-1.mp4",
+      "video": {
+        "durationMs": 59267,
+        "containerFormat": null,
+        "videoCodec": "h264",
+        "frameRate": null,
+        "title": "Untitled Video",
+        "thumbnailOffset": null
+      }
+    }
+  ],
+  "error": null,
+  "metadata": {
+    "__typename": "YoutubePostMetadata",
+    "type": "short",
+    "annotations": [
+      {
+        "type": "hashtag",
+        "content": "#shorts",
+        "indices": [
+          202,
+          209
+        ],
+        "text": "#shorts",
+        "url": "https://www.youtube.com/hashtag/shorts"
+      },
+      {
+        "type": "hashtag",
+        "content": "#zoowars",
+        "indices": [
+          210,
+          218
+        ],
+        "text": "#zoowars",
+        "url": "https://www.youtube.com/hashtag/zoowars"
+      },
+      {
+        "type": "hashtag",
+        "content": "#infection",
+        "indices": [
+          219,
+          229
+        ],
+        "text": "#infection",
+        "url": "https://www.youtube.com/hashtag/infection"
+      },
+      {
+        "type": "hashtag",
+        "content": "#animalbattle",
+        "indices": [
+          230,
+          243
+        ],
+        "text": "#animalbattle",
+        "url": "https://www.youtube.com/hashtag/animalbattle"
+      }
+    ],
+    "title": "Animal Infection – Last One Clean Wins",
+    "privacy": "public",
+    "license": "youtube",
+    "category": {
+      "categoryId": "20",
+      "title": "Gaming"
+    },
+    "notifySubscribers": true,
+    "madeForKids": false,
+    "embeddable": true,
+    "isAiGenerated": false
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "id": "6b24461a01f7744e66718a0f",
+  "allowedActions": [
+    "publishPostNow",
+    "updatePost",
+    "movePostToDraft",
+    "publishPostNext",
+    "updatePostSchedule",
+    "removePostScheduledTime",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink",
+    "createPostRecurrence"
+  ],
+  "status": "scheduled",
+  "text": "Wolf leads Season 2! 👑\nThis week's wins and the full season ranking.\n\nWho wins next week? Comment your animal 👇\n\n#zoowars #animalbattle #leaderboard #whowouldwin #simulation",
+  "channelId": "6af60dc162b70b94b00d05a1",
+  "channelService": "tiktok",
+  "dueAt": "2026-12-20T17:00:00.000Z",
+  "sentAt": null,
+  "schedulingType": "automatic",
+  "shareMode": "customScheduled",
+  "sharedNow": false,
+  "isCustomScheduled": true,
+  "createdAt": "2026-12-17T20:29:14.426Z",
+  "updatedAt": "2026-12-17T20:29:14.477Z",
+  "tags": [],
+  "assets": [
+    {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-20/ZW-20261220-4.mp4",
+      "thumbnail": "https://images.buffer.com/thumbnail/6iV6X1FDJVfoABKutJ6KZXAs629-GcW0993HuxZn6nQ?url=https%3A%2F%2Fraw.githubusercontent.com%2FZooWarsdaily%2Foowars-pipeline%2Fmedia%2F2026-12-20%2FZW-20261220-4.mp4&offset=3000",
+      "video": {
+        "durationMs": 18000,
+        "containerFormat": null,
+        "videoCodec": "h264",
+        "frameRate": null,
+        "title": "Untitled Video",
+        "thumbnailOffset": 3000
+      }
+    }
+  ],
+  "error": null,
+  "metadata": {
+    "__typename": "TiktokPostMetadata",
+    "type": "post",
+    "annotations": [
+      {
+        "type": "hashtag",
+        "content": "#zoowars",
+        "indices": [
+          115,
+          123
+        ],
+        "text": "#zoowars",
+        "url": "https://www.tiktok.com/tag/zoowars"
+      },
+      {
+        "type": "hashtag",
+        "content": "#animalbattle",
+        "indices": [
+          124,
+          137
+        ],
+        "text": "#animalbattle",
+        "url": "https://www.tiktok.com/tag/animalbattle"
+      },
+      {
+        "type": "hashtag",
+        "content": "#leaderboard",
+        "indices": [
+          138,
+          150
+        ],
+        "text": "#leaderboard",
+        "url": "https://www.tiktok.com/tag/leaderboard"
+      },
+      {
+        "type": "hashtag",
+        "content": "#whowouldwin",
+        "indices": [
+          151,
+          163
+        ],
+        "text": "#whowouldwin",
+        "url": "https://www.tiktok.com/tag/whowouldwin"
+      },
+      {
+        "type": "hashtag",
+        "content": "#simulation",
+        "indices": [
+          164,
+          175
+        ],
+        "text": "#simulation",
+        "url": "https://www.tiktok.com/tag/simulation"
+      }
+    ],
+    "title": null,
+    "isAiGenerated": false,
+    "isBrandOrganic": false,
+    "isBrandedContent": false
+  }
+}

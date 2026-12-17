@@ -1,0 +1,108 @@
+{
+  "edges": [
+    {
+      "cursor": "YVRaaU1qUTBOV1l4WkRjek5EbGlaR00wTWpobU9URTFNQT09",
+      "node": {
+        "id": "6b2445f1d7349bdc428f9150",
+        "status": "scheduled",
+        "allowedActions": [
+          "publishPostNow",
+          "updatePost",
+          "movePostToDraft",
+          "publishPostNext",
+          "updatePostSchedule",
+          "removePostScheduledTime",
+          "updatePostTags",
+          "addPostNote",
+          "duplicatePost",
+          "deletePost",
+          "updateShopGridLink",
+          "createPostRecurrence"
+        ],
+        "via": "buffer",
+        "text": "Pick your animal NOW 👇 only one survives\n\nWho did you pick? 👇\n\n#zoowars #territorywar #simulation #animalbattle #whowouldwin",
+        "dueAt": "2026-12-20T18:00:00.000Z",
+        "sentAt": null,
+        "createdAt": "2026-12-17T20:28:33.357Z",
+        "channelId": "6af60dc162b70b94b00d05a1",
+        "channelService": "tiktok",
+        "shareMode": "customScheduled",
+        "tags": [],
+        "error": null,
+        "assets": [
+          {
+            "__typename": "VideoAsset",
+            "id": null,
+            "type": "video",
+            "mimeType": "video/mp4",
+            "source": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-20/ZW-20261220-2-tt.mp4",
+            "thumbnail": "https://images.buffer.com/thumbnail/h-hvzlu_H82hZDqzpJFyRMIEbkVz225rqxd8afEnTlc?url=https%3A%2F%2Fraw.githubusercontent.com%2FZooWarsdaily%2Foowars-pipeline%2Fmedia%2F2026-12-20%2FZW-20261220-2-tt.mp4&offset=3000",
+            "video": {
+              "durationMs": 65100,
+              "containerFormat": null,
+              "videoCodec": "h264",
+              "frameRate": null,
+              "title": "Untitled Video",
+              "thumbnailOffset": 3000
+            }
+          }
+        ]
+      }
+    },
+    {
+      "cursor": "YVRaaU1qUTBOV1EzWVdVMk5UZGpZV0ZpTmpreVpUTmpZdz09",
+      "node": {
+        "id": "6b2445d7ae657caab692e3cc",
+        "status": "scheduled",
+        "allowedActions": [
+          "publishPostNow",
+          "updatePost",
+          "movePostToDraft",
+          "publishPostNext",
+          "updatePostSchedule",
+          "removePostScheduledTime",
+          "updatePostTags",
+          "addPostNote",
+          "duplicatePost",
+          "deletePost",
+          "updateShopGridLink",
+          "createPostRecurrence"
+        ],
+        "via": "buffer",
+        "text": "Lock in your pick 👇 then watch till the end\nInfection chase floating in space.\n\nDid your animal survive? 👇\n🏆 Season 2 leader: Wolf (2 wins)\n\n#zoowars #infection #animalbattle #satisfying #whowouldwin",
+        "dueAt": "2026-12-20T11:30:00.000Z",
+        "sentAt": null,
+        "createdAt": "2026-12-17T20:28:07.110Z",
+        "channelId": "6af60dc162b70b94b00d05a1",
+        "channelService": "tiktok",
+        "shareMode": "customScheduled",
+        "tags": [],
+        "error": null,
+        "assets": [
+          {
+            "__typename": "VideoAsset",
+            "id": null,
+            "type": "video",
+            "mimeType": "video/mp4",
+            "source": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-20/ZW-20261220-1-tt.mp4",
+            "thumbnail": "https://images.buffer.com/thumbnail/4ikmbOFq2GJ5BRlf133x3sJtTxYmGhv_1QzKtgLqfNI?url=https%3A%2F%2Fraw.githubusercontent.com%2FZooWarsdaily%2Foowars-pipeline%2Fmedia%2F2026-12-20%2FZW-20261220-1-tt.mp4&offset=3000",
+            "video": {
+              "durationMs": 57467,
+              "containerFormat": null,
+              "videoCodec": "h264",
+              "frameRate": null,
+              "title": "Untitled Video",
+              "thumbnailOffset": 3000
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "pageInfo": {
+    "startCursor": "YVRaaU1qUTBOV1l4WkRjek5EbGlaR00wTWpobU9URTFNQT09",
+    "endCursor": "YVRaaU1qUTBOV1EzWVdVMk5UZGpZV0ZpTmpreVpUTmpZdz09",
+    "hasPreviousPage": false,
+    "hasNextPage": false
+  }
+}

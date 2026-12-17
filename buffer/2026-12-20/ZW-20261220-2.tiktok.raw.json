@@ -1,0 +1,109 @@
+{
+  "id": "6b2445f1d7349bdc428f9150",
+  "allowedActions": [
+    "publishPostNow",
+    "updatePost",
+    "movePostToDraft",
+    "publishPostNext",
+    "updatePostSchedule",
+    "removePostScheduledTime",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink",
+    "createPostRecurrence"
+  ],
+  "status": "scheduled",
+  "text": "Pick your animal NOW 👇 only one survives\n\nWho did you pick? 👇\n\n#zoowars #territorywar #simulation #animalbattle #whowouldwin",
+  "channelId": "6af60dc162b70b94b00d05a1",
+  "channelService": "tiktok",
+  "dueAt": "2026-12-20T18:00:00.000Z",
+  "sentAt": null,
+  "schedulingType": "automatic",
+  "shareMode": "customScheduled",
+  "sharedNow": false,
+  "isCustomScheduled": true,
+  "createdAt": "2026-12-17T20:28:33.357Z",
+  "updatedAt": "2026-12-17T20:28:33.383Z",
+  "tags": [],
+  "assets": [
+    {
+      "__typename": "VideoAsset",
+      "id": null,
+      "type": "video",
+      "mimeType": "video/mp4",
+      "source": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-20/ZW-20261220-2-tt.mp4",
+      "thumbnail": "https://images.buffer.com/thumbnail/h-hvzlu_H82hZDqzpJFyRMIEbkVz225rqxd8afEnTlc?url=https%3A%2F%2Fraw.githubusercontent.com%2FZooWarsdaily%2Foowars-pipeline%2Fmedia%2F2026-12-20%2FZW-20261220-2-tt.mp4&offset=3000",
+      "video": {
+        "durationMs": 65100,
+        "containerFormat": null,
+        "videoCodec": "h264",
+        "frameRate": null,
+        "title": "Untitled Video",
+        "thumbnailOffset": 3000
+      }
+    }
+  ],
+  "error": null,
+  "metadata": {
+    "__typename": "TiktokPostMetadata",
+    "type": "post",
+    "annotations": [
+      {
+        "type": "hashtag",
+        "content": "#zoowars",
+        "indices": [
+          65,
+          73
+        ],
+        "text": "#zoowars",
+        "url": "https://www.tiktok.com/tag/zoowars"
+      },
+      {
+        "type": "hashtag",
+        "content": "#territorywar",
+        "indices": [
+          74,
+          87
+        ],
+        "text": "#territorywar",
+        "url": "https://www.tiktok.com/tag/territorywar"
+      },
+      {
+        "type": "hashtag",
+        "content": "#simulation",
+        "indices": [
+          88,
+          99
+        ],
+        "text": "#simulation",
+        "url": "https://www.tiktok.com/tag/simulation"
+      },
+      {
+        "type": "hashtag",
+        "content": "#animalbattle",
+        "indices": [
+          100,
+          113
+        ],
+        "text": "#animalbattle",
+        "url": "https://www.tiktok.com/tag/animalbattle"
+      },
+      {
+        "type": "hashtag",
+        "content": "#whowouldwin",
+        "indices": [
+          114,
+          126
+        ],
+        "text": "#whowouldwin",
+        "url": "https://www.tiktok.com/tag/whowouldwin"
+      }
+    ],
+    "title": null,
+    "isAiGenerated": false,
+    "isBrandOrganic": false,
+    "isBrandedContent": false
+  }
+}
