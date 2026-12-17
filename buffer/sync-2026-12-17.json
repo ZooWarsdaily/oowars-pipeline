@@ -1,0 +1,654 @@
+{
+  "edges": [
+    {
+      "cursor": "YVRaaU1qRmhNVFEzWXpreFpUaGpZVGd5TWpRME1tTXhNZz09",
+      "node": {
+        "id": "6b21a147c91e8ca822442c12",
+        "status": "sent",
+        "allowedActions": [
+          "viewPost",
+          "sharePostLink",
+          "copyPostLink",
+          "updatePostTags",
+          "addPostNote",
+          "duplicatePost",
+          "updateShopGridLink"
+        ],
+        "via": "buffer",
+        "text": "Who stays clean the longest? 👀\nInfection chase over the lava.\n\nWho deserved to win?\n🏆 Season 2: Lion & Fox tied at the top (1 wins)\n\n#zoowars #infection #whowouldwin #simulation #animalbattle",
+        "dueAt": "2026-12-16T11:30:00.000Z",
+        "sentAt": "2026-12-16T11:32:17.474Z",
+        "createdAt": "2026-12-15T20:21:27.041Z",
+        "channelId": "6af60dc162b70b94b00d05a1",
+        "channelService": "tiktok",
+        "shareMode": "customScheduled",
+        "tags": [],
+        "error": null,
+        "assets": [
+          {
+            "__typename": "VideoAsset",
+            "id": null,
+            "type": "video",
+            "mimeType": "video/mp4",
+            "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6af60d1f91eb89558077e389/6af60dc162b70b94b00d05a1/6b21a147c91e8ca822442c12_video.mp4",
+            "thumbnail": "https://images.buffer.com/thumbnail/og08T0k5gcG_wxAlKsHBHjKZn2Lv4JowV2QTO7irSXI?url=https%3A%2F%2Fraw.githubusercontent.com%2FZooWarsdaily%2Foowars-pipeline%2Fmedia%2F2026-12-16%2FZW-20261216-1-tt.mp4&offset=3000",
+            "video": {
+              "durationMs": 53300,
+              "containerFormat": null,
+              "videoCodec": "h264",
+              "frameRate": null,
+              "title": "Untitled Video",
+              "thumbnailOffset": 3000
+            }
+          }
+        ]
+      }
+    },
+    {
+      "cursor": "YVRaaU1qQTFNRGM0TUdSa00yUm1OREJqTUdNeVlUZ3dPQT09",
+      "node": {
+        "id": "6b2050780dd3df40c0c2a808",
+        "status": "sent",
+        "allowedActions": [
+          "viewPost",
+          "sharePostLink",
+          "copyPostLink",
+          "updatePostTags",
+          "addPostNote",
+          "duplicatePost",
+          "updateShopGridLink"
+        ],
+        "via": "buffer",
+        "text": "Pass it or BOOM 💣\n\nComment your animal before the end 👀\n\n#zoowars #hotpotato #animalbattle #whowouldwin #satisfying",
+        "dueAt": "2026-12-17T15:00:00.000Z",
+        "sentAt": "2026-12-17T15:08:30.305Z",
+        "createdAt": "2026-12-14T20:24:24.179Z",
+        "channelId": "6af60dc162b70b94b00d05a1",
+        "channelService": "tiktok",
+        "shareMode": "customScheduled",
+        "tags": [],
+        "error": null,
+        "assets": [
+          {
+            "__typename": "VideoAsset",
+            "id": null,
+            "type": "video",
+            "mimeType": "video/mp4",
+            "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6af60d1f91eb89558077e389/6af60dc162b70b94b00d05a1/6b2050780dd3df40c0c2a808_video.mp4",
+            "thumbnail": "https://images.buffer.com/thumbnail/VnyiC4fzjRfFzGwPh9s38RDWPJPk-GsCnH0BFLndEE8?url=https%3A%2F%2Fraw.githubusercontent.com%2FZooWarsdaily%2Foowars-pipeline%2Fmedia%2F2026-12-17%2FZW-20261217-3-tt.mp4&offset=3000",
+            "video": {
+              "durationMs": 62300,
+              "containerFormat": null,
+              "videoCodec": "h264",
+              "frameRate": null,
+              "title": "Untitled Video",
+              "thumbnailOffset": 3000
+            }
+          }
+        ]
+      }
+    },
+    {
+      "cursor": "YVRaaU1qQTFNRGMyWmpRNFl6QXlZVFl4TVRJME5UWmxOZz09",
+      "node": {
+        "id": "6b205076f48c02a6112456e6",
+        "status": "error",
+        "allowedActions": [
+          "addPostToQueue",
+          "publishPostNow",
+          "updatePost",
+          "movePostToDraft",
+          "publishPostNext",
+          "updatePostSchedule",
+          "removePostScheduledTime",
+          "updatePostTags",
+          "addPostNote",
+          "duplicatePost",
+          "deletePost",
+          "updateShopGridLink"
+        ],
+        "via": "buffer",
+        "text": "Power-ups, freezes and paint bombs: who will control the whole map?\nNew Zoo Wars battle every day.\n\n#shorts #zoowars #territorywar #simulation",
+        "dueAt": "2026-12-17T18:00:00.000Z",
+        "sentAt": null,
+        "createdAt": "2026-12-14T20:24:22.840Z",
+        "channelId": "6af611d662b70b94b00d5648",
+        "channelService": "youtube",
+        "shareMode": "customScheduled",
+        "tags": [],
+        "error": {
+          "message": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
+        },
+        "assets": [
+          {
+            "__typename": "VideoAsset",
+            "id": null,
+            "type": "video",
+            "mimeType": "video/mp4",
+            "source": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-17/ZW-20261217-2.mp4",
+            "thumbnail": "https://images.buffer.com/thumbnail/rJHtUcYoTGdPfef1nFCzqK6aGcziG0abcC7K09LYBSE?url=https%3A%2F%2Fraw.githubusercontent.com%2FZooWarsdaily%2Foowars-pipeline%2Fmedia%2F2026-12-17%2FZW-20261217-2.mp4",
+            "video": {
+              "durationMs": 66900,
+              "containerFormat": null,
+              "videoCodec": "h264",
+              "frameRate": null,
+              "title": "Untitled Video",
+              "thumbnailOffset": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "cursor": "YVRaaU1qQTFNRGMyTm1FMk56YzROelEzWW1VMVlXWmlNQT09",
+      "node": {
+        "id": "6b2050766a6778747be5afb0",
+        "status": "sent",
+        "allowedActions": [
+          "viewPost",
+          "sharePostLink",
+          "copyPostLink",
+          "updatePostTags",
+          "addPostNote",
+          "duplicatePost",
+          "updateShopGridLink"
+        ],
+        "via": "buffer",
+        "text": "Last place is out every 12 seconds ⏱️\n\nRate this final from 1 to 10 👇\n\n#zoowars #territorywar #simulation #whowouldwin #satisfying",
+        "dueAt": "2026-12-17T18:00:00.000Z",
+        "sentAt": "2026-12-17T18:09:34.509Z",
+        "createdAt": "2026-12-14T20:24:22.076Z",
+        "channelId": "6af60dc162b70b94b00d05a1",
+        "channelService": "tiktok",
+        "shareMode": "customScheduled",
+        "tags": [],
+        "error": null,
+        "assets": [
+          {
+            "__typename": "VideoAsset",
+            "id": null,
+            "type": "video",
+            "mimeType": "video/mp4",
+            "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6af60d1f91eb89558077e389/6af60dc162b70b94b00d05a1/6b2050766a6778747be5afb0_video.mp4",
+            "thumbnail": "https://images.buffer.com/thumbnail/7ihGf_oNaDNrIL2-veDLG7VnCA-T1csX04xa2URs0L0?url=https%3A%2F%2Fraw.githubusercontent.com%2FZooWarsdaily%2Foowars-pipeline%2Fmedia%2F2026-12-17%2FZW-20261217-2-tt.mp4&offset=3000",
+            "video": {
+              "durationMs": 65100,
+              "containerFormat": null,
+              "videoCodec": "h264",
+              "frameRate": null,
+              "title": "Untitled Video",
+              "thumbnailOffset": 3000
+            }
+          }
+        ]
+      }
+    },
+    {
+      "cursor": "YVRaaU1qQTFNRFk1TXpRNE9ESTROakUxWXpnNE9HTTVZUT09",
+      "node": {
+        "id": "6b205069348828615c888c9a",
+        "status": "error",
+        "allowedActions": [
+          "addPostToQueue",
+          "publishPostNow",
+          "updatePost",
+          "movePostToDraft",
+          "publishPostNext",
+          "updatePostSchedule",
+          "removePostScheduledTime",
+          "updatePostTags",
+          "addPostNote",
+          "duplicatePost",
+          "deletePost",
+          "updateShopGridLink"
+        ],
+        "via": "buffer",
+        "text": "A Zoo Wars musical chairs battle in the jungle arena: one cushion too few every round, one winner at the end.\nNew Zoo Wars battle every day.\n🏆 Season 2: Lion & Fox tied at the top (1 wins)\n\n#shorts #zoowars #musicalchairs #animalbattle",
+        "dueAt": "2026-12-17T11:30:00.000Z",
+        "sentAt": null,
+        "createdAt": "2026-12-14T20:24:09.907Z",
+        "channelId": "6af611d662b70b94b00d5648",
+        "channelService": "youtube",
+        "shareMode": "customScheduled",
+        "tags": [],
+        "error": {
+          "message": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
+        },
+        "assets": [
+          {
+            "__typename": "VideoAsset",
+            "id": null,
+            "type": "video",
+            "mimeType": "video/mp4",
+            "source": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-17/ZW-20261217-1.mp4",
+            "thumbnail": "https://images.buffer.com/thumbnail/cJbhE8MpKK2QQSbKVowQfASmvP0g4IRsvjiC8XyUfJc?url=https%3A%2F%2Fraw.githubusercontent.com%2FZooWarsdaily%2Foowars-pipeline%2Fmedia%2F2026-12-17%2FZW-20261217-1.mp4",
+            "video": {
+              "durationMs": 60867,
+              "containerFormat": null,
+              "videoCodec": "h264",
+              "frameRate": null,
+              "title": "Untitled Video",
+              "thumbnailOffset": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "cursor": "YVRaaU1qQTFNRFl4TUdSa00yUm1OREJqTUdNeVlUQmpZdz09",
+      "node": {
+        "id": "6b2050610dd3df40c0c2a0cc",
+        "status": "sent",
+        "allowedActions": [
+          "viewPost",
+          "sharePostLink",
+          "copyPostLink",
+          "updatePostTags",
+          "addPostNote",
+          "duplicatePost",
+          "updateShopGridLink"
+        ],
+        "via": "buffer",
+        "text": "The last cushion is a war zone 😤\nMusical chairs in the jungle arena.\n\nCall your winner in the comments 👇\n🏆 Season 2: Lion & Fox tied at the top (1 wins)\n\n#zoowars #musicalchairs #animalbattle #whowouldwin #satisfying",
+        "dueAt": "2026-12-17T11:30:00.000Z",
+        "sentAt": "2026-12-17T11:33:40.816Z",
+        "createdAt": "2026-12-14T20:24:01.243Z",
+        "channelId": "6af60dc162b70b94b00d05a1",
+        "channelService": "tiktok",
+        "shareMode": "customScheduled",
+        "tags": [],
+        "error": null,
+        "assets": [
+          {
+            "__typename": "VideoAsset",
+            "id": null,
+            "type": "video",
+            "mimeType": "video/mp4",
+            "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6af60d1f91eb89558077e389/6af60dc162b70b94b00d05a1/6b2050610dd3df40c0c2a0cc_video.mp4",
+            "thumbnail": "https://images.buffer.com/thumbnail/JhV67qdQ9RWyy2MKLPGsiU4rQ1m7e2S_yOSE8rRrwMw?url=https%3A%2F%2Fraw.githubusercontent.com%2FZooWarsdaily%2Foowars-pipeline%2Fmedia%2F2026-12-17%2FZW-20261217-1-tt.mp4&offset=3000",
+            "video": {
+              "durationMs": 59067,
+              "containerFormat": null,
+              "videoCodec": "h264",
+              "frameRate": null,
+              "title": "Untitled Video",
+              "thumbnailOffset": 3000
+            }
+          }
+        ]
+      }
+    },
+    {
+      "cursor": "YVRaaU1XVm1aakZtTkdVMU5qUXhabUpqWTJVellURTJPQT09",
+      "node": {
+        "id": "6b1eff1f4e5641fbcce3a168",
+        "status": "sent",
+        "allowedActions": [
+          "viewPost",
+          "sharePostLink",
+          "copyPostLink",
+          "updatePostTags",
+          "addPostNote",
+          "duplicatePost",
+          "updateShopGridLink"
+        ],
+        "via": "buffer",
+        "text": "Which color takes over the board? 🟥🟦🟩\n\nWhich animal should get a rematch?\n\n#zoowars #colorwar #satisfying #simulation #whowouldwin",
+        "dueAt": "2026-12-16T15:00:00.000Z",
+        "sentAt": "2026-12-16T15:08:56.676Z",
+        "createdAt": "2026-12-13T20:25:03.183Z",
+        "channelId": "6af60dc162b70b94b00d05a1",
+        "channelService": "tiktok",
+        "shareMode": "customScheduled",
+        "tags": [],
+        "error": null,
+        "assets": [
+          {
+            "__typename": "VideoAsset",
+            "id": null,
+            "type": "video",
+            "mimeType": "video/mp4",
+            "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6af60d1f91eb89558077e389/6af60dc162b70b94b00d05a1/6b1eff1f4e5641fbcce3a168_video.mp4",
+            "thumbnail": "https://images.buffer.com/thumbnail/KPNcBlDhisfHwh5TtQh8-JCuClWqKqI4BZQxlKNaLic?url=https%3A%2F%2Fraw.githubusercontent.com%2FZooWarsdaily%2Foowars-pipeline%2Fmedia%2F2026-12-16%2FZW-20261216-3-tt.mp4&offset=3000",
+            "video": {
+              "durationMs": 65100,
+              "containerFormat": null,
+              "videoCodec": "h264",
+              "frameRate": null,
+              "title": "Untitled Video",
+              "thumbnailOffset": 3000
+            }
+          }
+        ]
+      }
+    },
+    {
+      "cursor": "YVRaaU1XVm1aakJsTkRBNVptWTVOVGM1T0RobVpqRXhaZz09",
+      "node": {
+        "id": "6b1eff0e409ff957988ff11f",
+        "status": "sent",
+        "allowedActions": [
+          "viewPost",
+          "sharePostLink",
+          "copyPostLink",
+          "updatePostTags",
+          "addPostNote",
+          "duplicatePost",
+          "updateShopGridLink"
+        ],
+        "via": "buffer",
+        "text": "A Zoo Wars hot potato chase: tag, run, and pray the bomb is not in your hands at zero.\nWho did you pick? Tell us in the comments!\n\n#shorts #zoowars #hotpotato #simulation",
+        "dueAt": "2026-12-16T18:00:00.000Z",
+        "sentAt": "2026-12-16T18:07:56.256Z",
+        "createdAt": "2026-12-13T20:24:46.452Z",
+        "channelId": "6af611d662b70b94b00d5648",
+        "channelService": "youtube",
+        "shareMode": "customScheduled",
+        "tags": [],
+        "error": null,
+        "assets": [
+          {
+            "__typename": "VideoAsset",
+            "id": null,
+            "type": "video",
+            "mimeType": "video/mp4",
+            "source": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-16/ZW-20261216-2.mp4",
+            "thumbnail": "https://images.buffer.com/thumbnail/DNkT26k0bcbpTBWBVmTiUW7gGccjkMuDFd19Xbn_qr4?url=https%3A%2F%2Fraw.githubusercontent.com%2FZooWarsdaily%2Foowars-pipeline%2Fmedia%2F2026-12-16%2FZW-20261216-2.mp4",
+            "video": {
+              "durationMs": 62400,
+              "containerFormat": null,
+              "videoCodec": "h264",
+              "frameRate": null,
+              "title": "Untitled Video",
+              "thumbnailOffset": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "cursor": "YVRaaU1XVm1aakExTlRjMk5EQXdOVFF5T0Rsak1tVXlaQT09",
+      "node": {
+        "id": "6b1eff0557640054289c2e2d",
+        "status": "sent",
+        "allowedActions": [
+          "viewPost",
+          "sharePostLink",
+          "copyPostLink",
+          "updatePostTags",
+          "addPostNote",
+          "duplicatePost",
+          "updateShopGridLink"
+        ],
+        "via": "buffer",
+        "text": "Tag, run, explode 💥\n\nDid your animal survive? 👇\n\n#zoowars #hotpotato #simulation #animalbattle #satisfying",
+        "dueAt": "2026-12-16T18:00:00.000Z",
+        "sentAt": "2026-12-16T18:09:41.238Z",
+        "createdAt": "2026-12-13T20:24:37.452Z",
+        "channelId": "6af60dc162b70b94b00d05a1",
+        "channelService": "tiktok",
+        "shareMode": "customScheduled",
+        "tags": [],
+        "error": null,
+        "assets": [
+          {
+            "__typename": "VideoAsset",
+            "id": null,
+            "type": "video",
+            "mimeType": "video/mp4",
+            "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6af60d1f91eb89558077e389/6af60dc162b70b94b00d05a1/6b1eff0557640054289c2e2d_video.mp4",
+            "thumbnail": "https://images.buffer.com/thumbnail/Ma9u103NNKVfkK3tk7BmlUOwyN-VYXR7jLMPKDyg9ho?url=https%3A%2F%2Fraw.githubusercontent.com%2FZooWarsdaily%2Foowars-pipeline%2Fmedia%2F2026-12-16%2FZW-20261216-2-tt.mp4&offset=3000",
+            "video": {
+              "durationMs": 60600,
+              "containerFormat": null,
+              "videoCodec": "h264",
+              "frameRate": null,
+              "title": "Untitled Video",
+              "thumbnailOffset": 3000
+            }
+          }
+        ]
+      }
+    },
+    {
+      "cursor": "YVRaaU1XUmhZV1kyWW1NNVltRXdNR1V6TWpnM01HSm1aQT09",
+      "node": {
+        "id": "6b1daaf6bc9ba00e32870bfd",
+        "status": "sent",
+        "allowedActions": [
+          "viewPost",
+          "sharePostLink",
+          "copyPostLink",
+          "updatePostTags",
+          "addPostNote",
+          "duplicatePost",
+          "updateShopGridLink"
+        ],
+        "via": "buffer",
+        "text": "Watch the map change hands 👀\n\nWho was the sneakiest player?\n\n#zoowars #territorywar #satisfying #simulation #whowouldwin",
+        "dueAt": "2026-12-15T15:00:00.000Z",
+        "sentAt": "2026-12-15T15:07:40.267Z",
+        "createdAt": "2026-12-12T20:13:42.179Z",
+        "channelId": "6af60dc162b70b94b00d05a1",
+        "channelService": "tiktok",
+        "shareMode": "customScheduled",
+        "tags": [],
+        "error": null,
+        "assets": [
+          {
+            "__typename": "VideoAsset",
+            "id": null,
+            "type": "video",
+            "mimeType": "video/mp4",
+            "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6af60d1f91eb89558077e389/6af60dc162b70b94b00d05a1/6b1daaf6bc9ba00e32870bfd_video.mp4",
+            "thumbnail": "https://images.buffer.com/thumbnail/oIV83mebykInS5KaisHnpPyBmOL_sZW9j33SugQcx7Y?url=https%3A%2F%2Fraw.githubusercontent.com%2FZooWarsdaily%2Foowars-pipeline%2Fmedia%2F2026-12-15%2FZW-20261215-3-tt.mp4&offset=3000",
+            "video": {
+              "durationMs": 65100,
+              "containerFormat": null,
+              "videoCodec": "h264",
+              "frameRate": null,
+              "title": "Untitled Video",
+              "thumbnailOffset": 3000
+            }
+          }
+        ]
+      }
+    },
+    {
+      "cursor": "YVRaaU1XUmhZV0ZpTkRZMllXUTFOR0V3TnpoaFpqZzROdz09",
+      "node": {
+        "id": "6b1daaab466ad54a078af887",
+        "status": "error",
+        "allowedActions": [
+          "addPostToQueue",
+          "publishPostNow",
+          "updatePost",
+          "movePostToDraft",
+          "publishPostNext",
+          "updatePostSchedule",
+          "removePostScheduledTime",
+          "updatePostTags",
+          "addPostNote",
+          "duplicatePost",
+          "deletePost",
+          "updateShopGridLink"
+        ],
+        "via": "buffer",
+        "text": "Six animals bounce across the board and steal tiles from each other. Every 12 seconds, last place is out.\nComment your animal for the next battle!\n\n#shorts #zoowars #colorwar #satisfying",
+        "dueAt": "2026-12-15T18:00:00.000Z",
+        "sentAt": null,
+        "createdAt": "2026-12-12T20:12:26.999Z",
+        "channelId": "6af611d662b70b94b00d5648",
+        "channelService": "youtube",
+        "shareMode": "customScheduled",
+        "tags": [],
+        "error": {
+          "message": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
+        },
+        "assets": [
+          {
+            "__typename": "VideoAsset",
+            "id": null,
+            "type": "video",
+            "mimeType": "video/mp4",
+            "source": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-15/ZW-20261215-2.mp4",
+            "thumbnail": "https://images.buffer.com/thumbnail/jXegFb82muj3puCpHYcFWflmuT0Oll1diGTxdSQJqRo?url=https%3A%2F%2Fraw.githubusercontent.com%2FZooWarsdaily%2Foowars-pipeline%2Fmedia%2F2026-12-15%2FZW-20261215-2.mp4",
+            "video": {
+              "durationMs": 66900,
+              "containerFormat": null,
+              "videoCodec": "h264",
+              "frameRate": null,
+              "title": "Untitled Video",
+              "thumbnailOffset": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "cursor": "YVRaaU1XUmhZVGt4WmpNd1pqSXlaRGN3Tm1VM05tTmtPQT09",
+      "node": {
+        "id": "6b1daa91f30f22d706e76cd8",
+        "status": "sent",
+        "allowedActions": [
+          "viewPost",
+          "sharePostLink",
+          "copyPostLink",
+          "updatePostTags",
+          "addPostNote",
+          "duplicatePost",
+          "updateShopGridLink"
+        ],
+        "via": "buffer",
+        "text": "Watch the colors fight 👀\n\nWhich animal are you rooting for next time?\n\n#zoowars #colorwar #satisfying #whowouldwin #simulation",
+        "dueAt": "2026-12-15T18:00:00.000Z",
+        "sentAt": "2026-12-15T18:08:13.925Z",
+        "createdAt": "2026-12-12T20:12:01.485Z",
+        "channelId": "6af60dc162b70b94b00d05a1",
+        "channelService": "tiktok",
+        "shareMode": "customScheduled",
+        "tags": [],
+        "error": null,
+        "assets": [
+          {
+            "__typename": "VideoAsset",
+            "id": null,
+            "type": "video",
+            "mimeType": "video/mp4",
+            "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6af60d1f91eb89558077e389/6af60dc162b70b94b00d05a1/6b1daa91f30f22d706e76cd8_video.mp4",
+            "thumbnail": "https://images.buffer.com/thumbnail/mQBL2N5GOuLBr8ZvQwNUtMAvRpjXR_nLh3caijHDl0Q?url=https%3A%2F%2Fraw.githubusercontent.com%2FZooWarsdaily%2Foowars-pipeline%2Fmedia%2F2026-12-15%2FZW-20261215-2-tt.mp4&offset=3000",
+            "video": {
+              "durationMs": 65100,
+              "containerFormat": null,
+              "videoCodec": "h264",
+              "frameRate": null,
+              "title": "Untitled Video",
+              "thumbnailOffset": 3000
+            }
+          }
+        ]
+      }
+    },
+    {
+      "cursor": "YVRaaU1XUmhZVFJsWmpNd1pqSXlaRGN3Tm1VM05UTmpOUT09",
+      "node": {
+        "id": "6b1daa4ef30f22d706e753c5",
+        "status": "error",
+        "allowedActions": [
+          "addPostToQueue",
+          "publishPostNow",
+          "updatePost",
+          "movePostToDraft",
+          "publishPostNext",
+          "updatePostSchedule",
+          "removePostScheduledTime",
+          "updatePostTags",
+          "addPostNote",
+          "duplicatePost",
+          "deletePost",
+          "updateShopGridLink"
+        ],
+        "via": "buffer",
+        "text": "A Zoo Wars musical chairs battle between the jungle trees: one cushion too few every round, one winner at the end.\nDid your pick make it to the final duel?\n🏆 Season 2 leader: Lion (1 win)\n\n#shorts #zoowars #musicalchairs #whowouldwin",
+        "dueAt": "2026-12-15T11:30:00.000Z",
+        "sentAt": null,
+        "createdAt": "2026-12-12T20:10:54.708Z",
+        "channelId": "6af611d662b70b94b00d5648",
+        "channelService": "youtube",
+        "shareMode": "customScheduled",
+        "tags": [],
+        "error": {
+          "message": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
+        },
+        "assets": [
+          {
+            "__typename": "VideoAsset",
+            "id": null,
+            "type": "video",
+            "mimeType": "video/mp4",
+            "source": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-15/ZW-20261215-1.mp4",
+            "thumbnail": "https://images.buffer.com/thumbnail/nPf3Watz2q-O5-3hzyDcxsDZStuCRBcLjoIYrjwjKN4?url=https%3A%2F%2Fraw.githubusercontent.com%2FZooWarsdaily%2Foowars-pipeline%2Fmedia%2F2026-12-15%2FZW-20261215-1.mp4",
+            "video": {
+              "durationMs": 61067,
+              "containerFormat": null,
+              "videoCodec": "h264",
+              "frameRate": null,
+              "title": "Untitled Video",
+              "thumbnailOffset": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "cursor": "YVRaaU1XUmhZVE5pWW1NNVltRXdNR1V6TWpnMlpXRmtOQT09",
+      "node": {
+        "id": "6b1daa3bbc9ba00e3286ead4",
+        "status": "sent",
+        "allowedActions": [
+          "viewPost",
+          "sharePostLink",
+          "copyPostLink",
+          "updatePostTags",
+          "addPostNote",
+          "duplicatePost",
+          "updateShopGridLink"
+        ],
+        "via": "buffer",
+        "text": "Dance… dance… STOP! 🎵\nMusical chairs between the jungle trees.\n\nWho did you pick? 👇\n🏆 Season 2 leader: Lion (1 win)\n\n#zoowars #musicalchairs #whowouldwin #simulation #satisfying",
+        "dueAt": "2026-12-15T11:30:00.000Z",
+        "sentAt": "2026-12-15T11:33:20.951Z",
+        "createdAt": "2026-12-12T20:10:35.473Z",
+        "channelId": "6af60dc162b70b94b00d05a1",
+        "channelService": "tiktok",
+        "shareMode": "customScheduled",
+        "tags": [],
+        "error": null,
+        "assets": [
+          {
+            "__typename": "VideoAsset",
+            "id": null,
+            "type": "video",
+            "mimeType": "video/mp4",
+            "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6af60d1f91eb89558077e389/6af60dc162b70b94b00d05a1/6b1daa3bbc9ba00e3286ead4_video.mp4",
+            "thumbnail": "https://images.buffer.com/thumbnail/IIT7-axPklgNyrymVNsjDOJdK-G5aISZw3X1fVHgdXw?url=https%3A%2F%2Fraw.githubusercontent.com%2FZooWarsdaily%2Foowars-pipeline%2Fmedia%2F2026-12-15%2FZW-20261215-1-tt.mp4&offset=3000",
+            "video": {
+              "durationMs": 59267,
+              "containerFormat": null,
+              "videoCodec": "h264",
+              "frameRate": null,
+              "title": "Untitled Video",
+              "thumbnailOffset": 3000
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "pageInfo": {
+    "startCursor": "YVRaaU1qRmhNVFEzWXpreFpUaGpZVGd5TWpRME1tTXhNZz09",
+    "endCursor": "YVRaaU1XUmhZVE5pWW1NNVltRXdNR1V6TWpnMlpXRmtOQT09",
+    "hasPreviousPage": false,
+    "hasNextPage": false
+  }
+}
