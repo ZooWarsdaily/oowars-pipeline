@@ -1,0 +1,37 @@
+{
+  "id": "ZW-20261220-4",
+  "game": "Weekly standings",
+  "publishDate": "2026-12-20",
+  "time": "18:00",
+  "timezone": "Europe/Paris",
+  "standings": {
+    "game": "standings",
+    "theme": "standings",
+    "season": 2,
+    "week": "2026-12-14",
+    "leader": "wolf",
+    "games": 7,
+    "weekGames": 7
+  },
+  "file": {
+    "name": "ZW-20261220-4.mp4",
+    "at": "2026-12-17T21:02:19+01:00",
+    "ok": true,
+    "problems": [],
+    "duration": 18,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "videoCodec": "h264",
+    "audioCodec": "aac",
+    "sizeMB": 3,
+    "sha256": "dd9c5c5ca6dbb9df9cf985bb36b4edc080dfaf68be2075b04dbdbe0015764051",
+    "luminance": [
+      51.3,
+      43.7,
+      null,
+      null,
+      43.7
+    ]
+  }
+}
