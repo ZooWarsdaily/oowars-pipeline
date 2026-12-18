@@ -114,3 +114,10 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 2026-12-18T21:51:37+01:00 [publisher] ZW-20261221-3: tiktok payload ready (live)
 2026-12-18T21:51:51+01:00 [publisher] ZW-20261221-3: tiktok confirmed by Buffer, post 6b259cde1b94594abeb29758 (scheduled)
 2026-12-18T21:52:03+01:00 [publisher] ZW-20261221-3: youtube slot 16:00 is SKIPPED (T8-youtube-2-shorts-par-jour) — no Buffer post
+2026-12-18T21:52:35+01:00 [monitor] check 2026-12-19: À CORRIGER (5/6) {"issues":1,"actions":1}
+2026-12-18T21:52:44+01:00 [monitor] check 2026-12-19: À CORRIGER (5/6) {"issues":1,"actions":1}
+2026-12-18T21:53:13+01:00 [publisher] ZW-20261218-1: tiktok published
+2026-12-18T21:53:13+01:00 [publisher] ZW-20261218-1: youtube published
+2026-12-18T21:53:13+01:00 [publisher] ZW-20261218-2: tiktok published
+2026-12-18T21:53:13+01:00 [publisher] ZW-20261218-3: tiktok published
+2026-12-18T21:53:13+01:00 [analytics] snapshot: 197 posts with metrics stored
