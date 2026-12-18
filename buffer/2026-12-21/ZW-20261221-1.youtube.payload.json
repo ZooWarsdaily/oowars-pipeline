@@ -1,0 +1,25 @@
+{
+  "channelId": "6af611d662b70b94b00d5648",
+  "schedulingType": "automatic",
+  "mode": "customScheduled",
+  "dueAt": "2026-12-21T12:30:00+01:00",
+  "text": "A Zoo Wars musical chairs battle on a space platform: one cushion too few every round, one winner at the end.\nWho did you pick? Tell us in the comments!\n🏆 Season 2 leader: Wolf (2 wins)\n\n#shorts #zoowars #musicalchairs #animalbattle",
+  "assets": [
+    {
+      "video": {
+        "url": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-21/ZW-20261221-1.mp4",
+        "metadata": {}
+      }
+    }
+  ],
+  "metadata": {
+    "youtube": {
+      "type": "short",
+      "title": "Animal Musical Chairs – Pick Your Fighter",
+      "categoryId": "20",
+      "madeForKids": false,
+      "privacy": "public",
+      "notifySubscribers": true
+    }
+  }
+}

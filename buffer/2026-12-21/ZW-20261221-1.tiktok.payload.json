@@ -1,0 +1,18 @@
+{
+  "channelId": "6af60dc162b70b94b00d05a1",
+  "schedulingType": "automatic",
+  "mode": "customScheduled",
+  "dueAt": "2026-12-21T12:30:00+01:00",
+  "text": "Choose now, no switching later 👇\nMusical chairs on a space platform.\n\nWhich animal are you rooting for next time?\n🏆 Season 2 leader: Wolf (2 wins)\n\n#zoowars #musicalchairs #animalbattle #whowouldwin #simulation",
+  "assets": [
+    {
+      "video": {
+        "url": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-21/ZW-20261221-1-tt.mp4",
+        "metadata": {
+          "thumbnailOffset": 3000
+        }
+      }
+    }
+  ],
+  "metadata": {}
+}
