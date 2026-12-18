@@ -1,0 +1,44 @@
+2026-12-18T20:46:57+01:00 [orchestrator] plan: D+1 2026-12-19 NOT complete | D+2 2026-12-20 NOT complete | D+3 2026-12-21 not complete -> produce 2026-12-19, 2026-12-20, 2026-12-21
+2026-12-18T20:47:30+01:00 [producer] planned ZW-20261221-1 {"slot":"12:30","game":"musical-chairs-3d","theme":"space","winner":"random draw"}
+2026-12-18T20:47:30+01:00 [producer] planned ZW-20261221-2 {"slot":"19:00","game":"color"}
+2026-12-18T20:47:30+01:00 [producer] planned ZW-20261221-3 {"slot":"16:00","game":"terr"}
+2026-12-18T20:47:41+01:00 [producer] ZW-20261221-1: 600 games simulated in 7s, 63 valid with the planned winner
+2026-12-18T20:47:41+01:00 [producer] ZW-20261221-1: best seed 925096636 score 31.79 {"tags":8,"dur":61.42}
+2026-12-18T20:47:41+01:00 [producer] ZW-20261221-1: render starts (seed 925096636, space)
+2026-12-18T20:47:46+01:00 [producer] ZW-20261221-1 | seed 925096636 frames 1843
+2026-12-18T20:50:26+01:00 [producer] ZW-20261221-1 | part 1 frame 300 / 921
+2026-12-18T20:50:38+01:00 [producer] ZW-20261221-1 | part 0 frame 300 / 922
+2026-12-18T20:52:38+01:00 [producer] ZW-20261221-1 | part 1 frame 600 / 921
+2026-12-18T20:53:18+01:00 [producer] ZW-20261221-1 | part 0 frame 600 / 922
+2026-12-18T20:54:49+01:00 [producer] ZW-20261221-1 | part 1 frame 900 / 921
+2026-12-18T20:55:49+01:00 [producer] ZW-20261221-1 | part 0 frame 900 / 922
+2026-12-18T20:56:00+01:00 [producer] ZW-20261221-1 | DONE /home/claude/oowars-pipeline/production/2026-12-21/ZW-20261221-1.mp4 in 499 s {"seed":925096636,"theme":"space","vt":61.43333333333113,"phase":"win","tags":8,"winner":"fox","order":["gorilla","bear","wolf","bull","panda","tiger","lion"],"kinds":[2,2,2,2,1,2,1]}
+2026-12-18T20:56:00+01:00 [producer] ZW-20261221-1: rendered in 8 min
+2026-12-18T20:56:12+01:00 [producer] ZW-20261221-1: VALIDATED (61.43s, 75.94 MB)
+2026-12-18T20:57:33+01:00 [producer] ZW-20261221-2: 6 color games previewed in 81s
+2026-12-18T20:57:33+01:00 [producer] ZW-20261221-2: best seed 3473228237 score 15
+2026-12-18T20:57:33+01:00 [producer] ZW-20261221-2: render starts (seed 3473228237, color)
+2026-12-18T20:57:46+01:00 [producer] ZW-20261221-2 | frame 300
+2026-12-18T20:57:58+01:00 [producer] ZW-20261221-2 | frame 600
+2026-12-18T20:58:11+01:00 [producer] ZW-20261221-2 | frame 900
+2026-12-18T20:58:22+01:00 [producer] ZW-20261221-2 | frame 1200
+2026-12-18T20:58:34+01:00 [producer] ZW-20261221-2 | frame 1500
+2026-12-18T20:58:46+01:00 [producer] ZW-20261221-2 | frame 1800
+2026-12-18T20:59:05+01:00 [producer] ZW-20261221-2 | DONE /home/claude/oowars-pipeline/production/2026-12-21/ZW-20261221-2.mp4 in 91 s {"game":"color","seed":3473228237,"frames":2006,"seconds":66.86666666666666,"winner":"Snake","out":5,"gameT":60.02222222222586,"finalMargin":null}
+2026-12-18T20:59:10+01:00 [producer] ZW-20261221-2: 2D audio normalised to -14 LUFS
+2026-12-18T20:59:10+01:00 [producer] ZW-20261221-2: rendered in 2 min
+2026-12-18T20:59:16+01:00 [producer] ZW-20261221-2: VALIDATED (66.9s, 18.5 MB)
+2026-12-18T21:00:54+01:00 [producer] ZW-20261221-3: 6 terr games previewed in 99s
+2026-12-18T21:00:54+01:00 [producer] ZW-20261221-3: best seed 4084865321 score 5
+2026-12-18T21:00:54+01:00 [producer] ZW-20261221-3: render starts (seed 4084865321, terr)
+2026-12-18T21:01:07+01:00 [producer] ZW-20261221-3 | frame 300
+2026-12-18T21:01:20+01:00 [producer] ZW-20261221-3 | frame 600
+2026-12-18T21:01:32+01:00 [producer] ZW-20261221-3 | frame 900
+2026-12-18T21:01:44+01:00 [producer] ZW-20261221-3 | frame 1200
+2026-12-18T21:01:57+01:00 [producer] ZW-20261221-3 | frame 1500
+2026-12-18T21:02:10+01:00 [producer] ZW-20261221-3 | frame 1800
+2026-12-18T21:02:26+01:00 [producer] ZW-20261221-3 | DONE /home/claude/oowars-pipeline/production/2026-12-21/ZW-20261221-3.mp4 in 91 s {"game":"terr","seed":4084865321,"frames":2006,"seconds":66.86666666666666,"winner":"Wolf","out":5,"gameT":60.02222222222586,"finalMargin":null}
+2026-12-18T21:02:30+01:00 [producer] ZW-20261221-3: 2D audio normalised to -14 LUFS
+2026-12-18T21:02:30+01:00 [producer] ZW-20261221-3: rendered in 2 min
+2026-12-18T21:02:36+01:00 [producer] ZW-20261221-3: VALIDATED (66.9s, 16.68 MB)
+2026-12-18T21:02:36+01:00 [producer] run 2026-12-21 finished: ZW-20261221-1=validated ZW-20261221-2=validated ZW-20261221-3=validated

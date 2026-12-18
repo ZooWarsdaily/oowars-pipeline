@@ -1,0 +1,38 @@
+{
+  "id": "ZW-20261221-2",
+  "game": "Color War",
+  "publishDate": "2026-12-21",
+  "slot": 2,
+  "time": "19:00",
+  "timezone": "Europe/Paris",
+  "seed": 3473228237,
+  "winner": "Snake",
+  "highlights": {
+    "eliminations": 5,
+    "finalMargin": null,
+    "videoSeconds": 66.9,
+    "score": 15,
+    "gamesPreviewed": 6
+  },
+  "file": {
+    "name": "ZW-20261221-2.mp4",
+    "at": "2026-12-18T20:59:16+01:00",
+    "ok": true,
+    "problems": [],
+    "duration": 66.9,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "videoCodec": "h264",
+    "audioCodec": "aac",
+    "sizeMB": 18.5,
+    "sha256": "88f7bb19b77bbc90206177c9ca5e64bd8c3293c4664cc82b875bb3c87b37738b",
+    "luminance": [
+      95.7,
+      90.3,
+      89.8,
+      90.9,
+      29.2
+    ]
+  }
+}
