@@ -21812,7 +21812,21 @@
         ]
       },
       "approvedFile": "approved/2026-12-21/ZW-20261221-1.mp4",
-      "fiche": "approved/2026-12-21/ZW-20261221-1.json"
+      "fiche": "approved/2026-12-21/ZW-20261221-1.json",
+      "tiktokCut": {
+        "file": "approved/2026-12-21/ZW-20261221-1-tt.mp4",
+        "experiment": "T3-tiktok-debut-action",
+        "overlay": null,
+        "qc": {
+          "at": "2026-12-18T21:09:05+01:00",
+          "ok": true,
+          "problems": [],
+          "trimStartSec": 1.8,
+          "duration": 59.63,
+          "sizeMB": 71.66,
+          "sha256": "b2cce6493efd6d8a7be8ca4e6652ff5582135a56597d3c9753565cdce465a26a"
+        }
+      }
     },
     "ZW-20261221-2": {
       "id": "ZW-20261221-2",
@@ -21904,7 +21918,21 @@
         ]
       },
       "approvedFile": "approved/2026-12-21/ZW-20261221-2.mp4",
-      "fiche": "approved/2026-12-21/ZW-20261221-2.json"
+      "fiche": "approved/2026-12-21/ZW-20261221-2.json",
+      "tiktokCut": {
+        "file": "approved/2026-12-21/ZW-20261221-2-tt.mp4",
+        "experiment": "T3-tiktok-debut-action",
+        "overlay": null,
+        "qc": {
+          "at": "2026-12-18T21:09:34+01:00",
+          "ok": true,
+          "problems": [],
+          "trimStartSec": 1.8,
+          "duration": 65.1,
+          "sizeMB": 66.42,
+          "sha256": "33643696775c212dbf739c194ea6ff885c30301d4faa58a8f375e6a423b06377"
+        }
+      }
     },
     "ZW-20261221-3": {
       "id": "ZW-20261221-3",
@@ -21996,7 +22024,21 @@
         ]
       },
       "approvedFile": "approved/2026-12-21/ZW-20261221-3.mp4",
-      "fiche": "approved/2026-12-21/ZW-20261221-3.json"
+      "fiche": "approved/2026-12-21/ZW-20261221-3.json",
+      "tiktokCut": {
+        "file": "approved/2026-12-21/ZW-20261221-3-tt.mp4",
+        "experiment": "T3-tiktok-debut-action",
+        "overlay": null,
+        "qc": {
+          "at": "2026-12-18T21:10:07+01:00",
+          "ok": true,
+          "problems": [],
+          "trimStartSec": 1.8,
+          "duration": 65.1,
+          "sizeMB": 68.19,
+          "sha256": "21f158b62d78ea58e8e14d9d6f65597412f31359ac29148daa97acb8874ee413"
+        }
+      }
     }
   },
   "captionsUsed": [
@@ -22091,5 +22133,5 @@
     "yte|Comment your animal for the next battle!",
     "tth2|Quick, pick one animal 👇 last one standing wins"
   ],
-  "updatedAt": "2026-12-18T21:02:36+01:00"
+  "updatedAt": "2026-12-18T21:10:07+01:00"
 }
