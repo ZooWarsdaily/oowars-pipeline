@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-20",
+  "mode": "live",
+  "verdict": "À CORRIGER",
+  "confirmed": 6,
+  "expected": 8,
+  "ok": [
+    "ZW-20261220-1 (12:30, décor space) : vidéo validée, 59.27 s, 88.58 Mo",
+    "ZW-20261220-1 tiktok : programmée 20/12/2026 12:30:00 — post 6b2445d7ae657caab692e3cc",
+    "ZW-20261220-1 youtube : programmée 20/12/2026 12:30:00 — post 6b2445e501f7744e667179b1",
+    "ZW-20261220-2 (19:00, terr) : vidéo validée, 66.9 s, 15.92 Mo",
+    "ZW-20261220-2 tiktok : programmée 20/12/2026 19:00:00 — post 6b2445f1d7349bdc428f9150",
+    "ZW-20261220-3 (16:00, hot) : vidéo validée, 61.8 s, 14.84 Mo",
+    "ZW-20261220-3 tiktok : programmée 20/12/2026 16:00:00 — post 6b24460bae657caab692f6d1",
+    "ZW-20261220-3 youtube : pas de publication prévue (créneau 16:00 retiré, test T8-youtube-2-shorts-par-jour)",
+    "ZW-20261220-4 (18:00, standings) : vidéo validée, 18 s, 3 Mo",
+    "ZW-20261220-4 tiktok : programmée 20/12/2026 18:00:00 — post 6b24461a01f7744e66718a0f"
+  ],
+  "issues": [
+    "ZW-20261220-2 youtube : publication MANQUANTE",
+    "ZW-20261220-4 youtube : publication MANQUANTE"
+  ],
+  "actions": [
+    {
+      "type": "schedule",
+      "safe": true,
+      "id": "ZW-20261220-2",
+      "channel": "youtube"
+    },
+    {
+      "type": "schedule",
+      "safe": true,
+      "id": "ZW-20261220-4",
+      "channel": "youtube"
+    }
+  ],
+  "manual": [],
+  "at": "2026-12-19T21:17:11+01:00"
+}

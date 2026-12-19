@@ -89,3 +89,5 @@
 2026-12-19T21:17:01+01:00 [publisher] ZW-20261222-1: youtube confirmed by Buffer, post 6b26e635cdca2b4c2a3760e6 (scheduled)
 2026-12-19T21:17:01+01:00 [publisher] ZW-20261222-2: tiktok confirmed by Buffer, post 6b26e636cdca2b4c2a3760e7 (scheduled)
 2026-12-19T21:17:01+01:00 [publisher] ZW-20261222-3: tiktok confirmed by Buffer, post 6b26e6368853afb10be4e770 (scheduled)
+2026-12-19T21:17:11+01:00 [monitor] check 2026-12-20: À CORRIGER (6/8) {"issues":2,"actions":2}
+2026-12-19T21:17:19+01:00 [orchestrator] media pruned: ZW-20261217-3, ZW-20261218-1, ZW-20261218-3, ZW-20261219-3
