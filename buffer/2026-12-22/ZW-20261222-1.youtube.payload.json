@@ -1,0 +1,25 @@
+{
+  "channelId": "6af611d662b70b94b00d5648",
+  "schedulingType": "automatic",
+  "mode": "customScheduled",
+  "dueAt": "2026-12-22T12:30:00+01:00",
+  "text": "A Zoo Wars infection chase on the jungle stage: the pack grows with every catch until only one animal is left clean.\nDid your pick make it to the final duel?\n🏆 Season 2: Fox & Wolf tied at the top (2 wins)\n\n#shorts #zoowars #infection #whowouldwin",
+  "assets": [
+    {
+      "video": {
+        "url": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-22/ZW-20261222-1.mp4",
+        "metadata": {}
+      }
+    }
+  ],
+  "metadata": {
+    "youtube": {
+      "type": "short",
+      "title": "Animal Infection – Pick Your Survivor",
+      "categoryId": "20",
+      "madeForKids": false,
+      "privacy": "public",
+      "notifySubscribers": true
+    }
+  }
+}
