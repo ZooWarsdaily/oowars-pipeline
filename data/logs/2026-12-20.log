@@ -72,3 +72,17 @@ hint: Did you mean to create a new branch by pushing to
 hint: 'HEAD:refs/heads/HEAD'?
 error: failed to push some refs to 'https://github.com/ZooWarsdaily/oowars-pipeline'
 
+2026-12-20T21:05:04+01:00 [orchestrator] FATAL error: The destination you provided is not a full refname (i.e.,
+starting with "refs/"). We tried to guess what you meant by:
+
+- Looking for a ref that matches 'HEAD' on the remote side.
+- Checking if the <src> being pushed ('HEAD')
+  is a ref in "refs/{heads,tags}/". If so we add a corresponding
+  refs/{heads,tags}/ prefix on the remote side.
+
+Neither worked, so we gave up. You must fully qualify the ref.
+hint: The <src> part of the refspec is a commit object.
+hint: Did you mean to create a new branch by pushing to
+hint: 'HEAD:refs/heads/HEAD'?
+error: failed to push some refs to 'https://github.com/ZooWarsdaily/oowars-pipeline'
+
