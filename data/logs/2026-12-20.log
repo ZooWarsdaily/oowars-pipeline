@@ -108,3 +108,5 @@ error: failed to push some refs to 'https://github.com/ZooWarsdaily/oowars-pipel
 2026-12-20T21:09:54+01:00 [publisher] ZW-20261223-3: tiktok payload ready (live)
 2026-12-20T21:10:01+01:00 [publisher] ZW-20261223-3: tiktok confirmed by Buffer, post 6b283615c7a6e541bd5fb7d1 (scheduled)
 2026-12-20T21:10:05+01:00 [publisher] ZW-20261223-3: youtube slot 16:00 is SKIPPED (T8-youtube-2-shorts-par-jour) — no Buffer post
+2026-12-20T21:10:26+01:00 [monitor] check 2026-12-21: À CORRIGER (5/6) {"issues":1,"actions":1}
+2026-12-20T21:10:31+01:00 [orchestrator] media pruned: ZW-20261220-1, ZW-20261220-3
