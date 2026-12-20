@@ -1,0 +1,33 @@
+{
+  "capturedAt": "2026-12-20T11:15:00+01:00",
+  "source": "navigateur integre, lecture seule",
+  "tiktok": {
+    "overview7d": {"videoViews": 8200, "deltaViews": 778, "profileViews": 11, "likes": 40, "comments": 1, "shares": 0,
+      "traffic": {"forYou": 99.2, "search": 0.8}, "searchQueries": {"Zoo Wars": 84.6}},
+    "followers": {"total": 7, "net7d": 2},
+    "videos": [
+      {"date": "2026-12-13", "time": "12:31", "views": 195}, {"date": "2026-12-13", "time": "16:04", "views": 212},
+      {"date": "2026-12-13", "time": "18:04", "views": 133, "note": "Classement"}, {"date": "2026-12-14", "time": "16:05", "views": 231},
+      {"date": "2026-12-14", "time": "19:07", "views": 233}, {"date": "2026-12-15", "time": "12:31", "views": 224},
+      {"date": "2026-12-15", "time": "16:05", "views": 207}, {"date": "2026-12-15", "time": "19:07", "views": 235},
+      {"date": "2026-12-16", "time": "12:30", "views": 250}, {"date": "2026-12-16", "time": "16:07", "views": 231},
+      {"date": "2026-12-16", "time": "19:07", "views": 217}, {"date": "2026-12-17", "time": "19:07", "views": 722},
+      {"date": "2026-12-18", "time": "12:31", "views": 772, "avgWatchSec": 4.94, "fullWatchPct": 0.5, "dropOff": "0:01", "forYouPct": 99.9, "newFollowers": 0},
+      {"date": "2026-12-18", "time": "16:06", "views": 748}, {"date": "2026-12-18", "time": "19:06", "views": 767},
+      {"date": "2026-12-19", "time": "12:31", "views": 752}, {"date": "2026-12-19", "time": "16:05", "views": 752},
+      {"date": "2026-12-19", "time": "19:04", "views": 739}
+    ]
+  },
+  "youtube": {
+    "subscribersTotal": 32, "subscribers28d": 19, "views28d": 38800, "newViewersPct28d": 97,
+    "shorts": [
+      {"date": "2026-12-13", "title": "One Cushion Too Few! Animal Battle", "views": 52},
+      {"date": "2026-12-13", "title": "Who Survives the Last Explosion?", "views": 1076},
+      {"date": "2026-12-14", "title": "Run From the Pack – Animal Infection Battle", "views": 1012},
+      {"date": "2026-12-14", "title": "6 Animals Fight for the Map", "views": 949},
+      {"date": "2026-12-16", "title": "Hot Potato Chase – Pick Your Animal", "views": 181},
+      {"date": "2026-12-18", "title": "Who Stays Clean the Longest?", "views": 427, "views1d22h": 432, "avgPctViewed": 49}
+    ]
+  },
+  "missing": ["retention detaillee par video (sauf 1 TikTok et 1 Short)", "a choisi de regarder / a balaye par Short", "liste TikTok virtualisee : 17/12 12:30 et 16:00, 14/12 12:30 non relus (Buffer : 236, 666, 235)"]
+}
