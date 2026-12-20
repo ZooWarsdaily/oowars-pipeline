@@ -1,0 +1,18 @@
+{
+  "channelId": "6af60dc162b70b94b00d05a1",
+  "schedulingType": "automatic",
+  "mode": "customScheduled",
+  "dueAt": "2026-12-23T12:30:00+01:00",
+  "text": "Lock in your pick 👇 then watch till the end\nMusical chairs in the ice arena.\n\nDid you guess the winner?\n🏆 Season 2: Fox & Wolf & Gorilla tied at the top (2 wins)\n\n#zoowars #musicalchairs #satisfying #simulation #whowouldwin",
+  "assets": [
+    {
+      "video": {
+        "url": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-23/ZW-20261223-1-tt.mp4",
+        "metadata": {
+          "thumbnailOffset": 3000
+        }
+      }
+    }
+  ],
+  "metadata": {}
+}

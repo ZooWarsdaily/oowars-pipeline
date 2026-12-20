@@ -86,3 +86,25 @@ hint: Did you mean to create a new branch by pushing to
 hint: 'HEAD:refs/heads/HEAD'?
 error: failed to push some refs to 'https://github.com/ZooWarsdaily/oowars-pipeline'
 
+2026-12-20T21:06:26+01:00 [tiktokcut] ZW-20261223-1: TikTok cut -1.8s ok []
+2026-12-20T21:06:44+01:00 [orchestrator] ZW-20261223-1: pushed to media branch
+2026-12-20T21:06:54+01:00 [publisher] ZW-20261223-1: uploaded (http sha256 ok) https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-23/ZW-20261223-1.mp4
+2026-12-20T21:07:26+01:00 [tiktokcut] ZW-20261223-2: TikTok cut -1.8s ok []
+2026-12-20T21:07:37+01:00 [orchestrator] ZW-20261223-2: pushed to media branch
+2026-12-20T21:08:12+01:00 [tiktokcut] ZW-20261223-3: TikTok cut -1.8s ok []
+2026-12-20T21:08:24+01:00 [orchestrator] ZW-20261223-3: pushed to media branch
+2026-12-20T21:08:31+01:00 [publisher] ZW-20261223-2: uploaded (http sha256 ok) https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-23/ZW-20261223-2.mp4
+2026-12-20T21:08:35+01:00 [publisher] ZW-20261223-3: uploaded (http sha256 ok) https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-23/ZW-20261223-3.mp4
+2026-12-20T21:08:36+01:00 [publisher] ZW-20261223-1: captions written
+2026-12-20T21:08:36+01:00 [publisher] ZW-20261223-2: captions written
+2026-12-20T21:08:36+01:00 [publisher] ZW-20261223-3: captions written
+2026-12-20T21:08:42+01:00 [publisher] ZW-20261223-1: tiktok payload ready (live)
+2026-12-20T21:08:58+01:00 [publisher] ZW-20261223-1: tiktok confirmed by Buffer, post 6b2835d0c7a6e541bd5facea (scheduled)
+2026-12-20T21:09:02+01:00 [publisher] ZW-20261223-1: youtube payload ready (live)
+2026-12-20T21:09:15+01:00 [publisher] ZW-20261223-1: youtube confirmed by Buffer, post 6b2835e28a72b0de190bed0a (scheduled)
+2026-12-20T21:09:25+01:00 [publisher] ZW-20261223-2: tiktok payload ready (live)
+2026-12-20T21:09:37+01:00 [publisher] ZW-20261223-2: tiktok confirmed by Buffer, post 6b2835f80a2e7b2b42935548 (scheduled)
+2026-12-20T21:09:48+01:00 [publisher] ZW-20261223-2: youtube payload ready (live)
+2026-12-20T21:09:54+01:00 [publisher] ZW-20261223-3: tiktok payload ready (live)
+2026-12-20T21:10:01+01:00 [publisher] ZW-20261223-3: tiktok confirmed by Buffer, post 6b283615c7a6e541bd5fb7d1 (scheduled)
+2026-12-20T21:10:05+01:00 [publisher] ZW-20261223-3: youtube slot 16:00 is SKIPPED (T8-youtube-2-shorts-par-jour) — no Buffer post
