@@ -1,0 +1,25 @@
+{
+  "channelId": "6af611d662b70b94b00d5648",
+  "schedulingType": "automatic",
+  "mode": "customScheduled",
+  "dueAt": "2026-12-25T12:30:00+01:00",
+  "text": "Eight animals dance around the cushions floating in space. When the music stops, the one left standing is out.\nComment your animal for the next battle!\n🏆 Season 2: Fox & Wolf tied at the top (3 wins)\n\n#shorts #zoowars #musicalchairs #animalbattle",
+  "assets": [
+    {
+      "video": {
+        "url": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-25/ZW-20261225-1.mp4",
+        "metadata": {}
+      }
+    }
+  ],
+  "metadata": {
+    "youtube": {
+      "type": "short",
+      "title": "Animal Musical Chairs – Pick Your Fighter",
+      "categoryId": "20",
+      "madeForKids": false,
+      "privacy": "public",
+      "notifySubscribers": true
+    }
+  }
+}

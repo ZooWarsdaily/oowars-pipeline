@@ -23827,7 +23827,7 @@
       "slot": 1,
       "time": "12:30",
       "game": "musical-chairs-3d",
-      "status": "validated",
+      "status": "scheduled",
       "plan": {
         "winner": "bull",
         "theme": "space",
@@ -23842,7 +23842,30 @@
           "panda"
         ]
       },
-      "posts": {},
+      "posts": {
+        "tiktok": {
+          "status": "scheduled",
+          "dueAt": "2026-12-25T11:30:00.000Z",
+          "payload": "buffer/2026-12-25/ZW-20261225-1.tiktok.payload.json",
+          "mode": "live",
+          "at": "2026-12-22T21:13:08+01:00",
+          "bufferPostId": "6b2ad9e497b6cc5521570daa",
+          "bufferStatus": "scheduled",
+          "recordedAt": "2026-12-22T21:13:35+01:00",
+          "simulated": false
+        },
+        "youtube": {
+          "status": "scheduled",
+          "dueAt": "2026-12-25T11:30:00.000Z",
+          "payload": "buffer/2026-12-25/ZW-20261225-1.youtube.payload.json",
+          "mode": "live",
+          "at": "2026-12-22T21:13:08+01:00",
+          "bufferPostId": "6b2ad9e512a5a7357cf79389",
+          "bufferStatus": "scheduled",
+          "recordedAt": "2026-12-22T21:13:35+01:00",
+          "simulated": false
+        }
+      },
       "history": [
         {
           "at": "2026-12-22T20:51:23+01:00",
@@ -23859,6 +23882,18 @@
           "from": "produced",
           "to": "validated",
           "note": "qc ok"
+        },
+        {
+          "at": "2026-12-22T21:11:18+01:00",
+          "from": "validated",
+          "to": "uploaded",
+          "note": "http sha256 ok"
+        },
+        {
+          "at": "2026-12-22T21:13:35+01:00",
+          "from": "uploaded",
+          "to": "scheduled",
+          "note": "tiktok 6b2ad9e497b6cc5521570daa / youtube 6b2ad9e512a5a7357cf79389"
         }
       ],
       "selection": {
@@ -23957,7 +23992,39 @@
         ]
       },
       "approvedFile": "approved/2026-12-25/ZW-20261225-1.mp4",
-      "fiche": "approved/2026-12-25/ZW-20261225-1.json"
+      "fiche": "approved/2026-12-25/ZW-20261225-1.json",
+      "tiktokCut": {
+        "file": "approved/2026-12-25/ZW-20261225-1-tt.mp4",
+        "experiment": "T3-tiktok-debut-action",
+        "overlay": {
+          "text": "PICK YOUR ANIMAL ↓",
+          "seconds": 2,
+          "experiment": "T9-tiktok-bandeau-choix"
+        },
+        "qc": {
+          "at": "2026-12-22T21:10:58+01:00",
+          "ok": true,
+          "problems": [],
+          "trimStartSec": 1.8,
+          "duration": 64.3,
+          "sizeMB": 78.21,
+          "sha256": "d9e9dcca4b382a18b08429382a378a2810f96a2043582c499d3ef19b4fde71ac"
+        }
+      },
+      "publicUrl": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-25/ZW-20261225-1.mp4",
+      "uploadCheck": "http sha256 ok",
+      "publicUrlTiktok": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-25/ZW-20261225-1-tt.mp4",
+      "uploadCheckTiktok": "http sha256 ok",
+      "captions": {
+        "tiktok": {
+          "text": "Zoo Wars: musical chairs edition 🪑\nMusical chairs floating in space.\n\nComment your animal before the end 👀\n🏆 Season 2: Fox & Wolf tied at the top (3 wins)\n\n#zoowars #musicalchairs #animalbattle #whowouldwin #simulation"
+        },
+        "youtube": {
+          "title": "Animal Musical Chairs – Pick Your Fighter",
+          "text": "Eight animals dance around the cushions floating in space. When the music stops, the one left standing is out.\nComment your animal for the next battle!\n🏆 Season 2: Fox & Wolf tied at the top (3 wins)\n\n#shorts #zoowars #musicalchairs #animalbattle"
+        },
+        "at": "2026-12-22T21:11:18+01:00"
+      }
     },
     "ZW-20261225-2": {
       "id": "ZW-20261225-2",
@@ -23965,12 +24032,36 @@
       "slot": 2,
       "time": "19:00",
       "game": "arena2d",
-      "status": "validated",
+      "status": "uploaded",
       "plan": {
         "winner": null,
         "theme": "hot"
       },
-      "posts": {},
+      "posts": {
+        "tiktok": {
+          "status": "scheduled",
+          "dueAt": "2026-12-25T18:00:00.000Z",
+          "payload": "buffer/2026-12-25/ZW-20261225-2.tiktok.payload.json",
+          "mode": "live",
+          "at": "2026-12-22T21:13:08+01:00",
+          "bufferPostId": "6b2ad9e6686d599fa876b8ab",
+          "bufferStatus": "scheduled",
+          "recordedAt": "2026-12-22T21:13:35+01:00",
+          "simulated": false
+        },
+        "youtube": {
+          "status": "error",
+          "dueAt": "2026-12-25T19:00:00+01:00",
+          "payload": "buffer/2026-12-25/ZW-20261225-2.youtube.payload.json",
+          "mode": "live",
+          "at": "2026-12-22T21:13:08+01:00",
+          "recordedAt": "2026-12-22T21:13:47+01:00",
+          "simulated": false,
+          "problems": [
+            "no Buffer post id in the answer"
+          ]
+        }
+      },
       "history": [
         {
           "at": "2026-12-22T20:51:23+01:00",
@@ -23987,6 +24078,12 @@
           "from": "produced",
           "to": "validated",
           "note": "qc ok"
+        },
+        {
+          "at": "2026-12-22T21:12:08+01:00",
+          "from": "validated",
+          "to": "uploaded",
+          "note": "http sha256 ok"
         }
       ],
       "selection": {
@@ -24049,7 +24146,39 @@
         ]
       },
       "approvedFile": "approved/2026-12-25/ZW-20261225-2.mp4",
-      "fiche": "approved/2026-12-25/ZW-20261225-2.json"
+      "fiche": "approved/2026-12-25/ZW-20261225-2.json",
+      "tiktokCut": {
+        "file": "approved/2026-12-25/ZW-20261225-2-tt.mp4",
+        "experiment": "T3-tiktok-debut-action",
+        "overlay": {
+          "text": "PICK YOUR ANIMAL ↓",
+          "seconds": 2,
+          "experiment": "T9-tiktok-bandeau-choix"
+        },
+        "qc": {
+          "at": "2026-12-22T21:11:53+01:00",
+          "ok": true,
+          "problems": [],
+          "trimStartSec": 1.8,
+          "duration": 61.5,
+          "sizeMB": 65.75,
+          "sha256": "14fdd9e8b30cf15c8b6a763456d53924f13117a5cce962ab422843b81918ea64"
+        }
+      },
+      "publicUrl": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-25/ZW-20261225-2.mp4",
+      "uploadCheck": "http sha256 ok",
+      "publicUrlTiktok": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-25/ZW-20261225-2-tt.mp4",
+      "uploadCheckTiktok": "http sha256 ok",
+      "captions": {
+        "tiktok": {
+          "text": "Pass it or BOOM 💣\n\nWhich animal are you rooting for next time?\n\n#zoowars #hotpotato #satisfying #whowouldwin #animalbattle"
+        },
+        "youtube": {
+          "title": "Six Animals, One Bomb",
+          "text": "The bomb keeps changing hands until only one animal is left standing.\nNew Zoo Wars battle every day.\n\n#shorts #zoowars #hotpotato #satisfying"
+        },
+        "at": "2026-12-22T21:12:08+01:00"
+      }
     },
     "ZW-20261225-3": {
       "id": "ZW-20261225-3",
@@ -24057,12 +24186,30 @@
       "slot": 3,
       "time": "16:00",
       "game": "arena2d",
-      "status": "validated",
+      "status": "scheduled",
       "plan": {
         "winner": null,
         "theme": "color"
       },
-      "posts": {},
+      "posts": {
+        "tiktok": {
+          "status": "scheduled",
+          "dueAt": "2026-12-25T15:00:00.000Z",
+          "payload": "buffer/2026-12-25/ZW-20261225-3.tiktok.payload.json",
+          "mode": "live",
+          "at": "2026-12-22T21:13:08+01:00",
+          "bufferPostId": "6b2ad9e7686d599fa876b8af",
+          "bufferStatus": "scheduled",
+          "recordedAt": "2026-12-22T21:13:35+01:00",
+          "simulated": false
+        },
+        "youtube": {
+          "status": "skipped",
+          "dueAt": "2026-12-25T16:00:00+01:00",
+          "experiment": "T8-youtube-2-shorts-par-jour",
+          "at": "2026-12-22T21:13:09+01:00"
+        }
+      },
       "history": [
         {
           "at": "2026-12-22T20:51:23+01:00",
@@ -24079,6 +24226,18 @@
           "from": "produced",
           "to": "validated",
           "note": "qc ok"
+        },
+        {
+          "at": "2026-12-22T21:12:55+01:00",
+          "from": "validated",
+          "to": "uploaded",
+          "note": "http sha256 ok"
+        },
+        {
+          "at": "2026-12-22T21:13:35+01:00",
+          "from": "uploaded",
+          "to": "scheduled",
+          "note": "tiktok 6b2ad9e7686d599fa876b8af / youtube skipped"
         }
       ],
       "selection": {
@@ -24141,22 +24300,42 @@
         ]
       },
       "approvedFile": "approved/2026-12-25/ZW-20261225-3.mp4",
-      "fiche": "approved/2026-12-25/ZW-20261225-3.json"
+      "fiche": "approved/2026-12-25/ZW-20261225-3.json",
+      "tiktokCut": {
+        "file": "approved/2026-12-25/ZW-20261225-3-tt.mp4",
+        "experiment": "T3-tiktok-debut-action",
+        "overlay": {
+          "text": "PICK YOUR ANIMAL ↓",
+          "seconds": 2,
+          "experiment": "T9-tiktok-bandeau-choix"
+        },
+        "qc": {
+          "at": "2026-12-22T21:12:40+01:00",
+          "ok": true,
+          "problems": [],
+          "trimStartSec": 1.8,
+          "duration": 65.1,
+          "sizeMB": 55.58,
+          "sha256": "5435aef5b62105e03e8c0838425f7eae94604a785ee0e2e3cdc846b13f323706"
+        }
+      },
+      "publicUrl": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-25/ZW-20261225-3.mp4",
+      "uploadCheck": "http sha256 ok",
+      "publicUrlTiktok": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-25/ZW-20261225-3-tt.mp4",
+      "uploadCheckTiktok": "http sha256 ok",
+      "captions": {
+        "tiktok": {
+          "text": "Only one color survives 🎨\n\nWho deserved to win?\n\n#zoowars #colorwar #whowouldwin #satisfying #animalbattle"
+        },
+        "youtube": {
+          "title": "Color War: Which Color Takes the Board?",
+          "text": "Six animals bounce across the board and steal tiles from each other. Every 12 seconds, last place is out.\nDid your pick survive the cuts?\n\n#shorts #zoowars #colorwar #whowouldwin"
+        },
+        "at": "2026-12-22T21:12:55+01:00"
+      }
     }
   },
   "captionsUsed": [
-    "3h|When the music stops… RUN 🎵",
-    "ttq|Comment your animal before the end 👀",
-    "3t|Zoo Wars: Musical Chairs Showdown",
-    "yte|New Zoo Wars battle every day.",
-    "tth2|Your animal? Comment it NOW 👇",
-    "2h|Pass it or BOOM 💣",
-    "ttq|Rate this final from 1 to 10 👇",
-    "2t|Don't Get Caught Holding the Bomb!",
-    "yte|Who did you pick? Tell us in the comments!",
-    "tth2|Pick fast 👇 who survives this one?",
-    "2h|Watch the colors fight 👀",
-    "ttq|Who deserved to win?",
     "2t|Every Hit Steals a Tile! Color War",
     "yte|New Zoo Wars battle every day.",
     "tth2|One animal wins. Pick yours NOW 👇",
@@ -24234,7 +24413,19 @@
     "ttq|Did you guess the winner?",
     "2t|Territory War: Last Animal Standing",
     "yte|Who did you pick? Tell us in the comments!",
-    "tth2|One animal wins. Pick yours NOW 👇"
+    "tth2|One animal wins. Pick yours NOW 👇",
+    "3h|Zoo Wars: musical chairs edition 🪑",
+    "ttq|Comment your animal before the end 👀",
+    "3t|Animal Musical Chairs – Pick Your Fighter",
+    "yte|Comment your animal for the next battle!",
+    "2h|Pass it or BOOM 💣",
+    "ttq|Which animal are you rooting for next time?",
+    "2t|Six Animals, One Bomb",
+    "yte|New Zoo Wars battle every day.",
+    "2h|Only one color survives 🎨",
+    "ttq|Who deserved to win?",
+    "2t|Color War: Which Color Takes the Board?",
+    "yte|Did your pick survive the cuts?"
   ],
-  "updatedAt": "2026-12-22T21:09:37+01:00"
+  "updatedAt": "2026-12-22T21:13:47+01:00"
 }

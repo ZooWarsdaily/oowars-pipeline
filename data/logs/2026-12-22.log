@@ -47,3 +47,26 @@
 2026-12-22T21:09:30+01:00 [producer] ZW-20261225-3: rendered in 2 min
 2026-12-22T21:09:37+01:00 [producer] ZW-20261225-3: VALIDATED (66.9s, 16.16 MB)
 2026-12-22T21:09:37+01:00 [producer] run 2026-12-25 finished: ZW-20261225-1=validated ZW-20261225-2=validated ZW-20261225-3=validated
+2026-12-22T21:10:58+01:00 [tiktokcut] ZW-20261225-1: TikTok cut -1.8s ok []
+2026-12-22T21:11:15+01:00 [orchestrator] ZW-20261225-1: pushed to media branch
+2026-12-22T21:11:18+01:00 [publisher] ZW-20261225-1: uploaded (http sha256 ok) https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-25/ZW-20261225-1.mp4
+2026-12-22T21:11:18+01:00 [publisher] ZW-20261225-1: captions written
+2026-12-22T21:11:53+01:00 [tiktokcut] ZW-20261225-2: TikTok cut -1.8s ok []
+2026-12-22T21:12:04+01:00 [orchestrator] ZW-20261225-2: pushed to media branch
+2026-12-22T21:12:08+01:00 [publisher] ZW-20261225-2: uploaded (http sha256 ok) https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-25/ZW-20261225-2.mp4
+2026-12-22T21:12:08+01:00 [publisher] ZW-20261225-2: captions written
+2026-12-22T21:12:40+01:00 [tiktokcut] ZW-20261225-3: TikTok cut -1.8s ok []
+2026-12-22T21:12:51+01:00 [orchestrator] ZW-20261225-3: pushed to media branch
+2026-12-22T21:12:55+01:00 [publisher] ZW-20261225-3: uploaded (http sha256 ok) https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-25/ZW-20261225-3.mp4
+2026-12-22T21:12:55+01:00 [publisher] ZW-20261225-3: captions written
+2026-12-22T21:13:08+01:00 [publisher] ZW-20261225-1: tiktok payload ready (live)
+2026-12-22T21:13:08+01:00 [publisher] ZW-20261225-1: youtube payload ready (live)
+2026-12-22T21:13:08+01:00 [publisher] ZW-20261225-2: tiktok payload ready (live)
+2026-12-22T21:13:08+01:00 [publisher] ZW-20261225-2: youtube payload ready (live)
+2026-12-22T21:13:08+01:00 [publisher] ZW-20261225-3: tiktok payload ready (live)
+2026-12-22T21:13:09+01:00 [publisher] ZW-20261225-3: youtube slot 16:00 is SKIPPED (T8-youtube-2-shorts-par-jour) — no Buffer post
+2026-12-22T21:13:35+01:00 [publisher] ZW-20261225-1: tiktok confirmed by Buffer, post 6b2ad9e497b6cc5521570daa (scheduled)
+2026-12-22T21:13:35+01:00 [publisher] ZW-20261225-1: youtube confirmed by Buffer, post 6b2ad9e512a5a7357cf79389 (scheduled)
+2026-12-22T21:13:35+01:00 [publisher] ZW-20261225-2: tiktok confirmed by Buffer, post 6b2ad9e6686d599fa876b8ab (scheduled)
+2026-12-22T21:13:35+01:00 [publisher] ZW-20261225-3: tiktok confirmed by Buffer, post 6b2ad9e7686d599fa876b8af (scheduled)
+2026-12-22T21:13:47+01:00 [publisher] ZW-20261225-2: youtube NOT confirmed ["no Buffer post id in the answer"]
