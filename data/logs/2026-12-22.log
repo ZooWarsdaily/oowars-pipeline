@@ -1,0 +1,49 @@
+2026-12-22T20:45:34+01:00 [orchestrator] plan: D+1 2026-12-23 NOT complete | D+2 2026-12-24 NOT complete | D+3 2026-12-25 not complete -> produce 2026-12-23, 2026-12-24, 2026-12-25
+2026-12-22T20:51:23+01:00 [producer] planned ZW-20261225-1 {"slot":"12:30","game":"musical-chairs-3d","theme":"space","winner":"random draw"}
+2026-12-22T20:51:23+01:00 [producer] planned ZW-20261225-2 {"slot":"19:00","game":"hot"}
+2026-12-22T20:51:23+01:00 [producer] planned ZW-20261225-3 {"slot":"16:00","game":"color"}
+2026-12-22T20:51:35+01:00 [producer] ZW-20261225-1: 600 games simulated in 7s, 80 valid with the planned winner
+2026-12-22T20:51:35+01:00 [producer] ZW-20261225-1: best seed 3870184131 score 32.45 {"tags":11,"dur":66.1}
+2026-12-22T20:51:35+01:00 [producer] ZW-20261225-1: render starts (seed 3870184131, space)
+2026-12-22T20:51:39+01:00 [producer] ZW-20261225-1 | seed 3870184131 frames 1983
+2026-12-22T20:52:23+01:00 [publisher] ZW-20261222-1: tiktok published
+2026-12-22T20:52:23+01:00 [publisher] ZW-20261222-1: youtube published
+2026-12-22T20:52:23+01:00 [publisher] ZW-20261222-2: tiktok published
+2026-12-22T20:52:23+01:00 [publisher] ZW-20261222-3: tiktok published
+2026-12-22T20:52:23+01:00 [analytics] snapshot: 213 posts with metrics stored
+2026-12-22T20:54:19+01:00 [producer] ZW-20261225-1 | part 1 frame 300 / 991
+2026-12-22T20:54:44+01:00 [producer] ZW-20261225-1 | part 0 frame 300 / 992
+2026-12-22T20:56:51+01:00 [producer] ZW-20261225-1 | part 1 frame 600 / 991
+2026-12-22T20:58:19+01:00 [producer] ZW-20261225-1 | part 0 frame 600 / 992
+2026-12-22T20:59:17+01:00 [producer] ZW-20261225-1 | part 1 frame 900 / 991
+2026-12-22T21:01:37+01:00 [producer] ZW-20261225-1 | part 0 frame 900 / 992
+2026-12-22T21:02:40+01:00 [producer] ZW-20261225-1 | DONE /home/claude/oowars-pipeline/production/2026-12-25/ZW-20261225-1.mp4 in 664 s {"seed":3870184131,"theme":"space","vt":66.09999999999754,"phase":"win","tags":11,"winner":"bull","order":["panda","bear","fox","wolf","lion","tiger","gorilla"],"kinds":[2,1,2,1,2,2,2]}
+2026-12-22T21:02:40+01:00 [producer] ZW-20261225-1: rendered in 11 min
+2026-12-22T21:02:57+01:00 [producer] ZW-20261225-1: VALIDATED (66.1s, 82.16 MB)
+2026-12-22T21:04:31+01:00 [producer] ZW-20261225-2: 6 hot games previewed in 93s
+2026-12-22T21:04:31+01:00 [producer] ZW-20261225-2: best seed 669491718 score 15
+2026-12-22T21:04:31+01:00 [producer] ZW-20261225-2: render starts (seed 669491718, hot)
+2026-12-22T21:04:45+01:00 [producer] ZW-20261225-2 | frame 300
+2026-12-22T21:04:58+01:00 [producer] ZW-20261225-2 | frame 600
+2026-12-22T21:05:11+01:00 [producer] ZW-20261225-2 | frame 900
+2026-12-22T21:05:25+01:00 [producer] ZW-20261225-2 | frame 1200
+2026-12-22T21:05:38+01:00 [producer] ZW-20261225-2 | frame 1500
+2026-12-22T21:05:51+01:00 [producer] ZW-20261225-2 | frame 1800
+2026-12-22T21:06:04+01:00 [producer] ZW-20261225-2 | DONE /home/claude/oowars-pipeline/production/2026-12-25/ZW-20261225-2.mp4 in 94 s {"game":"hot","seed":669491718,"frames":1896,"seconds":63.2,"winner":"Elephant","out":5,"gameT":56.36666666666973,"finalMargin":null}
+2026-12-22T21:06:10+01:00 [producer] ZW-20261225-2: 2D audio normalised to -14 LUFS
+2026-12-22T21:06:10+01:00 [producer] ZW-20261225-2: rendered in 2 min
+2026-12-22T21:06:17+01:00 [producer] ZW-20261225-2: VALIDATED (63.3s, 15.08 MB)
+2026-12-22T21:07:45+01:00 [producer] ZW-20261225-3: 6 color games previewed in 88s
+2026-12-22T21:07:45+01:00 [producer] ZW-20261225-3: best seed 1951289842 score 15
+2026-12-22T21:07:45+01:00 [producer] ZW-20261225-3: render starts (seed 1951289842, color)
+2026-12-22T21:08:00+01:00 [producer] ZW-20261225-3 | frame 300
+2026-12-22T21:08:13+01:00 [producer] ZW-20261225-3 | frame 600
+2026-12-22T21:08:26+01:00 [producer] ZW-20261225-3 | frame 900
+2026-12-22T21:08:38+01:00 [producer] ZW-20261225-3 | frame 1200
+2026-12-22T21:08:50+01:00 [producer] ZW-20261225-3 | frame 1500
+2026-12-22T21:09:03+01:00 [producer] ZW-20261225-3 | frame 1800
+2026-12-22T21:09:24+01:00 [producer] ZW-20261225-3 | DONE /home/claude/oowars-pipeline/production/2026-12-25/ZW-20261225-3.mp4 in 99 s {"game":"color","seed":1951289842,"frames":2006,"seconds":66.86666666666666,"winner":"Rhino","out":5,"gameT":60.02222222222586,"finalMargin":null}
+2026-12-22T21:09:30+01:00 [producer] ZW-20261225-3: 2D audio normalised to -14 LUFS
+2026-12-22T21:09:30+01:00 [producer] ZW-20261225-3: rendered in 2 min
+2026-12-22T21:09:37+01:00 [producer] ZW-20261225-3: VALIDATED (66.9s, 16.16 MB)
+2026-12-22T21:09:37+01:00 [producer] run 2026-12-25 finished: ZW-20261225-1=validated ZW-20261225-2=validated ZW-20261225-3=validated

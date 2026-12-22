@@ -1,0 +1,38 @@
+{
+  "id": "ZW-20261225-2",
+  "game": "Hot Potato 2D",
+  "publishDate": "2026-12-25",
+  "slot": 2,
+  "time": "19:00",
+  "timezone": "Europe/Paris",
+  "seed": 669491718,
+  "winner": "Elephant",
+  "highlights": {
+    "eliminations": 5,
+    "finalMargin": null,
+    "videoSeconds": 63.2,
+    "score": 15,
+    "gamesPreviewed": 6
+  },
+  "file": {
+    "name": "ZW-20261225-2.mp4",
+    "at": "2026-12-22T21:06:17+01:00",
+    "ok": true,
+    "problems": [],
+    "duration": 63.3,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "videoCodec": "h264",
+    "audioCodec": "aac",
+    "sizeMB": 15.08,
+    "sha256": "d64259d28886d1fa0dedb819503b4e1d93048f29a0eb725d335d09d246f57d62",
+    "luminance": [
+      34.5,
+      37.1,
+      39,
+      42.8,
+      22.3
+    ]
+  }
+}
