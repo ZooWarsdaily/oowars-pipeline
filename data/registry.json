@@ -24362,7 +24362,7 @@
       "slot": 1,
       "time": "12:30",
       "game": "infection-3d",
-      "status": "validated",
+      "status": "scheduled",
       "plan": {
         "winner": "panda",
         "theme": "volcano",
@@ -24377,7 +24377,30 @@
           "panda"
         ]
       },
-      "posts": {},
+      "posts": {
+        "tiktok": {
+          "status": "scheduled",
+          "dueAt": "2026-12-26T11:30:00.000Z",
+          "payload": "buffer/2026-12-26/ZW-20261226-1.tiktok.payload.json",
+          "mode": "live",
+          "at": "2026-12-23T21:08:15+01:00",
+          "bufferPostId": "6b2c2a41a67e7d5caa48f5f2",
+          "bufferStatus": "scheduled",
+          "recordedAt": "2026-12-23T21:08:42+01:00",
+          "simulated": false
+        },
+        "youtube": {
+          "status": "scheduled",
+          "dueAt": "2026-12-26T11:30:00.000Z",
+          "payload": "buffer/2026-12-26/ZW-20261226-1.youtube.payload.json",
+          "mode": "live",
+          "at": "2026-12-23T21:08:15+01:00",
+          "bufferPostId": "6b2c2a44a67e7d5caa48f8d3",
+          "bufferStatus": "scheduled",
+          "recordedAt": "2026-12-23T21:08:42+01:00",
+          "simulated": false
+        }
+      },
       "history": [
         {
           "at": "2026-12-23T20:49:18+01:00",
@@ -24394,6 +24417,18 @@
           "from": "produced",
           "to": "validated",
           "note": "qc ok"
+        },
+        {
+          "at": "2026-12-23T21:07:59+01:00",
+          "from": "validated",
+          "to": "uploaded",
+          "note": "http sha256 ok"
+        },
+        {
+          "at": "2026-12-23T21:08:42+01:00",
+          "from": "uploaded",
+          "to": "scheduled",
+          "note": "tiktok 6b2c2a41a67e7d5caa48f5f2 / youtube 6b2c2a44a67e7d5caa48f8d3"
         }
       ],
       "selection": {
@@ -24491,7 +24526,39 @@
         ]
       },
       "approvedFile": "approved/2026-12-26/ZW-20261226-1.mp4",
-      "fiche": "approved/2026-12-26/ZW-20261226-1.json"
+      "fiche": "approved/2026-12-26/ZW-20261226-1.json",
+      "tiktokCut": {
+        "file": "approved/2026-12-26/ZW-20261226-1-tt.mp4",
+        "experiment": "T3-tiktok-debut-action",
+        "overlay": {
+          "text": "PICK YOUR ANIMAL ↓",
+          "seconds": 2,
+          "experiment": "T9-tiktok-bandeau-choix"
+        },
+        "qc": {
+          "at": "2026-12-23T21:06:08+01:00",
+          "ok": true,
+          "problems": [],
+          "trimStartSec": 1.8,
+          "duration": 54.43,
+          "sizeMB": 67,
+          "sha256": "78e418ec644bc8ebc96b52807ab6f0336e3b94be8dbbb789b33490ede518a56c"
+        }
+      },
+      "publicUrl": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-26/ZW-20261226-1.mp4",
+      "uploadCheck": "http sha256 ok",
+      "publicUrlTiktok": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-26/ZW-20261226-1-tt.mp4",
+      "uploadCheckTiktok": "http sha256 ok",
+      "captions": {
+        "tiktok": {
+          "text": "Last one clean wins 🏆\nInfection chase above a boiling volcano.\n\nCall your winner in the comments 👇\n🏆 Season 2: Fox & Wolf tied at the top (3 wins)\n\n#zoowars #infection #satisfying #simulation #animalbattle"
+        },
+        "youtube": {
+          "title": "Zoo Wars: Infection Showdown",
+          "text": "A Zoo Wars infection chase above a boiling volcano: the pack grows with every catch until only one animal is left clean.\nDid your pick make it to the final duel?\n🏆 Season 2: Fox & Wolf tied at the top (3 wins)\n\n#shorts #zoowars #infection #satisfying"
+        },
+        "at": "2026-12-23T21:08:00+01:00"
+      }
     },
     "ZW-20261226-2": {
       "id": "ZW-20261226-2",
@@ -24499,12 +24566,31 @@
       "slot": 2,
       "time": "19:00",
       "game": "arena2d",
-      "status": "validated",
+      "status": "uploaded",
       "plan": {
         "winner": null,
         "theme": "terr"
       },
-      "posts": {},
+      "posts": {
+        "tiktok": {
+          "status": "scheduled",
+          "dueAt": "2026-12-26T18:00:00.000Z",
+          "payload": "buffer/2026-12-26/ZW-20261226-2.tiktok.payload.json",
+          "mode": "live",
+          "at": "2026-12-23T21:08:16+01:00",
+          "bufferPostId": "6b2c2a4219ced2050a6b10fa",
+          "bufferStatus": "scheduled",
+          "recordedAt": "2026-12-23T21:08:42+01:00",
+          "simulated": false
+        },
+        "youtube": {
+          "status": "prepared",
+          "dueAt": "2026-12-26T19:00:00+01:00",
+          "payload": "buffer/2026-12-26/ZW-20261226-2.youtube.payload.json",
+          "mode": "live",
+          "at": "2026-12-23T21:08:16+01:00"
+        }
+      },
       "history": [
         {
           "at": "2026-12-23T20:49:18+01:00",
@@ -24521,6 +24607,12 @@
           "from": "produced",
           "to": "validated",
           "note": "qc ok"
+        },
+        {
+          "at": "2026-12-23T21:08:02+01:00",
+          "from": "validated",
+          "to": "uploaded",
+          "note": "http sha256 ok"
         }
       ],
       "selection": {
@@ -24583,7 +24675,39 @@
         ]
       },
       "approvedFile": "approved/2026-12-26/ZW-20261226-2.mp4",
-      "fiche": "approved/2026-12-26/ZW-20261226-2.json"
+      "fiche": "approved/2026-12-26/ZW-20261226-2.json",
+      "tiktokCut": {
+        "file": "approved/2026-12-26/ZW-20261226-2-tt.mp4",
+        "experiment": "T3-tiktok-debut-action",
+        "overlay": {
+          "text": "PICK YOUR ANIMAL ↓",
+          "seconds": 2,
+          "experiment": "T9-tiktok-bandeau-choix"
+        },
+        "qc": {
+          "at": "2026-12-23T21:06:57+01:00",
+          "ok": true,
+          "problems": [],
+          "trimStartSec": 1.8,
+          "duration": 65.1,
+          "sizeMB": 66.34,
+          "sha256": "6a2af1ad1381ca73d7cff62761dba4b0451df9aa6ac5d5028598942f8a8fbc64"
+        }
+      },
+      "publicUrl": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-26/ZW-20261226-2.mp4",
+      "uploadCheck": "http sha256 ok",
+      "publicUrlTiktok": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-26/ZW-20261226-2-tt.mp4",
+      "uploadCheckTiktok": "http sha256 ok",
+      "captions": {
+        "tiktok": {
+          "text": "Last place is out every 12 seconds ⏱️\n\nWho did you pick? 👇\n\n#zoowars #territorywar #satisfying #animalbattle #whowouldwin"
+        },
+        "youtube": {
+          "title": "Which Animal Conquers the Map?",
+          "text": "Power-ups, freezes and paint bombs: who will control the whole map?\nWho did you pick? Tell us in the comments!\n\n#shorts #zoowars #territorywar #satisfying"
+        },
+        "at": "2026-12-23T21:08:02+01:00"
+      }
     },
     "ZW-20261226-3": {
       "id": "ZW-20261226-3",
@@ -24591,12 +24715,30 @@
       "slot": 3,
       "time": "16:00",
       "game": "arena2d",
-      "status": "validated",
+      "status": "scheduled",
       "plan": {
         "winner": null,
         "theme": "hot"
       },
-      "posts": {},
+      "posts": {
+        "tiktok": {
+          "status": "scheduled",
+          "dueAt": "2026-12-26T15:00:00.000Z",
+          "payload": "buffer/2026-12-26/ZW-20261226-3.tiktok.payload.json",
+          "mode": "live",
+          "at": "2026-12-23T21:08:16+01:00",
+          "bufferPostId": "6b2c2a430af4bcbb625d4700",
+          "bufferStatus": "scheduled",
+          "recordedAt": "2026-12-23T21:08:42+01:00",
+          "simulated": false
+        },
+        "youtube": {
+          "status": "skipped",
+          "dueAt": "2026-12-26T16:00:00+01:00",
+          "experiment": "T8-youtube-2-shorts-par-jour",
+          "at": "2026-12-23T21:08:16+01:00"
+        }
+      },
       "history": [
         {
           "at": "2026-12-23T20:49:18+01:00",
@@ -24613,6 +24755,18 @@
           "from": "produced",
           "to": "validated",
           "note": "qc ok"
+        },
+        {
+          "at": "2026-12-23T21:08:04+01:00",
+          "from": "validated",
+          "to": "uploaded",
+          "note": "http sha256 ok"
+        },
+        {
+          "at": "2026-12-23T21:08:42+01:00",
+          "from": "uploaded",
+          "to": "scheduled",
+          "note": "tiktok 6b2c2a430af4bcbb625d4700 / youtube skipped"
         }
       ],
       "selection": {
@@ -24675,22 +24829,42 @@
         ]
       },
       "approvedFile": "approved/2026-12-26/ZW-20261226-3.mp4",
-      "fiche": "approved/2026-12-26/ZW-20261226-3.json"
+      "fiche": "approved/2026-12-26/ZW-20261226-3.json",
+      "tiktokCut": {
+        "file": "approved/2026-12-26/ZW-20261226-3-tt.mp4",
+        "experiment": "T3-tiktok-debut-action",
+        "overlay": {
+          "text": "PICK YOUR ANIMAL ↓",
+          "seconds": 2,
+          "experiment": "T9-tiktok-bandeau-choix"
+        },
+        "qc": {
+          "at": "2026-12-23T21:07:42+01:00",
+          "ok": true,
+          "problems": [],
+          "trimStartSec": 1.8,
+          "duration": 59.8,
+          "sizeMB": 65,
+          "sha256": "6ff673077e0f154722bf53df8a7717e8ddde129423218623cad1cf35ae2ccf47"
+        }
+      },
+      "publicUrl": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-26/ZW-20261226-3.mp4",
+      "uploadCheck": "http sha256 ok",
+      "publicUrlTiktok": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-26/ZW-20261226-3-tt.mp4",
+      "uploadCheckTiktok": "http sha256 ok",
+      "captions": {
+        "tiktok": {
+          "text": "Run! The bomb is coming 🏃💨\n\nDid your animal survive? 👇\n\n#zoowars #hotpotato #simulation #whowouldwin #satisfying"
+        },
+        "youtube": {
+          "title": "Hot Potato Chase – Pick Your Animal",
+          "text": "A Zoo Wars hot potato chase: tag, run, and pray the bomb is not in your hands at zero.\nWho did you pick? Tell us in the comments!\n\n#shorts #zoowars #hotpotato #simulation"
+        },
+        "at": "2026-12-23T21:08:04+01:00"
+      }
     }
   },
   "captionsUsed": [
-    "2t|Every Hit Steals a Tile! Color War",
-    "yte|New Zoo Wars battle every day.",
-    "tth2|One animal wins. Pick yours NOW 👇",
-    "3h|Zoo Wars: infection edition 🟢",
-    "ttq|Did your animal survive? 👇",
-    "3t|Animal Infection – Last One Clean Wins",
-    "yte|Did your pick make it to the final duel?",
-    "tth2|Lock in your pick 👇 then watch till the end",
-    "2h|Every tile counts 🟩",
-    "ttq|Who did you pick? 👇",
-    "2t|Who Will Own the Map? Animal Territory War",
-    "yte|Did your pick survive the cuts?",
     "tth2|Pick your animal NOW 👇 only one survives",
     "2h|Tag, run, explode 💥",
     "ttq|Did you guess the winner?",
@@ -24768,7 +24942,19 @@
     "2h|Only one color survives 🎨",
     "ttq|Who deserved to win?",
     "2t|Color War: Which Color Takes the Board?",
-    "yte|Did your pick survive the cuts?"
+    "yte|Did your pick survive the cuts?",
+    "3h|Last one clean wins 🏆",
+    "ttq|Call your winner in the comments 👇",
+    "3t|Zoo Wars: Infection Showdown",
+    "yte|Did your pick make it to the final duel?",
+    "2h|Last place is out every 12 seconds ⏱️",
+    "ttq|Who did you pick? 👇",
+    "2t|Which Animal Conquers the Map?",
+    "yte|Who did you pick? Tell us in the comments!",
+    "2h|Run! The bomb is coming 🏃💨",
+    "ttq|Did your animal survive? 👇",
+    "2t|Hot Potato Chase – Pick Your Animal",
+    "yte|Who did you pick? Tell us in the comments!"
   ],
-  "updatedAt": "2026-12-23T21:05:00+01:00"
+  "updatedAt": "2026-12-23T21:08:42+01:00"
 }
