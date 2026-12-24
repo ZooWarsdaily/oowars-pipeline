@@ -30,3 +30,10 @@
 2026-12-24T17:59:25+01:00 [publisher] ZW-20261226-2: youtube slot 19:00 is SKIPPED (regle-1-short-par-jour) — no Buffer post
 2026-12-24T17:59:25+01:00 [orchestrator] plan: D+1 2026-12-25 complete | D+2 2026-12-26 complete | D+3 2026-12-27 not complete -> produce nothing
 2026-12-24T17:59:25+01:00 [monitor] check 2026-12-25: OK (6/6) {"issues":0,"actions":0}
+2026-12-24T20:47:35+01:00 [orchestrator] plan: D+1 2026-12-25 complete | D+2 2026-12-26 complete | D+3 2026-12-27 not complete -> produce nothing
+2026-12-24T20:48:04+01:00 [monitor] check 2026-12-25: OK (6/6) {"issues":0,"actions":0}
+2026-12-24T20:48:17+01:00 [publisher] ZW-20261224-1: tiktok published
+2026-12-24T20:48:17+01:00 [publisher] ZW-20261224-1: youtube published
+2026-12-24T20:48:17+01:00 [publisher] ZW-20261224-2: tiktok published
+2026-12-24T20:48:17+01:00 [publisher] ZW-20261224-3: tiktok published
+2026-12-24T20:48:40+01:00 [analytics] snapshot: 221 posts with metrics stored
