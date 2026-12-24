@@ -23545,7 +23545,7 @@
       "slot": 2,
       "time": "19:00",
       "game": "arena2d",
-      "status": "uploaded",
+      "status": "scheduled",
       "plan": {
         "winner": null,
         "theme": "color"
@@ -23563,16 +23563,10 @@
           "simulated": false
         },
         "youtube": {
-          "status": "error",
+          "status": "skipped",
           "dueAt": "2026-12-24T19:00:00+01:00",
-          "payload": "buffer/2026-12-24/ZW-20261224-2.youtube.payload.json",
-          "mode": "live",
-          "at": "2026-12-23T20:52:38+01:00",
-          "recordedAt": "2026-12-23T20:52:52+01:00",
-          "simulated": false,
-          "problems": [
-            "no Buffer post id in the answer"
-          ]
+          "experiment": "regle-1-short-par-jour",
+          "at": "2026-12-24T17:59:25+01:00"
         }
       },
       "history": [
@@ -23597,6 +23591,12 @@
           "from": "validated",
           "to": "uploaded",
           "note": "http sha256 ok"
+        },
+        {
+          "at": "2026-12-24T17:59:25+01:00",
+          "from": "uploaded",
+          "to": "scheduled",
+          "note": "skipped youtube"
         }
       ],
       "selection": {
@@ -24018,19 +24018,21 @@
       "tiktokCut": {
         "file": "approved/2026-12-25/ZW-20261225-1-tt.mp4",
         "experiment": "T3-tiktok-debut-action",
-        "overlay": {
-          "text": "PICK YOUR ANIMAL ↓",
-          "seconds": 2,
-          "experiment": "T9-tiktok-bandeau-choix"
-        },
+        "mode": "trim",
+        "parts": [
+          [
+            1.8,
+            66.1
+          ]
+        ],
+        "coverMs": 3000,
         "qc": {
-          "at": "2026-12-22T21:10:58+01:00",
+          "at": "2026-12-24T17:35:13+01:00",
           "ok": true,
           "problems": [],
-          "trimStartSec": 1.8,
           "duration": 64.3,
           "sizeMB": 78.21,
-          "sha256": "d9e9dcca4b382a18b08429382a378a2810f96a2043582c499d3ef19b4fde71ac"
+          "sha256": "28c99cc34e9be1e16d7d18a28e56eaab3ecb37e735491a539bbf9d5a88d8e8de"
         }
       },
       "publicUrl": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-25/ZW-20261225-1.mp4",
@@ -24054,7 +24056,7 @@
       "slot": 2,
       "time": "19:00",
       "game": "arena2d",
-      "status": "uploaded",
+      "status": "scheduled",
       "plan": {
         "winner": null,
         "theme": "hot"
@@ -24072,16 +24074,10 @@
           "simulated": false
         },
         "youtube": {
-          "status": "error",
+          "status": "skipped",
           "dueAt": "2026-12-25T19:00:00+01:00",
-          "payload": "buffer/2026-12-25/ZW-20261225-2.youtube.payload.json",
-          "mode": "live",
-          "at": "2026-12-22T21:13:08+01:00",
-          "recordedAt": "2026-12-22T21:13:47+01:00",
-          "simulated": false,
-          "problems": [
-            "no Buffer post id in the answer"
-          ]
+          "experiment": "regle-1-short-par-jour",
+          "at": "2026-12-24T17:59:25+01:00"
         }
       },
       "history": [
@@ -24106,6 +24102,12 @@
           "from": "validated",
           "to": "uploaded",
           "note": "http sha256 ok"
+        },
+        {
+          "at": "2026-12-24T17:59:25+01:00",
+          "from": "uploaded",
+          "to": "scheduled",
+          "note": "skipped youtube"
         }
       ],
       "selection": {
@@ -24172,19 +24174,21 @@
       "tiktokCut": {
         "file": "approved/2026-12-25/ZW-20261225-2-tt.mp4",
         "experiment": "T3-tiktok-debut-action",
-        "overlay": {
-          "text": "PICK YOUR ANIMAL ↓",
-          "seconds": 2,
-          "experiment": "T9-tiktok-bandeau-choix"
-        },
+        "mode": "trim",
+        "parts": [
+          [
+            1.8,
+            63.3
+          ]
+        ],
+        "coverMs": 3000,
         "qc": {
-          "at": "2026-12-22T21:11:53+01:00",
+          "at": "2026-12-24T17:35:45+01:00",
           "ok": true,
           "problems": [],
-          "trimStartSec": 1.8,
           "duration": 61.5,
-          "sizeMB": 65.75,
-          "sha256": "14fdd9e8b30cf15c8b6a763456d53924f13117a5cce962ab422843b81918ea64"
+          "sizeMB": 65.78,
+          "sha256": "2b408db75d42cbfb229ed473bf48d640dac1bcb9f3911ecde9eab0f77f104482"
         }
       },
       "publicUrl": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-25/ZW-20261225-2.mp4",
@@ -24326,19 +24330,21 @@
       "tiktokCut": {
         "file": "approved/2026-12-25/ZW-20261225-3-tt.mp4",
         "experiment": "T3-tiktok-debut-action",
-        "overlay": {
-          "text": "PICK YOUR ANIMAL ↓",
-          "seconds": 2,
-          "experiment": "T9-tiktok-bandeau-choix"
-        },
+        "mode": "trim",
+        "parts": [
+          [
+            1.8,
+            66.9
+          ]
+        ],
+        "coverMs": 3000,
         "qc": {
-          "at": "2026-12-22T21:12:40+01:00",
+          "at": "2026-12-24T17:36:13+01:00",
           "ok": true,
           "problems": [],
-          "trimStartSec": 1.8,
           "duration": 65.1,
-          "sizeMB": 55.58,
-          "sha256": "5435aef5b62105e03e8c0838425f7eae94604a785ee0e2e3cdc846b13f323706"
+          "sizeMB": 55.54,
+          "sha256": "7efdc7ce6cc110714f8bc0224355d0c9bec0d776b06e2cfb3be3b3a08624022c"
         }
       },
       "publicUrl": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-25/ZW-20261225-3.mp4",
@@ -24530,19 +24536,21 @@
       "tiktokCut": {
         "file": "approved/2026-12-26/ZW-20261226-1-tt.mp4",
         "experiment": "T3-tiktok-debut-action",
-        "overlay": {
-          "text": "PICK YOUR ANIMAL ↓",
-          "seconds": 2,
-          "experiment": "T9-tiktok-bandeau-choix"
-        },
+        "mode": "trim",
+        "parts": [
+          [
+            1.8,
+            56.23
+          ]
+        ],
+        "coverMs": 3000,
         "qc": {
-          "at": "2026-12-23T21:06:08+01:00",
+          "at": "2026-12-24T17:37:02+01:00",
           "ok": true,
           "problems": [],
-          "trimStartSec": 1.8,
           "duration": 54.43,
           "sizeMB": 67,
-          "sha256": "78e418ec644bc8ebc96b52807ab6f0336e3b94be8dbbb789b33490ede518a56c"
+          "sha256": "ce8567e3f33f9337507f49c0a7e3713938623229d9b28add0387e82ca9d88132"
         }
       },
       "publicUrl": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-26/ZW-20261226-1.mp4",
@@ -24566,7 +24574,7 @@
       "slot": 2,
       "time": "19:00",
       "game": "arena2d",
-      "status": "uploaded",
+      "status": "scheduled",
       "plan": {
         "winner": null,
         "theme": "terr"
@@ -24584,11 +24592,10 @@
           "simulated": false
         },
         "youtube": {
-          "status": "prepared",
+          "status": "skipped",
           "dueAt": "2026-12-26T19:00:00+01:00",
-          "payload": "buffer/2026-12-26/ZW-20261226-2.youtube.payload.json",
-          "mode": "live",
-          "at": "2026-12-23T21:08:16+01:00"
+          "experiment": "regle-1-short-par-jour",
+          "at": "2026-12-24T17:59:25+01:00"
         }
       },
       "history": [
@@ -24613,6 +24620,12 @@
           "from": "validated",
           "to": "uploaded",
           "note": "http sha256 ok"
+        },
+        {
+          "at": "2026-12-24T17:59:25+01:00",
+          "from": "uploaded",
+          "to": "scheduled",
+          "note": "skipped youtube"
         }
       ],
       "selection": {
@@ -24679,19 +24692,21 @@
       "tiktokCut": {
         "file": "approved/2026-12-26/ZW-20261226-2-tt.mp4",
         "experiment": "T3-tiktok-debut-action",
-        "overlay": {
-          "text": "PICK YOUR ANIMAL ↓",
-          "seconds": 2,
-          "experiment": "T9-tiktok-bandeau-choix"
-        },
+        "mode": "trim",
+        "parts": [
+          [
+            1.8,
+            66.9
+          ]
+        ],
+        "coverMs": 3000,
         "qc": {
-          "at": "2026-12-23T21:06:57+01:00",
+          "at": "2026-12-24T17:37:32+01:00",
           "ok": true,
           "problems": [],
-          "trimStartSec": 1.8,
           "duration": 65.1,
-          "sizeMB": 66.34,
-          "sha256": "6a2af1ad1381ca73d7cff62761dba4b0451df9aa6ac5d5028598942f8a8fbc64"
+          "sizeMB": 66.41,
+          "sha256": "6fc3b433a0cfa40213080da65fc30802f28c7fa4a87f2fa3044068fe75a6330d"
         }
       },
       "publicUrl": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-26/ZW-20261226-2.mp4",
@@ -24833,19 +24848,21 @@
       "tiktokCut": {
         "file": "approved/2026-12-26/ZW-20261226-3-tt.mp4",
         "experiment": "T3-tiktok-debut-action",
-        "overlay": {
-          "text": "PICK YOUR ANIMAL ↓",
-          "seconds": 2,
-          "experiment": "T9-tiktok-bandeau-choix"
-        },
+        "mode": "trim",
+        "parts": [
+          [
+            1.8,
+            61.6
+          ]
+        ],
+        "coverMs": 3000,
         "qc": {
-          "at": "2026-12-23T21:07:42+01:00",
+          "at": "2026-12-24T17:38:04+01:00",
           "ok": true,
           "problems": [],
-          "trimStartSec": 1.8,
           "duration": 59.8,
-          "sizeMB": 65,
-          "sha256": "6ff673077e0f154722bf53df8a7717e8ddde129423218623cad1cf35ae2ccf47"
+          "sizeMB": 65.01,
+          "sha256": "bf9b6710e75e4536d6dbc9db2fb578af93f3aea85e13df8a63f8fe9d199d4420"
         }
       },
       "publicUrl": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-26/ZW-20261226-3.mp4",
@@ -24956,5 +24973,5 @@
     "2t|Hot Potato Chase – Pick Your Animal",
     "yte|Who did you pick? Tell us in the comments!"
   ],
-  "updatedAt": "2026-12-23T21:08:42+01:00"
+  "updatedAt": "2026-12-24T17:59:25+01:00"
 }

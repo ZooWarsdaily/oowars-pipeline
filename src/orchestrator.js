@@ -72,7 +72,7 @@ function ensureMedia() {
   if (remote) { git(['fetch', 'origin', `+${cfg.media.branch}:refs/remotes/origin/${cfg.media.branch}`]); git(['worktree', 'add', MEDIA, 'origin/' + cfg.media.branch, '-B', cfg.media.branch]); }
   else { git(['worktree', 'add', '--orphan', '-b', cfg.media.branch, MEDIA]); fs.writeFileSync(path.join(MEDIA, 'README.md'), 'Public video files of Zoo Wars (used by Buffer).\n'); git(['add', '.'], MEDIA); git(['commit', '-m', 'media branch'], MEDIA); }
 }
-function publishMedia(id) {
+async function publishMedia(id) {
   const reg = L.loadRegistry(), v = reg.videos[id]; if (!v) L.die('unknown ' + id);
   if (!v.qc || !v.qc.ok || !['validated', 'uploaded'].includes(v.status)) L.die(`${id} is ${v.status}: only validated videos go online`);
   const rel = `${v.date}/${id}.mp4`, url = cfg.media.rawUrlTemplate.replace('{owner}', cfg.media.githubOwner).replace('{repo}', cfg.media.repo).replace('{branch}', cfg.media.branch).replace('{path}', rel);
@@ -82,8 +82,8 @@ function publishMedia(id) {
   const dest = path.join(MEDIA, rel); fs.mkdirSync(path.dirname(dest), { recursive: true });
   fs.copyFileSync(path.join(L.P.root, v.approvedFile), dest);
   git(['add', rel], MEDIA);
-  // test T3: TikTok-only copy that starts on the action (its own QC; never pushed if it fails)
-  const cut = require('./tiktokcut').make(id);
+  // TikTok-only copy (openings T3, T11, T12): its own QC; never pushed if it fails
+  const cut = await require('./tiktokcut').make(id);
   if (cut && cut.qc.ok) {
     const relTT = `${v.date}/${require('./tiktokcut').cutName(id)}`;
     fs.copyFileSync(path.join(L.P.root, cut.file), path.join(MEDIA, relTT));
@@ -130,7 +130,7 @@ function week() {
 }
 
 const [cmd, a] = process.argv.slice(2);
-try {
-  if (cmd === 'status') status(+a); else if (cmd === 'plan-today') planToday(); else if (cmd === 'publish-media') publishMedia(a);
+(async () => { try {
+  if (cmd === 'status') status(+a); else if (cmd === 'plan-today') planToday(); else if (cmd === 'publish-media') await publishMedia(a);
   else if (cmd === 'save') save(a); else if (cmd === 'prune-media') pruneMedia(); else if (cmd === 'week') week(); else console.log('usage: see header of src/orchestrator.js');
-} catch (e) { L.log(AG, 'FATAL ' + (e.stderr ? e.stderr.toString() : e.message)); process.exit(1); }
+} catch (e) { L.log(AG, 'FATAL ' + (e.stderr ? e.stderr.toString() : e.message)); process.exit(1); } })();

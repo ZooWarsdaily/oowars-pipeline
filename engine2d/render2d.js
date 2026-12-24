@@ -61,15 +61,16 @@ async function open(game, seed) {
 
 // step frame by frame until the winner screen has been shown for `tail` seconds
 async function play(p, fps, onFrame) {
-  const ms = 1000 / fps; let frames = 0, info = null;
+  const ms = 1000 / fps; let frames = 0, info = null; const outs = []; // outs = video time (s) of each elimination
   for (; frames < MAX_S * fps; frames++) {
     const r = await p.evaluate(([ms, cap]) => { __H.step(ms); // eslint-disable-line no-undef
       const st = { res: !!cur.res, endT, t: cur.t, out: (cur.out || []).length }; // eslint-disable-line no-undef
       if (cap) st.jpg = document.getElementById('cv').toDataURL('image/jpeg', .93); return st; }, [ms, !!onFrame]);
+    while (outs.length < r.out) outs.push(+((frames + 1) / fps).toFixed(2));
     if (onFrame) await onFrame(r.jpg, frames);
     if (r.res && r.endT > 4.6) { info = await p.evaluate(() => { const g = cur.grid, c = {}; if (g) for (const v of g) if (v >= 0) c[v] = (c[v] || 0) + 1; const v = Object.values(c).sort((a, b) => b - a), tot = v.reduce((a, b) => a + b, 0) || 1; return { winner: cur.res && (cur.res.n || null), out: (cur.out || []).length, gameT: cur.t, finalMargin: v.length > 1 ? +((v[0] - v[1]) / tot).toFixed(3) : null }; }); break; } // eslint-disable-line no-undef
   }
-  return { frames: frames + 1, seconds: (frames + 1) / fps, ...(info || { winner: null }) };
+  return { frames: frames + 1, seconds: (frames + 1) / fps, outs, ...(info || { winner: null }) };
 }
 
 (async () => {

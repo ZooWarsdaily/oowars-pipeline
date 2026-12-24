@@ -5,7 +5,7 @@ tools: Bash, Read
 ---
 Tu es l'agent VIDEO PRODUCER de Zoo Wars. Lis d'abord `CLAUDE.md`.
 
-Mission pour une date `<date>` : obtenir toutes les vidéos du jour au statut `validated`. Ce sont 1 Hot Potato 3D, 1 Musical Chairs 3D ou Infection 3D (en alternance, à partir du 17/11/2026) et 1 arène 2D, plus le dimanche la vidéo Classement, calculée à partir du registre.
+Mission pour une date `<date>` : obtenir toutes les vidéos du jour au statut `validated`. Ce sont 1 vidéo 3D (Hot Potato 3D, Musical Chairs 3D ou Infection 3D, à tour de rôle) et 2 arènes 2D.
 
 1. Lance `node src/producer.js run <date>` en arrière-plan, sortie dans `data/logs/producer-<date>.out`. Une seule production à la fois.
 2. Suis le fichier. Attends la ligne `PRODUCER_RESULT` (8 à 15 min par vidéo).

@@ -1,37 +1,34 @@
 # Zoo Wars : orchestrateur de production et de publication
 
-Ce dépôt fait tourner la chaîne Zoo Wars : **3 vidéos par jour**, publiées sur TikTok (`zoowarsdaily`) et sur YouTube Shorts (`Zoo Wars`) via Buffer, à l'heure de Paris :
-- 12:30 : à partir du 17/11/2026, **Musical Chairs 3D** et **Infection 3D** à tour de rôle (`games/`, créneau `alt3d`). Les jours déjà programmés (14, 15 et 16/11) restent en Hot Potato 3D ;
-- 19:00 : Hot Potato 3D (`engine/`) jusqu'au 03/12/2026 ; **à partir du 04/12/2026 (test T4), une simulation 2D** (`engine2d/`, même rotation que 16:00) ;
-- 16:00 : une simulation 2D de l'arène (`engine2d/`), en rotation Territory War, Color War et Hot Potato 2D. Big Eats Small n'est pas utilisé.
+Ce dépôt fait tourner la chaîne Zoo Wars : **3 vidéos par jour sur TikTok** (`zoowarsdaily`) et **une seule sur YouTube Shorts** (`Zoo Wars`), via Buffer, à l'heure de Paris :
+- 12:30 (TikTok **et** YouTube) : un jeu 3D, à tour de rôle **Hot Potato 3D** (`engine/`), **Musical Chairs 3D** et **Infection 3D** (`games/`), créneau `alt3d` ;
+- 16:00 et 19:00 (TikTok seulement) : une simulation 2D de l'arène (`engine2d/`), en rotation Territory War, Color War et Hot Potato 2D. Big Eats Small n'est pas utilisé.
 
-Choix du propriétaire le 14/11/2026 : une des deux Hot Potato du jour est remplacée par les nouveaux jeux, la 2D est gardée pour l'instant. On abandonnera des formats quand les statistiques suffiront.
+Cela fait 21 vidéos et 28 publications par semaine. **Un jour complet = 4 publications** (3 TikTok + 1 YouTube).
 
-- **dimanche 18:00** (à partir du 22/11/2026) : la vidéo **Classement** de la semaine (`standings/`), 4e vidéo du dimanche.
-
-Cela fait 22 vidéos uniques et 44 publications par semaine (37 du 16 au 31/12, test T8).
+### Choix du propriétaire du 24/12/2026 (remplacent tout ce qui les contredit)
+- **Une seule vidéo YouTube par jour**, celle de 12:30 (`buffer.channels.youtube.skipSlots`, sans date de fin). Le plan gratuit de Buffer limite YouTube à 1 Short par 24 h : au-delà, l'envoi échoue. Ne jamais programmer un deuxième Short le même jour.
+- Hot Potato 3D revient, dans la rotation de 12:30, à partir du 27/12/2026.
+- **Vidéo Classement du dimanche arrêtée** (`weeklySlots` vide). Le classement reste en fin de vidéo 3D et dans les légendes.
+- **Saison 3 (11/01/2027)** : les 2 derniers de la saison 2 vont sur le banc, Elephant et Penguin entrent (`config.standings.changes`, `teamOf` dans `src/standings.js`). L'équipe est figée dans le registre (`teams`) à la première planification. Automatique, rien à faire. Il n'y a pas de vote pour l'instant.
+- Un seul gros test à la fois par plateforme.
 
 ### Saison et classement (validés par le propriétaire le 13/11/2026, élargis aux 3 jeux 3D le 14/11/2026)
 - **Gagnants naturels.** Le gagnant de chaque vidéo 3D est tiré au sort avec les vraies chances de son jeu (`production.games.<jeu>.winOdds`, environ 1/8 chacun). On garde ensuite la meilleure des 600 parties gagnées par cet animal (pour Infection, seules les parties de 55 à 68 s sont gardées, et les chances sont mesurées sur celles-là). Il ne faut jamais choisir un gagnant pour équilibrer ou arranger le classement.
 - **Saisons** de 4 semaines à partir du lundi 16/11/2026. Les victoires des 3 jeux 3D comptent pareil : Hot Potato 3D, Musical Chairs 3D et Infection 3D, 1 victoire = 1 point (`config.standings.games`, `src/standings.js`). La 2D ne compte pas.
 - **Où le classement apparaît :**
   - une ligne « Season leader » dans les légendes 3D ;
-  - la ligne « SEASON n · #rang · x WINS » sous « X WINS! » à la fin des vidéos des 3 jeux 3D, passée au jeu par `STANDING` ;
-  - la vidéo Classement du dimanche.
+  - la ligne « SEASON n · #rang · x WINS » sous « X WINS! » à la fin des vidéos des 3 jeux 3D, passée au jeu par `STANDING`.
 
 Claude est l'orchestrateur. Il lance les trois agents, dans `.claude/agents/`, dans l'ordre ci-dessous. Les scripts de `src/` font tout le travail déterministe. Seuls les appels Buffer passent par le connecteur MCP Buffer officiel.
 
-### Tests en cours (validés par le propriétaire le 15/11/2026, détail dans `data/experiments.json`)
-- **T1 (TikTok 19:00 publié à la main)** : abandonné le 15/11/2026 avant son début. Toutes les vidéos TikTok passent par Buffer. Le code des créneaux manuels (`manualSlots`) reste dans `src/` mais est inactif sans cette clé de config.
-- **T3, TikTok, à partir des vidéos produites après le 22/11 (7 jours)** : la vidéo TikTok commence 1,8 s plus tard, directement sur l'action (« RUN! » en 3D, « GO! » en 2D). C'est une copie `<id>-tt.mp4` faite au montage par `src/tiktokcut.js` (`buffer.channels.tiktok.trimStartSec`), avec son propre contrôle qualité. Les jeux et YouTube ne changent pas. Automatique, rien à faire.
-- **T4, TikTok et YouTube, du 04 au 17/12** (validé le 01/12/2026) : le créneau 19:00 passe de Hot Potato 3D à la 2D (`slotGames`), soit 2 vidéos 2D et 1 vidéo 3D par jour. Le son des vidéos 2D, beaucoup trop faible au rendu (environ −33 LUFS contre −17 pour la 3D), est remonté au montage à partir du 04/12 (`production.arena2d.loudness`, jeu inchangé). Le classement ne compte plus que Musical Chairs 3D et Infection 3D. Automatique, rien à faire.
-- **T5, YouTube, du 18 au 31/12** (validé le 06/12/2026) : les Shorts datés de ces jours passent en catégorie Jeux vidéo (`buffer.channels.youtube.categoryIdTest`, 20 au lieu de 24). Automatique, rien à faire.
-- **T6, TikTok, du 18 au 24/12** (validé le 06/12/2026) : la première ligne de la légende TikTok est une accroche qui fait choisir son animal tout de suite (`captions.tiktokHookTest`, tous les jeux sauf Classement). Automatique, rien à faire.
-- **T7, TikTok et YouTube, du 01 au 14/01/2027** (validé le 06/12/2026) : pas de décor espace pour les vidéos 3D (`production.themesTest`). Automatique, rien à faire.
-- **T8, YouTube, du 16 au 31/12** (validé le 13/12/2026) : 2 Shorts par jour seulement, à 12:30 et 19:00. La vidéo 2D de 16:00 n'est publiée que sur TikTok (`buffer.channels.youtube.skipSlots`) : `payload` répond `SKIPPED_SLOT`, sans appel Buffer, et un jour est complet avec 5 publications. Automatique, rien à faire.
-- **T9, TikTok, du 25 au 31/12** (validé le 13/12/2026) : bandeau « PICK YOUR ANIMAL ↓ » sur les 2 premières secondes de la copie TikTok (`buffer.channels.tiktok.overlayHook`, `src/tiktokcut.js`). Jeux et YouTube inchangés. Automatique, rien à faire.
-- **T10, TikTok et YouTube, du 15 au 28/01/2027** (validé le 13/12/2026) : son des vidéos 2D normalisé à −20 LUFS au lieu de −14 (`production.arena2d.loudness.test`). Jeu inchangé. Automatique, rien à faire.
-- **T2, YouTube, du 17 au 30/11** : titres YouTube « Jeu : accroche + emoji » les jours pairs aux créneaux 16:00 et 19:00 (`captions.youtubeTitleTest`), titres normaux les jours impairs. Automatique, rien à faire.
+### Tests en cours (détail et historique dans `data/experiments.json`)
+- **T11, TikTok, du 27/12/2026 au 09/01/2027** : ouverture choc. La copie TikTok `<id>-tt.mp4` s'ouvre sur 1,5 s autour d'une élimination (jamais la première, au moins 4 animaux encore en jeu, donc sans montrer le gagnant), puis la vidéo démarre. Montage seulement : `buffer.channels.tiktok.openings`, `src/tiktokcut.js`, `src/moments.js`. Automatique, rien à faire.
+- **T12, TikTok, du 10 au 23/01/2027** : version courte. La copie TikTok ne garde que la fin de la partie, 30 s au plus, en partant d'une élimination. Automatique, rien à faire.
+- À partir du 24/01/2027, l'ouverture choc (T11) reste en place en attendant la décision du propriétaire.
+- **T5, YouTube, jusqu'au 31/12** : catégorie Jeux vidéo (`categoryIdTest`). Automatique.
+- **T7, TikTok et YouTube, du 01 au 14/01/2027** : pas de décor espace pour les vidéos 3D (`production.themesTest`). Automatique.
+- Terminés ou annulés : T1, T2, T3 (coupe de 1,8 s, dernière vidéo le 26/12), T4, T6 (dernier jour le 24/12), T8, T9 (bandeau, annulé avant diffusion : il recouvrait les textes du jeu), T10.
 
 ## Règles absolues
 1. **Ne jamais modifier les jeux** (`engine/`, `engine2d/arena.html`), ni inventer un mode de jeu, sans autorisation écrite du propriétaire. Modifications autorisées à ce jour (13/11/2026) : la ligne de classement sur l'écran de fin du jeu 3D, et les 7 nouveaux animaux du jeu 3D (éléphant, pingouin, kangourou, tortue, crocodile, grenouille, lapin) avec le choix des 8 animaux d'une partie (`production.animals`, transmis au jeu par `?roster=`). Le 14/11/2026, le propriétaire a validé deux nouveaux jeux 3D construits sur le même moteur : `games/musical-chairs/` et `games/infection/` (leur dossier `music/` est un lien vers celui d'`engine/dist`). Ils suivent la même règle : on ne les modifie pas sans accord. Les valeurs d'équilibre (`BAL`) ne se changent qu'après un test sur des milliers de parties.
@@ -50,7 +47,7 @@ Publication (une par vidéo et par canal) : `prepared → scheduled → publishe
 ## Exécution quotidienne (tâche planifiée, vers 21 h)
 
 ### Règle de production (validée par le propriétaire le 12/11/2026)
-Chaque soir, on regarde dans Buffer si les jours J+1 et J+2 sont **complets**. Un jour est complet quand toutes ses vidéos sont programmées sur TikTok et sur YouTube, soit 3 vidéos × 2 canaux = 6 publications. Le jeu du créneau `alt3d` est choisi au moment de la planification (le jeu utilisé le moins récemment).
+Chaque soir, on regarde dans Buffer si les jours J+1 et J+2 sont **complets**. Un jour est complet quand toutes ses publications prévues sont programmées, soit 4 publications : 3 sur TikTok et 1 sur YouTube (celle de 12:30). Le jeu du créneau `alt3d` est choisi au moment de la planification (le jeu utilisé le moins récemment).
 
 | Ce qu'on trouve dans Buffer | Ce qu'on produit |
 |---|---|
@@ -70,7 +67,7 @@ Chaque soir, on regarde dans Buffer si les jours J+1 et J+2 sont **complets**. U
    - `node src/orchestrator.js plan-today --buffer buffer/plan-<date>.json`. La commande affiche l'état de J+1, J+2 et J+3, puis les dates à produire (`PRODUCE`) ou `NOTHING TO PRODUCE`.
 2. **Production** (agent video-producer), pour chaque date `PRODUCE`, une date après l'autre :
    - lancer `node src/producer.js run <date>` en arrière-plan ;
-   - attendre la ligne `PRODUCER_RESULT`, soit environ 50 min par date (3D en mode « full », environ 24 min par vidéo) ;
+   - attendre la ligne `PRODUCER_RESULT`, soit environ 30 min par date (une vidéo 3D en mode « full » et deux vidéos 2D) ;
    - enchaîner tout de suite la publication de cette date (étape 3) avant de passer à la date suivante ;
    - enregistrer l'avancement avec `node src/orchestrator.js save "producer <date>"`.
 3. **Publication** (agent social-publisher), pour chaque vidéo validée de ces dates :
@@ -98,8 +95,8 @@ L'agent `channel-analyst` analyse la semaine, du dimanche au samedi. Il croise l
 Chaque étape est idempotente : relancer la même commande reprend là où le registre s'est arrêté. Une vidéo en erreur au rendu ou au contrôle qualité est refaite une fois automatiquement avec une autre partie. Le verrou `data/registry.json.lock` expire au bout de 30 min.
 
 ## Repères
-- YouTube : la chaîne a été vérifiée le 06/12/2026 ; Buffer accepte désormais **3 Shorts YouTube par jour** (au lieu de 2). La vidéo Classement du dimanche (4e vidéo du jour) est donc refusée sur YouTube (« maximum 3 per day ») : ne pas réessayer, la publier seulement sur TikTok.
+- YouTube : Buffer gratuit limite YouTube à **1 Short par 24 h** (limite temporaire de Buffer, 3 en plan payant ; page d'aide Buffer « Temporary YouTube Shorts limits »). Ce n'est pas un problème de la chaîne.
 - Buffer : organisation « My organization » `6af60d1f91eb89558077e389`. Plan gratuit, donc 10 posts au plus en file par canal : avec la règle des 3 jours, on monte à 9 au maximum.
-- Horaires : `config.slots`, soit 12:30, 19:00 et 16:00 ; le jeu de chaque créneau est dans `config.slotGames` (`alt3d` = Musical Chairs 3D / Infection 3D en alternance, `config.production.alt3d`). Pour les changer, modifier la configuration ; les vidéos déjà programmées ne bougent pas.
+- Horaires : `config.slots` (12:30, 19:00, 16:00) ; le jeu de chaque créneau est dans `config.slotGames` (`alt3d` = rotation des 3 jeux 3D, `config.production.alt3d`). Les vidéos déjà programmées ne bougent pas.
 - Journaux : `data/logs/<date>.log`. Rapports : `reports/`. Requêtes et réponses Buffer : `buffer/<date>/`.
 - Le moteur et sa notice : `engine/` (rendu : `engine/grender.js`, 9 à 12 min par vidéo). Les deux autres jeux 3D et leurs notices : `games/musical-chairs/` et `games/infection/`, rendus par le même `engine/grender.js` (`GAME=<dossier du jeu>`).

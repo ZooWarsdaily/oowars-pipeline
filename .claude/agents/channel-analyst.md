@@ -22,6 +22,9 @@ Tu es l'agent CHANNEL ANALYST de Zoo Wars. Lis d'abord `CLAUDE.md` et `config/co
 4. **Tests en cours** : lis `data/experiments.json`, qui liste les tests validés par le propriétaire et appliqués. Les vidéos TikTok publiées à la main (test T1, statut `manual` ou `published` avec `manual: true` dans le registre) ne sont pas dans Buffer : relève leurs stats dans TikTok Studio. Pour T2, la variante de titre est dans `captions.youtube.titleVariant` du registre.
 
 ## 2. Analyse (règles d'honnêteté)
+- **Vues TikTok** : elles avancent par paliers communs à toutes les vidéos d'un même jour (environ 220 ou 720), quel que soit le jeu. Juge les tests TikTok sur le visionnage moyen et la part regardée en entier, pas sur les vues. Pour T12 (vidéos plus courtes), compare la part regardée en entier et le visionnage rapporté à la durée.
+- **YouTube** : une seule vidéo par jour (choix du propriétaire, 24/12/2026). Ne propose pas d'en publier plus tant que Buffer gratuit limite à 1 Short par 24 h.
+- **Un seul gros test à la fois par plateforme.**
 - Compare les vidéos à âge égal : vues à 48 h (`views48h`) quand elles existent.
 - Raisonne en **médianes**, pas en moyennes : une vidéo virale fausse tout. Donne toujours le nombre de vidéos (n) derrière chaque chiffre.
 - Avec moins de 4 vidéos dans un groupe, parle d'une **piste**, pas d'une conclusion.

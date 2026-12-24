@@ -27,7 +27,9 @@
       "indicateur": "mediane des vues a 48 h YouTube et part 'ont continue de regarder'",
       "seuil": "on garde les titres emoji si leur mediane a 48 h depasse de plus de 25 % celle des titres normaux, sur au moins 5 videos par variante",
       "mesure": "variante notee dans le registre : captions.youtube.titleVariant",
-      "statut": "en_cours"
+      "statut": "termine_perdu",
+      "bilan": "emoji 906 contre temoin 946 vues a 48 h (rapport du 28/11)",
+      "maj": "2026-12-24"
     },
     {
       "id": "T3-tiktok-debut-action",
@@ -41,7 +43,9 @@
       "reference": "semaine du 16 au 21/11 : temps moyen median 5,6 s, mediane 48 h 224 vues (n = 17)",
       "seuil": "on garde si le temps moyen median depasse 7 s ou si la mediane a 48 h depasse 280 vues, sur au moins 10 videos coupees ; sinon on supprime trimStartSec",
       "mesure": "registre : tiktokCut et publicUrlTiktok ; les URL Buffer finissent par -tt.mp4",
-      "statut": "en_cours"
+      "statut": "termine_perdu",
+      "bilan": "seuil jamais atteint (6,0 s, 234 vues) ; arret apres les videos du 26/12, remplace par T11",
+      "maj": "2026-12-24"
     },
     {
       "id": "T4-plus-de-2d-19h",
@@ -55,7 +59,9 @@
       "reference": "Hot Potato 3D a 19:00 du 17 au 30/11 : YouTube mediane 48 h ~906, TikTok 192 vues et 4,7 s",
       "seuil": "on garde si la mediane 48 h YouTube a 19:00 atteint 1 000 vues (+10 %) sur au moins 6 Shorts, sans baisse des vues TikTok a 19:00 ; sinon on remet hot-potato-3d a 19:00",
       "effet_classement": "le classement de la saison ne repose plus que sur Musical Chairs 3D et Infection 3D (1 video 3D par jour au lieu de 2)",
-      "statut": "en_cours"
+      "statut": "termine_perdu",
+      "bilan": "perdu sur YouTube (709 vues, seuil 1 000). Choix du proprietaire du 24/12 : 19:00 reste en 2D, TikTok seulement ; Hot Potato 3D revient dans la rotation de 12:30",
+      "maj": "2026-12-24"
     },
     {
       "id": "T5-youtube-categorie-gaming",
@@ -68,7 +74,7 @@
       "indicateur": "mediane des vues a 48 h des Shorts YouTube, part 'ont continue de regarder' (Studio)",
       "reference": "semaine du 29/11 au 05/12 : mediane 48 h 938 vues (n = 9)",
       "seuil": "on garde si la mediane a 48 h depasse 1 125 vues (+20 %) sur au moins 10 Shorts ; sinon retour a 24",
-      "statut": "planifie"
+      "statut": "en_cours"
     },
     {
       "id": "T6-tiktok-accroche-choix-immediat",
@@ -82,7 +88,9 @@
       "reference": "semaine du 29/11 au 05/12 : visionnage moyen median 6,1 s (n = 21), mediane 48 h 219 vues (n = 15)",
       "seuil": "on garde si le visionnage moyen median depasse 7,5 s ou si la mediane a 48 h depasse 260 vues, sur au moins 15 videos",
       "mesure": "registre : captions.tiktok.hookVariant = 'test'",
-      "statut": "planifie"
+      "statut": "en_cours",
+      "bilan": "dernier jour le 24/12 ; bilan au rapport du 27/12",
+      "maj": "2026-12-24"
     },
     {
       "id": "T7-sans-decor-espace",
@@ -108,7 +116,9 @@
       "reference": "semaine du 06 au 12/12 : 11 613 vues YouTube, 14 Shorts publies sur 21, 7 refus",
       "seuil": "on garde si 0 Short refuse et au moins 11 600 vues YouTube par semaine sur 2 semaines ; sinon retour a 3 creneaux",
       "note": "chevauche la fin de T4 et T5 sur YouTube : correction de diffusion, T5 se lit sur 2 Shorts par jour",
-      "statut": "planifie"
+      "statut": "termine_perdu",
+      "bilan": "remplace le 24/12 par une regle permanente : 1 seul Short par jour, a 12:30",
+      "maj": "2026-12-24"
     },
     {
       "id": "T9-tiktok-bandeau-choix",
@@ -122,7 +132,9 @@
       "reference": "semaine du 06 au 12/12 : visionnage moyen median 6,8 s (n = 21), mediane 226 vues (n = 22)",
       "seuil": "on garde si le visionnage moyen median depasse 7,5 s ou si la mediane a 48 h depasse 260 vues, sur au moins 15 videos",
       "mesure": "registre : tiktokCut.overlay",
-      "statut": "planifie"
+      "statut": "annule",
+      "bilan": "annule le 24/12 avant diffusion : le bandeau recouvrait les textes du jeu ; copies TikTok des 25 et 26/12 refaites sans bandeau",
+      "maj": "2026-12-24"
     },
     {
       "id": "T10-son-2d-moins-fort",
@@ -135,6 +147,37 @@
       "indicateur": "visionnage moyen median TikTok des videos 2D, 'ont continue de regarder' YouTube des Shorts 2D",
       "reference": "06 au 12/12 : TikTok 2D 6,8 s (n = 14), YouTube 2D 56,8 % (n = 9)",
       "seuil": "on garde -20 si le visionnage TikTok 2D depasse 8,5 s sur au moins 20 videos, sans baisse de plus de 3 points sur YouTube ; sinon retour a -14",
+      "statut": "annule",
+      "bilan": "annule le 24/12 (un seul gros test a la fois)",
+      "maj": "2026-12-24"
+    },
+    {
+      "id": "T11-tiktok-ouverture-choc",
+      "plateforme": "tiktok",
+      "valide_le": "2026-12-24",
+      "debut": "2026-12-27",
+      "fin_prevue": "2027-01-09",
+      "hypothese": "toutes les videos decrochent a 0:01 sur une presentation statique ; s'ouvrir sur une elimination donne une raison de rester",
+      "changement": "config.buffer.channels.tiktok.openings, mode teaser : 1,5 s autour d'une elimination (au moins 4 animaux encore en jeu), puis la video depuis 0,6 s (3D) ou 1,8 s (2D) ; montage seulement",
+      "indicateur": "visionnage moyen median (Buffer) et part regardee en entier (TikTok Studio), 3D et 2D separees",
+      "reference": "15/11 au 19/12 : 4,5 s en 3D (n = 56), 6,6 s en 2D (n = 50)",
+      "seuil": "on garde si le visionnage moyen median progresse d'au moins 25 % (5,7 s en 3D ou 8,3 s en 2D) sur au moins 10 videos par famille",
+      "mesure": "registre : tiktokCut.mode = teaser",
+      "statut": "planifie"
+    },
+    {
+      "id": "T12-tiktok-version-courte",
+      "plateforme": "tiktok",
+      "valide_le": "2026-12-24",
+      "debut": "2027-01-10",
+      "fin_prevue": "2027-01-23",
+      "hypothese": "moins de 1 % des spectateurs vont au bout d'une minute ; une fin de partie de 20 a 30 s est regardee en entier plus souvent, ce qui aide la diffusion",
+      "changement": "openings, mode short : fin de la partie, 30 s au plus, depuis une elimination ; YouTube garde la version complete",
+      "indicateur": "part regardee en entier (TikTok Studio), visionnage moyen, vues",
+      "reference": "T11 (27/12 au 09/01)",
+      "seuil": "on garde si la part regardee en entier depasse 5 % sans baisse du visionnage moyen, sur au moins 20 videos",
+      "mesure": "registre : tiktokCut.mode = short",
+      "note": "sous une minute, les videos ne sont pas remunerables par TikTok : a revoir a l'approche des 10 000 abonnes",
       "statut": "planifie"
     }
   ],

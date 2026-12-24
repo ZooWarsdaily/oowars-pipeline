@@ -123,7 +123,7 @@ function payload(id, ch) {
   const c = v.captions[ch];
   const req = {
     channelId: chan.id, schedulingType: 'automatic', mode: 'customScheduled', dueAt, text: c.text,
-    assets: [{ video: { url: ch === 'tiktok' && v.publicUrlTiktok && v.tiktokCut && v.tiktokCut.qc && v.tiktokCut.qc.ok ? v.publicUrlTiktok : v.publicUrl, metadata: ch === 'tiktok' ? { thumbnailOffset: 3000 } : {} } }],
+    assets: [{ video: { url: ch === 'tiktok' && v.publicUrlTiktok && v.tiktokCut && v.tiktokCut.qc && v.tiktokCut.qc.ok ? v.publicUrlTiktok : v.publicUrl, metadata: ch === 'tiktok' ? { thumbnailOffset: (v.publicUrlTiktok && v.tiktokCut && v.tiktokCut.coverMs) || 3000 } : {} } }],
     metadata: ch === 'youtube'
       ? { youtube: { type: 'short', title: c.title, categoryId: ytCategory(chan, v.date), madeForKids: chan.madeForKids, privacy: chan.privacy, notifySubscribers: true } }
       : {},

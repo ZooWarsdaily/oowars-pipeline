@@ -21,14 +21,15 @@ function rosterOf(v) { return (v.plan && v.plan.roster) || ['lion', 'tiger', 'be
 const GAMES = cfg.production.games || { [cfg.production.game]: { dir: 'engine/dist', name: 'Hot Potato 3D', winOdds: cfg.production.winOdds } };
 const is3d = g => !!GAMES[g];
 const gameDir = g => path.join(L.P.root, (GAMES[g] || GAMES[cfg.production.game]).dir);
-function drawWinner(game) {
-  const odds = (GAMES[game] && GAMES[game].winOdds) || cfg.production.winOdds || {}, a = cfg.production.animals, w = a.map(x => odds[x] || 12.5), tot = w.reduce((p, q) => p + q, 0);
+function drawWinner(game, team) {
+  const odds = (GAMES[game] && GAMES[game].winOdds) || cfg.production.winOdds || {}, a = team, w = a.map(x => odds[x] || 12.5), tot = w.reduce((p, q) => p + q, 0);
   let r = crypto.randomBytes(4).readUInt32BE(0) / 2 ** 32 * tot;
   for (let i = 0; i < a.length; i++) { r -= w[i]; if (r < 0) return a[i]; }
   return a[a.length - 1];
 }
 function plan(date) {
   return L.withRegistry(reg => {
+    const team = require('./standings').teamFor(date, reg, true); // the 8 animals of the season
     const all = Object.values(reg.videos).filter(v => v.status !== 'error' || v.plan);
     const count = (k, f) => { const c = {}; for (const x of cfg.production[k]) c[x] = 0; for (const v of all) if (v.plan && c[v.plan[f]] !== undefined) c[v.plan[f]]++; return c; };
     const ids = [];
@@ -64,13 +65,13 @@ function plan(date) {
       // natural winners (owner's choice, 13/11/2026): the winner is DRAWN AT RANDOM with the game's own odds (about 1/8 each),
       // then the best game won by that animal is kept. Keeping "the best of 600" whoever wins would favour some characters
       // (test of 13/11: gorilla 24 %, panda 1 %), so the draw keeps the standings fair.
-      const winner = cfg.production.naturalWinners ? drawWinner(game) : cfg.production.animals.filter(a => !sameDay.some(v => v.plan.winner === a) && !lastWinners.includes(a)).sort((a, b) => wc[a] - wc[b] || Math.random() - .5)[0]
-        || cfg.production.animals.sort((a, b) => wc[a] - wc[b])[0];
+      const winner = cfg.production.naturalWinners ? drawWinner(game, team) : team.filter(a => !sameDay.some(v => v.plan.winner === a) && !lastWinners.includes(a)).sort((a, b) => wc[a] - wc[b] || Math.random() - .5)[0]
+        || team.slice().sort((a, b) => wc[a] - wc[b])[0];
       // natural winners (owner's choice, 13/11/2026): the simulation decides who wins, the best game is kept whoever wins
       // test T7 (validated by the owner on 06/12/2026): production.themesTest = { experiment, from, to, themes } replaces the decor list for videos dated in [from, to]
       const tT = cfg.production.themesTest, themes = tT && tT.themes && date >= tT.from && date <= tT.to ? tT.themes : cfg.production.themes;
       const theme = themes.filter(t => !sameDay.some(v => v.plan.theme === t)).sort((a, b) => tc[a] - tc[b] || Math.random() - .5)[0];
-      reg.videos[id] = { id, date, slot: s, time: sl.time, game, status: 'planned', plan: { winner, theme, roster: cfg.production.animals.slice() }, posts: {}, history: [{ at: L.nowParisISO(), to: 'planned' }] };
+      reg.videos[id] = { id, date, slot: s, time: sl.time, game, status: 'planned', plan: { winner, theme, roster: team.slice() }, posts: {}, history: [{ at: L.nowParisISO(), to: 'planned' }] };
       L.log(AG, `planned ${id}`, { slot: sl.time, game, theme, winner: cfg.production.naturalWinners ? 'random draw' : winner });
     }
     return ids;

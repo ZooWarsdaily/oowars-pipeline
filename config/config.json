@@ -16,17 +16,48 @@
       "tiktok": {
         "id": "6af60dc162b70b94b00d05a1",
         "name": "zoowarsdaily",
-        "trimStartSec": 1.8,
-        "trimExperiment": "T3-tiktok-debut-action",
-        "_trim_help": "test T3 valide par le proprietaire le 22/11/2026 : la copie TikTok (<id>-tt.mp4) commence 1,8 s plus tard, sur l'action (RUN! en 3D, GO! en 2D). Montage apres le rendu, jeux inchanges, YouTube garde le fichier valide, video Classement exclue. Supprimer trimStartSec pour arreter.",
-        "overlayHook": {
-          "experiment": "T9-tiktok-bandeau-choix",
-          "from": "2026-12-25",
-          "to": "2026-12-31",
-          "text": "PICK YOUR ANIMAL ↓",
-          "seconds": 2,
-          "_help": "test T9 valide le 13/12/2026 : bandeau texte sur les 2 premieres secondes de la copie TikTok (src/tiktokcut.js), jeux et YouTube inchanges, video Classement exclue. Ne s'applique que si la copie TikTok est faite (trimStartSec present). Supprimer cette cle pour arreter."
-        }
+        "openings": [
+          {
+            "experiment": "T3-tiktok-debut-action",
+            "from": "2026-11-25",
+            "to": "2026-12-26",
+            "mode": "trim",
+            "trimStartSec": 1.8
+          },
+          {
+            "experiment": "T11-tiktok-ouverture-choc",
+            "from": "2026-12-27",
+            "to": "2027-01-09",
+            "mode": "teaser",
+            "teaserBefore": 0.9,
+            "teaserAfter": 0.6,
+            "resumeAtSec": 0.6,
+            "coverMs": 2500,
+            "resumeAt2dSec": 1.8,
+            "coverMs2d": 950
+          },
+          {
+            "experiment": "T12-tiktok-version-courte",
+            "from": "2027-01-10",
+            "to": "2027-01-23",
+            "mode": "short",
+            "leadSec": 0.8,
+            "maxSec": 30,
+            "coverMs": 1500
+          },
+          {
+            "experiment": "T11-tiktok-ouverture-choc",
+            "from": "2027-01-24",
+            "mode": "teaser",
+            "teaserBefore": 0.9,
+            "teaserAfter": 0.6,
+            "resumeAtSec": 0.6,
+            "coverMs": 2500,
+            "resumeAt2dSec": 1.8,
+            "coverMs2d": 950
+          }
+        ],
+        "_openings_help": "debut de la copie TikTok selon la date (src/tiktokcut.js), valide par le proprietaire le 24/12/2026. T3 arrete apres le 26/12, T9 (bandeau) annule. A partir du 24/01/2027, l'ouverture choc reste en place en attendant la decision du proprietaire. YouTube et jeux inchanges."
       },
       "youtube": {
         "id": "6af611d662b70b94b00d5648",
@@ -42,13 +73,14 @@
         "madeForKids": false,
         "privacy": "public",
         "skipSlots": {
-          "experiment": "T8-youtube-2-shorts-par-jour",
-          "from": "2026-12-16",
-          "to": "2026-12-31",
+          "experiment": "regle-1-short-par-jour",
+          "from": "2026-12-24",
+          "to": "2099-12-31",
           "times": [
-            "16:00"
+            "16:00",
+            "19:00"
           ],
-          "_help": "test T8 valide le 13/12/2026 : pas de Short YouTube pour la video 2D de 16:00 (la limite quotidienne refusait 1 Short sur 3) ; TikTok inchange. Supprimer cette cle pour revenir a 3 Shorts par jour."
+          "_help": "choix du proprietaire le 24/12/2026 (remplace T8) : une seule video YouTube par jour, celle de 12:30. Buffer gratuit limite YouTube a 1 Short par 24 h ; au-dela, l'envoi echoue."
         }
       }
     }
@@ -104,14 +136,7 @@
         "targetLUFS": -14,
         "truePeak": -1.5,
         "from": "2026-12-04",
-        "_help": "test T4 (01/12/2026) : le son des videos 2D (musique + bruitages, environ -33 LUFS au rendu) est remonte a -14 LUFS au montage, le niveau de lecture de TikTok et YouTube. Jeu inchange. Supprimer cette cle pour arreter.",
-        "test": {
-          "experiment": "T10-son-2d-moins-fort",
-          "from": "2027-01-15",
-          "to": "2027-01-28",
-          "targetLUFS": -20,
-          "_help": "test T10 valide le 13/12/2026 : videos 2D datees du 15 au 28/01/2027 normalisees a -20 LUFS au lieu de -14 (montage seulement, jeu inchange). Supprimer cette cle pour annuler."
-        }
+        "_help": "test T4 (01/12/2026) : le son des videos 2D (musique + bruitages, environ -33 LUFS au rendu) est remonte a -14 LUFS au montage, le niveau de lecture de TikTok et YouTube. Jeu inchange. Supprimer cette cle pour arreter."
       },
       "_help": "1 video 2D par jour, en rotation Territory War / Color War / Hot Potato 2D (Big Eats Small exclu) ; le jeu le moins recemment utilise passe en premier"
     },
@@ -223,10 +248,11 @@
     },
     "alt3d": {
       "rotation": [
+        "hot-potato-3d",
         "musical-chairs-3d",
         "infection-3d"
       ],
-      "_help": "creneau alt3d : le jeu utilise le moins recemment passe en premier"
+      "_help": "creneau alt3d (12:30) : le jeu utilise le moins recemment passe en premier ; Hot Potato 3D y revient le 27/12/2026 (choix du proprietaire, 24/12/2026)"
     }
   },
   "qc": {
@@ -285,21 +311,14 @@
     "arena2d",
     "arena2d"
   ],
-  "_slots_help": "un creneau par video du jour (heure de Paris) ; slotGames dit quel jeu va dans chaque creneau. alt3d = Musical Chairs 3D et Infection 3D a tour de role (choix du proprietaire, 14/11/2026 : une des deux Hot Potato du jour remplacee, la 2D gardee). Test T4 valide le 01/12/2026 : a partir du 04/12 le creneau 19:00 passe de Hot Potato 3D a la 2D (2 videos 2D + 1 video 3D par jour). Pour annuler : remettre \"hot-potato-3d\" en 2e position.",
+  "_slots_help": "un creneau par video du jour (heure de Paris) ; slotGames dit quel jeu va dans chaque creneau. 12:30 = alt3d (Hot Potato 3D, Musical Chairs 3D, Infection 3D a tour de role), 19:00 et 16:00 = 2D. YouTube ne recoit que la video de 12:30.",
   "productionRule": "J+1 et J+2 complets : rien ; seul J+1 complet : produire J+2 et J+3 ; seul J+2 complet : J+1 et J+3 ; aucun : J+1, J+2, J+3 (voir orchestrator.js plan-today)",
   "studio": {
     "youtube": "https://studio.youtube.com/channel/UCSpSNPtpl-3rwvnmnQglhoA",
     "tiktok": "https://www.tiktok.com/tiktokstudio/content",
     "_help": "lus en lecture seule par channel-analyst via le navigateur integre (connexion faite par le proprietaire le 12/11/2026)"
   },
-  "weeklySlots": [
-    {
-      "weekday": 0,
-      "time": "18:00",
-      "game": "standings",
-      "_help": "dimanche 18:00 : video Classement (4e video du dimanche)"
-    }
-  ],
+  "weeklySlots": [],
   "standings": {
     "season1Start": "2026-11-16",
     "seasonWeeks": 4,
@@ -309,6 +328,17 @@
       "hot-potato-3d",
       "musical-chairs-3d",
       "infection-3d"
-    ]
-  }
+    ],
+    "changes": {
+      "3": {
+        "out": 2,
+        "in": [
+          "elephant",
+          "penguin"
+        ]
+      }
+    },
+    "_changes_help": "choix du proprietaire le 24/12/2026 : au debut de la saison 3 (11/01/2027), les 2 derniers de la saison 2 vont sur le banc, Elephant et Penguin entrent (src/standings.js teamOf)"
+  },
+  "_weeklySlots_help": "video Classement du dimanche arretee le 24/12/2026 (choix du proprietaire) ; le classement reste en fin de video 3D et dans les legendes"
 }

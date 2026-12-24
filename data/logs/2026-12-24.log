@@ -1,0 +1,32 @@
+2026-12-24T17:35:13+01:00 [tiktokcut] ZW-20261225-1: TikTok trim [[1.8,66.1]] ok []
+2026-12-24T17:35:45+01:00 [tiktokcut] ZW-20261225-2: TikTok trim [[1.8,63.3]] ok []
+2026-12-24T17:36:13+01:00 [tiktokcut] ZW-20261225-3: TikTok trim [[1.8,66.9]] ok []
+2026-12-24T17:37:02+01:00 [tiktokcut] ZW-20261226-1: TikTok trim [[1.8,56.23]] ok []
+2026-12-24T17:37:32+01:00 [tiktokcut] ZW-20261226-2: TikTok trim [[1.8,66.9]] ok []
+2026-12-24T17:38:04+01:00 [tiktokcut] ZW-20261226-3: TikTok trim [[1.8,61.6]] ok []
+2026-12-24T17:51:12+01:00 [tiktokcut] ZW-20261225-1: TikTok teaser [[16.33,17.83],[0.6,66.1]] ok []
+2026-12-24T17:52:16+01:00 [tiktokcut] ZW-20261226-1: TikTok teaser [[28.57,30.07],[0.6,56.23]] ok []
+2026-12-24T17:52:51+01:00 [tiktokcut] ZW-20261225-2: TikTok teaser [[34.9,36.4],[0.6,63.3]] ok []
+2026-12-24T17:53:28+01:00 [tiktokcut] ZW-20261226-2: TikTok teaser [[25.37,26.87],[0.6,66.9]] ok []
+2026-12-24T17:54:07+01:00 [tiktokcut] ZW-20261225-1: TikTok short [[41.73,66.1]] ok []
+2026-12-24T17:54:27+01:00 [tiktokcut] ZW-20261225-2: TikTok short [[35,63.3]] ok []
+2026-12-24T17:55:15+01:00 [tiktokcut] ZW-20261226-1: TikTok short [[28.67,56.23]] ok []
+2026-12-24T17:56:58+01:00 [tiktokcut] ZW-20261225-1: TikTok teaser [[16.33,17.83],[0.6,66.1]] ok []
+2026-12-24T17:58:02+01:00 [tiktokcut] ZW-20261226-1: TikTok teaser [[28.57,30.07],[0.6,56.23]] ok []
+2026-12-24T17:58:38+01:00 [tiktokcut] ZW-20261225-2: TikTok teaser [[24.33,25.83],[1.8,63.3]] ok []
+2026-12-24T17:58:38+01:00 [producer] planned ZW-20261227-1 {"slot":"12:30","game":"hot-potato-3d","theme":"jungle","winner":"random draw"}
+2026-12-24T17:58:38+01:00 [producer] planned ZW-20261227-2 {"slot":"19:00","game":"color"}
+2026-12-24T17:58:38+01:00 [producer] planned ZW-20261227-3 {"slot":"16:00","game":"terr"}
+2026-12-24T17:58:39+01:00 [producer] planned ZW-20270111-1 {"slot":"12:30","game":"musical-chairs-3d","theme":"ice","winner":"random draw"}
+2026-12-24T17:58:39+01:00 [producer] planned ZW-20270111-2 {"slot":"19:00","game":"hot"}
+2026-12-24T17:58:39+01:00 [producer] planned ZW-20270111-3 {"slot":"16:00","game":"color"}
+2026-12-24T17:58:39+01:00 [producer] planned ZW-20270112-1 {"slot":"12:30","game":"infection-3d","theme":"jungle","winner":"random draw"}
+2026-12-24T17:58:39+01:00 [producer] planned ZW-20270112-2 {"slot":"19:00","game":"terr"}
+2026-12-24T17:58:39+01:00 [producer] planned ZW-20270112-3 {"slot":"16:00","game":"hot"}
+2026-12-24T17:58:51+01:00 [producer] ZW-20270111-1: 600 games simulated in 8s, 74 valid with the planned winner
+2026-12-24T17:58:51+01:00 [producer] ZW-20270111-1: best seed 2246225576 score 32.08 {"tags":9,"dur":59.15}
+2026-12-24T17:59:25+01:00 [publisher] ZW-20261224-2: youtube slot 19:00 is SKIPPED (regle-1-short-par-jour) — no Buffer post
+2026-12-24T17:59:25+01:00 [publisher] ZW-20261225-2: youtube slot 19:00 is SKIPPED (regle-1-short-par-jour) — no Buffer post
+2026-12-24T17:59:25+01:00 [publisher] ZW-20261226-2: youtube slot 19:00 is SKIPPED (regle-1-short-par-jour) — no Buffer post
+2026-12-24T17:59:25+01:00 [orchestrator] plan: D+1 2026-12-25 complete | D+2 2026-12-26 complete | D+3 2026-12-27 not complete -> produce nothing
+2026-12-24T17:59:25+01:00 [monitor] check 2026-12-25: OK (6/6) {"issues":0,"actions":0}
