@@ -10,7 +10,8 @@ Cela fait 21 vidéos et 28 publications par semaine. **Un jour complet = 4 publi
 - **Une seule vidéo YouTube par jour**, celle de 12:30 (`buffer.channels.youtube.skipSlots`, sans date de fin). Le plan gratuit de Buffer limite YouTube à 1 Short par 24 h : au-delà, l'envoi échoue. Ne jamais programmer un deuxième Short le même jour.
 - Hot Potato 3D revient, dans la rotation de 12:30, à partir du 27/12/2026.
 - **Vidéo Classement du dimanche arrêtée** (`weeklySlots` vide). Le classement reste en fin de vidéo 3D et dans les légendes.
-- **Saison 3 (11/01/2027)** : les 2 derniers de la saison 2 vont sur le banc, Elephant et Penguin entrent (`config.standings.changes`, `teamOf` dans `src/standings.js`). L'équipe est figée dans le registre (`teams`) à la première planification. Automatique, rien à faire. Il n'y a pas de vote pour l'instant.
+- **Animaux au hasard** : à partir du 27/12/2026, chaque vidéo 3D tire 8 animaux au hasard parmi les 15 (`production.randomTeams`, `drawTeam` dans `src/standings.js`). Le tirage favorise légèrement ceux qui ont le moins joué dans la saison, pour que le classement reste juste. L'équipe est figée dans le plan de la vidéo. Il n'y a plus de banc ni de vote. Automatique, rien à faire.
+- **Version 2 des six jeux** en production à partir des vidéos du 27/12/2026 (accord du propriétaire le 24/12/2026).
 - Un seul gros test à la fois par plateforme.
 
 ### Saison et classement (validés par le propriétaire le 13/11/2026, élargis aux 3 jeux 3D le 14/11/2026)

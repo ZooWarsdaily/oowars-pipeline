@@ -29,7 +29,6 @@ function drawWinner(game, team) {
 }
 function plan(date) {
   return L.withRegistry(reg => {
-    const team = require('./standings').teamFor(date, reg, true); // the 8 animals of the season
     const all = Object.values(reg.videos).filter(v => v.status !== 'error' || v.plan);
     const count = (k, f) => { const c = {}; for (const x of cfg.production[k]) c[x] = 0; for (const v of all) if (v.plan && c[v.plan[f]] !== undefined) c[v.plan[f]]++; return c; };
     const ids = [];
@@ -58,6 +57,7 @@ function plan(date) {
         game = rot.slice().sort((a, b) => lastUse(a).localeCompare(lastUse(b)) || rot.indexOf(a) - rot.indexOf(b))[0];
       }
       if (!is3d(game)) L.die('unknown game ' + game + ' in config.slotGames');
+      const team = require('./standings').drawTeam(date, reg); // the 8 animals of this video, drawn at random
       const hp = Object.values(reg.videos).filter(v => is3d(v.game));
       const lastWinners = hp.sort((a, b) => (a.id < b.id ? 1 : -1)).slice(0, 4).map(v => v.plan && v.plan.winner);
       const wc = count('animals', 'winner'), tc = count('themes', 'theme');
@@ -204,7 +204,7 @@ function standingLine(v) {
   try {
     const S = require('./standings'), w = v.plan.winner || v.selection.metrics.winner, st = S.standings(S.pubTime(v));
     if (!st || !w) return '';
-    const wins = st.table.find(r => r.animal === w).wins + 1, above = st.table.filter(r => r.animal !== w && r.wins > wins).length, tied = st.table.some(r => r.animal !== w && r.wins === wins);
+    const wins = ((st.table.find(r => r.animal === w) || {}).wins || 0) + 1, above = st.table.filter(r => r.animal !== w && r.wins > wins).length, tied = st.table.some(r => r.animal !== w && r.wins === wins);
     return `SEASON ${st.season} · ${tied ? 'TIED ' : ''}#${above + 1} · ${wins} WIN${wins > 1 ? 'S' : ''}`;
   } catch (e) { L.log(AG, 'standing line skipped: ' + e.message); return ''; }
 }
