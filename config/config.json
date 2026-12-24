@@ -143,23 +143,23 @@
     "_quality_help": "full = 3D rendu a pleine resolution (plus net, environ 24 min par video) ; fast = 2/3 de la resolution puis agrandi (environ 15 min). Choisi : full, le 13/11/2026, pour reduire le flou apres publication.",
     "naturalWinners": true,
     "winOdds": {
-      "bear": 12.2,
-      "bull": 13.6,
-      "fox": 12.5,
-      "gorilla": 11.3,
-      "lion": 12.6,
-      "panda": 11.5,
-      "tiger": 13.0,
-      "wolf": 13.4,
-      "elephant": 12.5,
-      "penguin": 12.5,
-      "kangaroo": 12.5,
-      "turtle": 12.5,
-      "crocodile": 12.5,
-      "frog": 12.5,
-      "rabbit": 12.5
+      "bear": 12.8,
+      "bull": 11.1,
+      "fox": 13.7,
+      "gorilla": 14.9,
+      "lion": 12.4,
+      "panda": 13.6,
+      "tiger": 12.7,
+      "wolf": 12.8,
+      "elephant": 10.9,
+      "penguin": 12.7,
+      "kangaroo": 13.1,
+      "turtle": 13.1,
+      "crocodile": 11,
+      "frog": 12.6,
+      "rabbit": 10
     },
-    "_winOdds_help": "chances naturelles de victoire mesurees sur 4000 parties (13/11/2026) ; le gagnant de chaque video 3D est tire au sort avec ces chances",
+    "_winOdds_help": "chances naturelles de la version 2 du jeu, mesurees le 24/12/2026 avec 8 animaux tires au hasard parmi les 15 (3000 parties) ; le gagnant est tire au sort dans l'equipe de la video avec ces chances",
     "pool": [
       "lion",
       "tiger",
@@ -177,73 +177,73 @@
       "frog",
       "rabbit"
     ],
-    "rosterNote": "animals = the 8 that play (frozen in each video's plan). Any 8 of pool; balanced so each wins ~1/8 in any team (tested 13/11/2026).",
+    "rosterNote": "animals = les 8 d'origine (avant le 27/12/2026) ; depuis, voir randomTeams. L'equipe est figee dans le plan de chaque video.",
     "games": {
       "hot-potato-3d": {
         "name": "Hot Potato 3D",
         "dir": "engine/dist",
         "_winOdds": "production.winOdds",
         "winOdds": {
-          "bear": 12.2,
-          "bull": 13.6,
-          "fox": 12.5,
-          "gorilla": 11.3,
-          "lion": 12.6,
-          "panda": 11.5,
-          "tiger": 13.0,
-          "wolf": 13.4,
-          "elephant": 12.5,
-          "penguin": 12.5,
-          "kangaroo": 12.5,
-          "turtle": 12.5,
-          "crocodile": 12.5,
-          "frog": 12.5,
-          "rabbit": 12.5
+          "bear": 12.8,
+          "bull": 11.1,
+          "fox": 13.7,
+          "gorilla": 14.9,
+          "lion": 12.4,
+          "panda": 13.6,
+          "tiger": 12.7,
+          "wolf": 12.8,
+          "elephant": 10.9,
+          "penguin": 12.7,
+          "kangaroo": 13.1,
+          "turtle": 13.1,
+          "crocodile": 11,
+          "frog": 12.6,
+          "rabbit": 10
         }
       },
       "musical-chairs-3d": {
         "name": "Musical Chairs 3D",
         "dir": "games/musical-chairs",
         "winOdds": {
-          "lion": 13.2,
-          "tiger": 12.9,
-          "bear": 11.8,
-          "wolf": 12.8,
-          "gorilla": 10.6,
-          "fox": 11.5,
-          "bull": 13.2,
-          "panda": 14.0,
-          "elephant": 12.5,
-          "penguin": 12.5,
-          "kangaroo": 12.5,
-          "turtle": 12.5,
-          "crocodile": 12.5,
-          "frog": 12.5,
-          "rabbit": 12.5
+          "lion": 12.9,
+          "tiger": 14.2,
+          "bear": 12.6,
+          "wolf": 12.4,
+          "gorilla": 10.8,
+          "fox": 12.6,
+          "bull": 12.8,
+          "panda": 12.8,
+          "elephant": 13.3,
+          "penguin": 12.8,
+          "kangaroo": 12.9,
+          "turtle": 11.8,
+          "crocodile": 10.9,
+          "frog": 12.3,
+          "rabbit": 12.1
         },
-        "_help": "chances mesurees sur 5000 parties avec les 8 animaux d'origine (14/11/2026)"
+        "_help": "chances naturelles de la version 2 du jeu, mesurees le 24/12/2026 avec 8 animaux tires au hasard parmi les 15 (5985 parties) ; le gagnant est tire au sort dans l'equipe de la video avec ces chances"
       },
       "infection-3d": {
         "name": "Infection 3D",
         "dir": "games/infection",
         "winOdds": {
-          "lion": 12.3,
-          "tiger": 12.6,
-          "bear": 10.8,
-          "wolf": 13.6,
-          "gorilla": 11.9,
-          "fox": 12.1,
-          "bull": 12.0,
-          "panda": 14.8,
-          "elephant": 12.5,
-          "penguin": 12.5,
-          "kangaroo": 12.5,
-          "turtle": 12.5,
-          "crocodile": 12.5,
-          "frog": 12.5,
+          "lion": 11.4,
+          "tiger": 11.6,
+          "bear": 11.4,
+          "wolf": 9.5,
+          "gorilla": 14,
+          "fox": 14.8,
+          "bull": 14.4,
+          "panda": 15.2,
+          "elephant": 11.8,
+          "penguin": 13.1,
+          "kangaroo": 14.4,
+          "turtle": 12,
+          "crocodile": 9.8,
+          "frog": 11.8,
           "rabbit": 12.5
         },
-        "_help": "chances mesurees sur 1600 parties de 55 a 68 s (les seules utilisables) avec les 8 animaux d'origine (14/11/2026)"
+        "_help": "chances naturelles de la version 2 du jeu, mesurees le 24/12/2026 avec 8 animaux tires au hasard parmi les 15 (1839 parties de 55 a 78 s) ; le gagnant est tire au sort dans l'equipe de la video avec ces chances"
       }
     },
     "alt3d": {
@@ -253,6 +253,10 @@
         "infection-3d"
       ],
       "_help": "creneau alt3d (12:30) : le jeu utilise le moins recemment passe en premier ; Hot Potato 3D y revient le 27/12/2026 (choix du proprietaire, 24/12/2026)"
+    },
+    "randomTeams": {
+      "from": "2026-12-27",
+      "_help": "choix du proprietaire le 24/12/2026 : chaque video 3D tire 8 animaux au hasard parmi les 15 de production.pool (src/standings.js drawTeam). Remplace l'entree d'Elephant et Penguin prevue pour la saison 3. Supprimer cette cle pour revenir aux 8 d'origine."
     }
   },
   "qc": {
@@ -328,17 +332,7 @@
       "hot-potato-3d",
       "musical-chairs-3d",
       "infection-3d"
-    ],
-    "changes": {
-      "3": {
-        "out": 2,
-        "in": [
-          "elephant",
-          "penguin"
-        ]
-      }
-    },
-    "_changes_help": "choix du proprietaire le 24/12/2026 : au debut de la saison 3 (11/01/2027), les 2 derniers de la saison 2 vont sur le banc, Elephant et Penguin entrent (src/standings.js teamOf)"
+    ]
   },
   "_weeklySlots_help": "video Classement du dimanche arretee le 24/12/2026 (choix du proprietaire) ; le classement reste en fin de video 3D et dans les legendes"
 }

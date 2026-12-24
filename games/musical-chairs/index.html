@@ -193,7 +193,7 @@ function createGame(seed,opts){opts=opts||{};
   const rnd=RNG(seed),KS=opts.kinds||KINDS,N=KS.length,BL=opts.bal||BAL;
   const G={seed,t:0,vt:0,pt:0,phase:'intro',sub:'',animals:[],carrier:-1,R:RINGS[3],Rc:RINGS[3],ev:[],order:[],tags:0,roundTags:[],winner:null,done:false,
     bomb:{on:false,pos:[0,20,0],phase:0,hop:null,fuse:0,max:1},rings:[null,{k:1,alive:true,warn:0,ft:-1},{k:2,alive:true,warn:0,ft:-1},{k:3,alive:true,warn:0,ft:-1}],
-    round:0,seats:[],gone:[],music:false,mdur:0,lane:5,loser:-1,rs:0};
+    round:0,seats:[],gone:[],fk:-1,fkT:0,fakes:null,sb:0,music:false,mdur:0,lane:5,loser:-1,rs:0};
   const kinds=KS.slice();for(let i=N-1;i>0;i--){const j=rnd()*(i+1)|0;[kinds[i],kinds[j]]=[kinds[j],kinds[i]]}
   const fx=Math.sin(CAM0),fz=Math.cos(CAM0),rx=fz,rz=-fx;
   for(let i=0;i<N;i++){const row=i<4?0:1,c=(i%4-1.5)*1.2+(row?.6:0)-.3,dp=row?-1.45:1.0,T=TRAIT[kinds[i]];G.animals.push({k:kinds[i],i,row,sc:SIZE[kinds[i]],p:[fx*dp+rx*c,fz*dp+rz*c],v:[0,0],yaw:CAM0,ph:rnd()*6,sq:1,y:0,alive:true,out:null,
@@ -211,7 +211,11 @@ function createGame(seed,opts){opts=opts||{};
       G.seats.forEach((s,i)=>{const an=a0+i/n*TAU;s.tp=[Math.sin(an)*SEAT_RING[n],Math.cos(an)*SEAT_RING[n]]})}
     for(const s of G.seats){s.by=-1;s.res=-1}
     G.lane=SEAT_RING[n]+2.05;for(const a of al){a.safe=false;a.seat=-1;a.tgt=-1;a.shell=0}
-    G.phase='chase';G.sub='walk';G.pt=0;G.music=true;G.rs=0;G.mdur=G.round===1?4.3+rnd()*1.2:al.length===2?2.8+rnd()*2.2:2.2+rnd()*2.9;emit('mgo',{r:G.round})}
+    G.phase='chase';G.sub='walk';G.pt=0;G.music=true;G.rs=0;G.mdur=G.round===1?4.3+rnd()*1.2:al.length===2?2.8+rnd()*2.2:2.2+rnd()*2.9;
+    // v2: twice per game, the music hesitates and starts again: a false alarm
+    if(!G.fakes){const r=[2,3,4,5,6,7].slice(0,N-2);for(let i=r.length-1;i>0;i--){const j=rnd()*(i+1)|0;[r[i],r[j]]=[r[j],r[i]]}G.fakes=r.slice(0,2)}
+    G.fk=-1;G.fkT=0;G.sb=.24;if(G.fakes.includes(G.round)){G.fk=1+rnd()*.9;G.mdur=G.fk+.55+.8+rnd()*1.5}
+    emit('mgo',{r:G.round})}
   function kick(){const C=G.animals[G.loser],p=head(C),l=Math.hypot(C.p[0],C.p[1])||1;
     C.alive=false;C.place=alive().length+1;let kind=rnd()*3|0;if(opts.void&&kind===0)kind=2;
     C.out={kind,t:0,p:[C.p[0],C.y,C.p[1]],p0:[C.p[0],C.y+1,C.p[1]],v:kind===2?[0,9,0]:[C.p[0]/l*6.5,13,C.p[1]/l*6.5],r:0,rv:7+rnd()*4,splash:0,sx:(rnd()-.5)*.5,sy:rnd()*.3,gone:false};
@@ -235,7 +239,10 @@ function createGame(seed,opts){opts=opts||{};
     // ---- phases ----
     if(G.phase==='intro'){if(G.pt>=INTRO)startRound()}
     else if(G.phase==='chase'){
-      if(G.sub==='walk'){if(G.pt>=G.mdur){G.sub='rush';G.pt=0;G.music=false;emit('mstop',{r:G.round});
+      if(G.sub==='walk'){
+        if(G.fk>0&&G.pt>=G.fk){G.fk=-1;G.fkT=.5;G.music=false;emit('fake',{});for(const a of alive()){a.shock=.3;a.sq=.8}}
+        else if(G.fkT>0){G.fkT-=d;if(G.fkT<=0){G.music=true;emit('fakeend',{})}}
+        if(G.pt>=G.mdur){G.sub='rush';G.pt=0;G.music=false;emit('mstop',{r:G.round});
           for(const a of alive()){a.rt=(a.T.react*(.5+rnd()*1.1)+(a.T.rv?rnd()*a.T.rv:0))/a.bal;a.tgt=-1;a.think=0;a.run=0;a.shock=.22;a.chg=0;a.sl=0}}}
       else if(G.sub==='rush'){const free=G.seats.filter(s=>s.by<0);
         if(G.pt>4.5&&free.length){for(const s of free){let b=null,bd=1e9;for(const a of alive())if(!a.safe){const dd=dist(a.p,s.p);if(dd<bd){bd=dd;b=a}}if(b){s.by=b.i;b.safe=true;b.seat=G.seats.indexOf(s);b.leap=null;emit('sit',{i:b.i})}}}
@@ -259,7 +266,7 @@ function createGame(seed,opts){opts=opts||{};
       if(walk||(rush&&a.rt>0)){ // dancing around the cushions (those who have not understood yet keep dancing)
         const lr=G.lane+(a.T.lane||0),er=clamp(lr-r,-1.5,1.5);dx=a.p[1]/r+a.p[0]/r*er*1.3;dz=-a.p[0]/r+a.p[1]/r*er*1.3;sp=2.55*a.wn*(rush?.6:1);a.dance=true;
         for(const o of A){if(o===a||!o.alive)continue;const ox=a.p[0]-o.p[0],oz=a.p[1]-o.p[1],od=Math.hypot(ox,oz)||1;if(od<1.7){dx+=ox/od*(1.7-od)*1.1;dz+=oz/od*(1.7-od)*1.1}}
-        if(rush)a.rt-=d}
+        if(rush)a.rt-=d;if(walk&&G.fkT>0){sp=0;dx=dz=0;a.dance=false}}
       else if(rush&&!a.safe){a.run+=d;a.think-=d;
         if(a.think<=0||a.tgt<0||G.seats[a.tgt].by>=0||(G.seats[a.tgt].res>=0&&G.seats[a.tgt].res!==a.i)){a.think=.15;let best=-1,bs=1e9;
           G.seats.forEach((s,j)=>{if(s.by>=0||(s.res>=0&&s.res!==a.i))return;const dd=dist(a.p,s.p);let cl=0;for(const o of A)if(o!==a&&o.alive&&!o.safe&&o.rt<=0&&o.tgt===j&&dist(o.p,s.p)<dd-.3)cl++;
@@ -308,9 +315,10 @@ function createGame(seed,opts){opts=opts||{};
       a.mood=cheer||a.relief>0||(a.safe&&!late)?'happy':a.shock>0?'scared':late&&a.i===G.loser?'uhoh':rush&&a.rt<=0?(freeN<=1?'scared':'evil'):'normal';a.cheer=cheer;
     }
   };
-  // one video frame: slow motion right after each elimination, and when the last cushion is being fought for
-  G.scale=()=>G.phase==='boom'&&G.pt<(G.final?.3:.16)?.2:G.duel&&G.phase==='chase'&&G.sub==='rush'&&G.animals.some(a=>a.alive&&!a.safe&&a.rt<=0&&G.seats[0]&&Math.hypot(a.p[0]-G.seats[0].p[0],a.p[1]-G.seats[0].p[1])<1.6)?.4:1;
-  G.advance=function(dt){G.vt+=dt;G.step(dt*G.scale())};
+  // one video frame: slow motion when somebody is about to take the last free cushion (v2: every round), right after each elimination, and when the last cushion is being fought for
+  const lastSeat=()=>{if(G.phase!=='chase'||G.sub!=='rush'||G.sb<=0)return false;const fr=G.seats.filter(s=>s.by<0);return fr.length===1&&G.animals.some(a=>a.alive&&!a.safe&&a.rt<=0&&dist(a.p,fr[0].p)<1.15)};
+  G.scale=()=>lastSeat()?.4:G.phase==='boom'&&G.pt<(G.final?.3:.16)?.2:G.duel&&G.phase==='chase'&&G.sub==='rush'&&G.animals.some(a=>a.alive&&!a.safe&&a.rt<=0&&G.seats[0]&&Math.hypot(a.p[0]-G.seats[0].p[0],a.p[1]-G.seats[0].p[1])<1.6)?.4:1;
+  G.advance=function(dt){G.vt+=dt;const s=G.scale();if(lastSeat())G.sb-=dt*s;G.step(dt*s)};
   return G;
 }
 /* Play a whole game without drawing it: winner, length, number of shoves. */
@@ -659,6 +667,7 @@ const trunkBall=new Mesh().s('sphere',0,0,0,1,1,1,'#7f97aa').build(gl),trunkTip=
 const bombMesh=new Mesh().s('sphere',0,0,0,.46,.46,.46,'#15151b').s('cyl',0,.36,0,.17,.16,.17,'#3c3c48').s('cyl',0,.5,0,.04,.26,.04,'#d2ab70',0,M4.RZ(-.25)).build(gl);
 const FUSE_TIP=[.07,.76,0];
 const seatM=new Mesh().s('sphere',0,.2,0,.68,.25,.68,'#e8364f').s('sphere',0,.27,0,.52,.21,.52,'#ff6078').s('sphere',0,.45,0,.11,.06,.11,'#ffd23f').build(gl);
+const seatGold=new Mesh().s('sphere',0,.2,0,.68,.25,.68,'#e09a10',.1).s('sphere',0,.27,0,.52,.21,.52,'#ffd23f',.25).s('sphere',0,.45,0,.13,.08,.13,'#fff3c0',.5).build(gl); // v2: the last cushion is golden
 const ringM=new Mesh().add(sector(.78,1,0,TAU,.03,48),M4.id(),'#fff0c0',1).build(gl);
 const markM=new Mesh().add(sector(.72,1,0,TAU,.02,40),M4.id(),'#ff2a1a',1).build(gl);
 
@@ -867,6 +876,8 @@ function fxStep(dt){
     else if(e.type==='warn'){AUD.play('warn');V.note={t:'THE FLOOR IS FALLING!',life:1.8,max:1.8}}
     else if(e.type==='fall'){AUD.play('fall');V.shake=Math.max(V.shake,.6)}
     else if(e.type==='mgo'){AUD.play('mgo');if(e.r===1){V.note={t:'DANCE!',life:.9,max:.9,big:true};AUD.play('hook')}}
+    else if(e.type==='fake'){AUD.play('mstop');AUD.play('scratch')}
+    else if(e.type==='fakeend'){AUD.play('mgo');V.note={t:'FAKE!',life:.7,max:.7,big:true}}
     else if(e.type==='mstop'){AUD.play('mstop');AUD.play('scratch');V.note={t:'STOP!',life:.7,max:.7,big:true,red:true};V.flash=.45;V.shake=Math.max(V.shake,.3)}
     else if(e.type==='sit'){const a=A[e.i];AUD.play('sit');V.pops.push({p:[a.p[0],.7,a.p[1]],life:.7});for(let i=0;i<8;i++){const an=i/8*TAU;V.smoke.push({p:[a.p[0],.2,a.p[1]],v:[Math.cos(an)*2.6,.5,Math.sin(an)*2.6],life:.4,max:.4,s:.24,sh:.95,al:.35})}}
     else if(e.type==='shove'){const h=G.head(A[e.to]);V.pops.push({p:h,life:.7});V.bangs.push({i:e.to,life:.55});V.shake=Math.max(V.shake,.4);AUD.play('bump')}
@@ -930,13 +941,20 @@ function fxStep(dt){
   for(const p of V.conf){p.life-=d;p.v[1]-=9*d;p.v=mulS(p.v,Math.max(0,1-1.4*d));p.p=add(p.p,mulS(p.v,d))}V.conf=V.conf.filter(p=>p.life>0);
   V.shake=Math.max(0,V.shake-dt*1.9);V.flash=Math.max(0,V.flash-dt*4.5);
   V.duelCard=Math.max(0,V.duelCard-dt);if(V.note&&(V.note.life-=dt)<=0)V.note=null;
+  // names: everybody at the start, then only the animals in danger and the last ones
+  A.forEach((a,i)=>{const s=V.an[i],w=(a.alive&&(G.vt<INTRO+3||(G.sub==='late'&&a.i===G.loser)||(G.sub==='rush'&&!a.safe&&G.seats.filter(s=>s.by<0).length<=1)||(A.filter(o=>o.alive).length<=3&&G.phase!=='boom')))?1:0;s.nm=s.nm===undefined?1:s.nm+(w-s.nm)*Math.min(1,dt*7)});
   // ---- camera director ----
   V.Rv+=(Math.min(7.8,G.lane+2.7)-V.Rv)*Math.min(1,dt*1.5);
   const z=f*f,duel=G.duel&&G.phase!=='win',D=(4.4+1.78*V.Rv)*(duel?.84:1);
   let th=-.5+G.vt*.085+(duel?G.pt*.0:0),dist=D*.98,hgt=D*(duel?.86:1),at=[0,.3,0],fov=.95,off=2.6*V.Rv/7,rate=3.5;
   if(G.phase==='intro'){const u=G.vt/INTRO,dd=lerp(11.4,10.2,u),fx=Math.sin(CAM0),fz=Math.cos(CAM0);V.cam.eye=[fx*dd,lerp(9.6,8.6,u),fz*dd];V.cam.at=[0,1.2,0];V.cam.fov=.9;return}
-  else if(G.phase==='chase'){const rush=G.sub!=='walk';fov=rush?.84:.95;if(G.sub==='late'){const L=A[G.loser].p;at=lerp3([0,.3,0],[L[0],.8,L[1]],.6);fov=.68;rate=7}else if(rush)rate=6}
-  else if(G.phase==='boom'){const o=A[G.order[G.order.length-1]].out,v=o.kind===1?G.boomAt:o.p,u=ease(clamp((G.pt-.4)/1.0,0,1));at=lerp3([v[0]*.6,clamp(v[1]*.45,.8,7),v[2]*.6],[0,.3,0],u);fov=lerp(.74,.95,u);rate=6}
+  else if(G.phase==='chase'){const al=A.filter(a=>a.alive),free=G.seats.filter(s=>s.by<0),rush=G.sub==='rush';
+    if(G.seats.length===1&&fr()<.5){const s=G.seats[0].p,an=fr()*TAU;V.parts.push({p:[s[0]+Math.cos(an)*.9,.3+fr()*.6,s[1]+Math.sin(an)*.9],v:[0,1.3+fr(),0],life:.6,max:.6,s:.1+fr()*.1,c:[1,.85,.3],drag:1,g:0,grow:0})}
+    if(G.sub==='late'){const o=A[G.loser];camGo(camFit([o.p,G.seats.reduce((b,s)=>Math.hypot(s.p[0]-o.p[0],s.p[1]-o.p[1])<Math.hypot(b[0]-o.p[0],b[1]-o.p[1])?s.p:b,[99,99])],th,11),dt,5);return}
+    const pts=rush&&free.length<=2?al.filter(a=>!a.safe).map(a=>a.p).concat(free.map(s=>s.p)):al.map(a=>a.p).concat(G.seats.map(s=>[s.p[0],s.p[1],.5]));
+    camGo(camFit(pts,th,12),dt,rush?3.2:2.4);return}
+  else if(0){const rush=G.sub!=='walk';fov=rush?.84:.95;if(G.sub==='late'){const L=A[G.loser].p;at=lerp3([0,.3,0],[L[0],.8,L[1]],.6);fov=.68;rate=7}else if(rush)rate=6}
+  else if(G.phase==='boom'){const o=A[G.order[G.order.length-1]].out,v=o.kind===1?G.boomAt:o.p,u=ease(clamp((G.pt-.4)/1.0,0,1));at=lerp3([v[0]*.6,clamp(v[1]*.45,.8,7),v[2]*.6],[0,.3,0],u);fov=lerp(.74,.95,u);rate=6;dist*=.84;hgt*=.84}
   else if(G.phase==='win'){const w=G.winner;th=G.vt*.55;dist=6.6;hgt=3.9;at=[w.p[0],1.5,w.p[1]];
     const e2=[w.p[0]+Math.sin(th)*dist,hgt,w.p[1]+Math.cos(th)*dist],k2=Math.min(1,dt*4);V.cam.eye=lerp3(V.cam.eye,e2,k2);V.cam.at=lerp3(V.cam.at,at,k2);V.cam.fov=lerp(V.cam.fov,.85,k2);return}
   at=[at[0]-Math.sin(th)*off,at[1],at[2]-Math.cos(th)*off];
@@ -944,6 +962,17 @@ function fxStep(dt){
   if(G.vt<=dt*1.5){V.cam.eye=eye;V.cam.at=at}
   V.cam.eye=lerp3(V.cam.eye,eye,k);V.cam.at=lerp3(V.cam.at,at,k);V.cam.fov=lerp(V.cam.fov,fov,k);
 }
+/* ---- v2 framing: the camera fits the animals that matter (focus) instead of the whole platform ---- */
+const FIT_FOV=.95,FIT_EL=.8;
+function camFit(pts,th,minD){const tv=Math.tan(FIT_FOV/2),tx=tv*W/H*.9,ty=tv*.53,ce=Math.cos(FIT_EL),se=Math.sin(FIT_EL),dir=[Math.sin(th)*ce,se,Math.cos(th)*ce],r=[Math.cos(th),0,-Math.sin(th)],u=[-Math.sin(th)*se,ce,-Math.cos(th)*se];
+  let m=[0,.8,0],D=0;const P=[];for(const p of pts){P.push([p[0],0,p[1]],[p[0],p[2]||3.1,p[1]])}
+  for(let k=0;k<3;k++){let x0=1e9,x1=-1e9,y0=1e9,y1=-1e9;for(const p of P){const q=sub(p,m),z=1+0*k,x=dot(q,r),y=dot(q,u),c=D?D/(D-dot(q,dir)):1;x0=Math.min(x0,x*c);x1=Math.max(x1,x*c);y0=Math.min(y0,y*c);y1=Math.max(y1,y*c)}
+    m=add(m,add(mulS(r,(x0+x1)/2),mulS(u,(y0+y1)/2)));D=0;for(const p of P){const q=sub(p,m),g=dot(q,dir);D=Math.max(D,(Math.abs(dot(q,r))+.95)/tx+g,Math.abs(dot(q,u))/ty+g)}}
+  D=clamp(D,minD||11,1.39*(4.4+1.78*V.Rv));return{eye:add(m,mulS(dir,D)),at:m}}
+// the focus list is refreshed at most every .7 s (or when `key` changes), so the camera never jitters
+function focusOf(key,dt,make){V.ft=(V.ft||0)-dt;if(V.fk!==key||V.ft<=0||!V.fs){V.fk=key;V.ft=.7;V.fs=make()}return V.fs}
+function camGo(fr,dt,rate){const k=Math.min(1,dt*rate);V.cam.eye=lerp3(V.cam.eye,fr.eye,k);V.cam.at=lerp3(V.cam.at,fr.at,k);V.cam.fov=lerp(V.cam.fov,FIT_FOV,k)}
+const near2=(a,b)=>Math.hypot(a.p[0]-b.p[0],a.p[1]-b.p[1]);
 const CHAR={spec:.35,add:[-4,-4,-4]};
 function drawParts(F,body,head,face,op,armL,armR,footL,footR){E.draw(F.body,body,op);E.draw(F.head,head,op);E.draw(face,head);E.draw(F.foot,footL,op);E.draw(F.foot,footR,op);E.draw(F.arm,armL,op);E.draw(F.arm,armR,op)}
 function drawAnimal(a,sh,late){
@@ -1019,7 +1048,7 @@ function render(){
       else if(r.warn>0&&r.warn<1.2)m=M4.T((V.rr()-.5)*.06,(V.rr()-.5)*.05,(V.rr()-.5)*.06);
       E.draw(t.mesh,m,{add:[warn,warn*.05,0]})}}
   const shl=[];for(const a of A)drawAnimal(a,shl,false);
-  for(const st of G.seats){const tk=st.by>=0,free=!G.music&&G.phase==='chase'&&!tk,b=free?1+.07*Math.sin(vt*16):1;E.draw(seatM,M4.mulN(M4.T(st.p[0],0,st.p[1]),M4.S(b*1.25,tk?.8:1.15,b*1.25)),{spec:.3,add:free?[.3,.25,.05]:[0,0,0]})}
+  for(const st of G.seats){const tk=st.by>=0,free=!G.music&&G.phase==='chase'&&!tk,b=free?1+.07*Math.sin(vt*16):1;const gd=G.seats.length===1,gz=gd?1.25:1;E.draw(gd?seatGold:seatM,M4.mulN(M4.T(st.p[0],0,st.p[1]),M4.RY(gd?vt*1.5:0),M4.S(b*1.25*gz,(tk?.8:1.15)*gz,b*1.25*gz)),{spec:gd?1.1:.3,add:free?[.3,.25,.05]:[0,0,0]})}
   for(const st of G.gone){if(st.t>.7)continue;const u=st.t/.7;E.draw(seatM,M4.mulN(M4.T(st.p[0],u*5,st.p[1]),M4.RY(u*10),M4.RX(u*4),M4.S(1-u*.9)),{spec:.3})}
   if(B.on){const m=bombMatrix();E.draw(bombMesh,m,{spec:1.1,add:[.95*pl*f,.03*pl*f,.01]});if(B.pos[1]<6)shl.push([BLOB,M4.mul(m,M4.S(.46))])}
   E.shadows(shl);
@@ -1045,8 +1074,12 @@ function render(){
   g.imageSmoothingQuality='high';g.drawImage(glc,0,0,W,H);
   const vg=g.createRadialGradient(W/2,H*.52,H*.3,W/2,H*.52,H*.75);vg.addColorStop(0,'rgba(0,0,0,0)');vg.addColorStop(1,'rgba(6,0,8,.55)');g.fillStyle=vg;g.fillRect(0,0,W,H);
   const win=G.phase==='win',duel=G.duel;
-  if(!win)for(const a of A){if(!a.alive)continue;const front=G.phase==='intro'&&a.row===0,p=E.project(front?[a.p[0]+Math.sin(CAM0)*.75,-.15,a.p[1]+Math.cos(CAM0)*.75]:[a.p[0],a.y+3.05*a.sc+(G.carrier===a.i&&B.on?1.1:0),a.p[1]]);if(p[2]<1||p[1]<350||p[1]>1440)continue;
-    if(G.phase==='intro')txt(SPEC[a.k].n,p[0],p[1]+(a.i%2?(front?46:-46):0),46,SPEC[a.k].c);else txt(SPEC[a.k].n,p[0],p[1],clamp(40*24/p[2],30,64),SPEC[a.k].c)}
+  if(!win){const boxes=[];for(const a of A.slice().sort((p,q)=>(q.i===G.loser)-(p.i===G.loser)||q.i-p.i))if(a.alive){const intro=G.phase==='intro',al=intro?1:V.an[a.i].nm;if(al<.04)continue;
+    const front=intro&&a.row===0,p=E.project(front?[a.p[0]+Math.sin(CAM0)*.75,-.15,a.p[1]+Math.cos(CAM0)*.75]:[a.p[0],a.y+3.05*a.sc+(G.carrier===a.i&&B.on?1.25:0),a.p[1]]);if(p[2]<1||p[1]<430||p[1]>1440)continue;
+    if(intro){txt(SPEC[a.k].n,p[0],p[1]+(a.i%2?(front?46:-46):0),46,SPEC[a.k].c);continue}
+    const sz=clamp(44*20/p[2],38,68),hw=SPEC[a.k].n.length*sz*.29,x=clamp(p[0],hw+16,W-hw-16);
+    if(boxes.some(q=>Math.abs(q[0]-x)<q[2]+hw&&Math.abs(q[1]-p[1])<(q[3]+sz)*.5))continue;boxes.push([x,p[1],hw,sz]);
+    g.globalAlpha=al;txt(SPEC[a.k].n,x,p[1],sz,SPEC[a.k].c);g.globalAlpha=1}}
   for(const b of V.bangs){const a=A[b.i],p=E.project([a.p[0],a.y+3.9,a.p[1]]),u=1-b.life/.55;if(p[2]>1){g.globalAlpha=Math.min(1,b.life*5);txt('!',p[0]+70,p[1]+40-u*40,110*(1+.3*Math.sin(u*9)),'#ff3a2a',.16);g.globalAlpha=1}}
   for(const s of V.stars2){const p=E.project(s.p),u=1-s.life/.9,px=clamp(p[0],80,W-80),py=clamp(p[1],380,900),r=70*Math.sin(Math.PI*u);g.save();g.translate(px,py);g.rotate(u*2);g.fillStyle='#fff';g.globalAlpha=1-u*u;
     g.beginPath();for(let i=0;i<8;i++){const an=i/8*TAU,rr=i%2?r*.2:r;g.lineTo(Math.cos(an)*rr,Math.sin(an)*rr)}g.closePath();g.fill();g.restore();g.globalAlpha=1}

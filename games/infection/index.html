@@ -183,7 +183,7 @@ const TRAIT={
   frog:{tongue:1},                                   // The Tongue: infects from a distance with his tongue
   rabbit:{zig:1},                                    // The Zigzag: zigzags away very fast, but gets tired
 };
-const BAL={"lion":0.981,"tiger":0.979,"bear":1.089,"wolf":1.039,"gorilla":0.989,"fox":1.011,"bull":0.835,"panda":1.167,"elephant":1.165,"penguin":0.893,"kangaroo":1.039,"turtle":0.788,"crocodile":1.015,"frog":0.999,"rabbit":1.585}; // speed handicaps (when running away) tuned so that everyone wins about as often
+const BAL={"lion":0.998,"tiger":0.967,"bear":1.092,"wolf":0.956,"gorilla":1.129,"fox":1.043,"bull":0.789,"panda":1.151,"elephant":1.199,"penguin":0.815,"kangaroo":1.06,"turtle":0.786,"crocodile":1.049,"frog":0.981,"rabbit":1.769}; // speed handicaps (when running away) tuned so that everyone wins about as often
 const SIZE={lion:1.04,tiger:1,bear:1.1,wolf:.98,gorilla:1.14,fox:.9,bull:1.06,panda:1.02,elephant:1.22,penguin:.92,kangaroo:1.1,turtle:.94,crocodile:1.06,frog:.9,rabbit:.9};
 const CAM0=-.5; // camera direction at the start: the team photo faces it
 /* pace: the pack is slower than the clean animals, and speeds up while nobody gets caught.
@@ -195,7 +195,7 @@ function createGame(seed,opts){opts=opts||{};
   const rnd=RNG(seed),KS=opts.kinds||KINDS,N=KS.length,BL=opts.bal||BAL,HSP=opts.hs||HS;
   const G={seed,t:0,vt:0,pt:0,phase:'intro',animals:[],carrier:-1,R:RINGS[3],Rc:RINGS[3],ev:[],order:[],tags:0,roundTags:[],winner:null,done:false,
     bomb:{on:false,pos:[0,20,0],phase:0,hop:null,fuse:0,max:1},rings:[null,{k:1,alive:true,warn:0,ft:-1},{k:2,alive:true,warn:0,ft:-1},{k:3,alive:true,warn:0,ft:-1}],
-    round:0,goo:{on:false,pos:[0,20,0]},zero:-1,since:0,hit:0,rage:0,calmHits:0,clean:N,caught:[],gaps:[],near:0};
+    round:0,goo:{on:false,pos:[0,20,0]},zero:-1,since:0,hit:0,rage:0,calmHits:0,clean:N,caught:[],gaps:[],near:0,gapT:0,sb:0,anti:{on:false,used:false,wait:0,p:[0,0],y:0,t:0}};
   const kinds=KS.slice();for(let i=N-1;i>0;i--){const j=rnd()*(i+1)|0;[kinds[i],kinds[j]]=[kinds[j],kinds[i]]}
   const fx=Math.sin(CAM0),fz=Math.cos(CAM0),rx=fz,rz=-fx;
   for(let i=0;i<N;i++){const row=i<4?0:1,c=(i%4-1.5)*1.2+(row?.6:0)-.3,dp=row?-1.45:1.0;G.animals.push({k:kinds[i],i,row,sc:SIZE[kinds[i]],p:[fx*dp+rx*c,fz*dp+rz*c],v:[0,0],yaw:CAM0,ph:rnd()*6,sq:1,y:0,alive:true,out:null,
@@ -205,19 +205,25 @@ function createGame(seed,opts){opts=opts||{};
   const head=a=>[a.p[0],a.y+2.8*a.sq*a.sc,a.p[1]];G.head=head;
   const clean=()=>G.animals.filter(a=>!a.inf);
   function infect(o,C){o.inf=true;o.turn=TURN;o.cd=C?PAUSE:TURN;o.leapCd=PAUSE+1.2;o.tongueCd=PAUSE+1;o.v=[0,0];o.sq=.7;o.shock=.5;o.shell=0;o.leap=null;o.da=0;G.caught.push(o.i);G.order.push(o.i);o.place=clean().length+1;
-    const n=clean().length;G.clean=n;G.gaps.push(G.since);if(C&&G.since<PAUSE+2)G.calmHits++;G.since=0;G.hit=.22;G.tags++;G.boomAt=head(o);
+    const n=clean().length;G.clean=n;G.gaps.push(G.gapT);G.gapT=0;G.sb=.18;if(C&&n===4&&!G.anti.used){G.anti.used=true;G.anti.wait=1.2}if(C&&G.since<PAUSE+2)G.calmHits++;G.since=0;G.hit=.22;G.tags++;G.boomAt=head(o);
     for(const h of G.animals)if(h.inf&&h!==o){h.cd=Math.max(h.cd,n===2?PAUSE+.6:PAUSE);h.relief=.8;h.jump=0;h.leapCd=Math.max(h.leapCd,h.cd+1.2);h.tongueCd=Math.max(h.tongueCd,h.cd+1)}
     if(C){C.sq=1.15;const kx=C.p[0]-o.p[0],kz=C.p[1]-o.p[1];C.v=[kx*3,kz*3];o.grudge=C.i}
     emit('infect',{from:C?C.i:-1,to:o.i,left:n,p:G.boomAt});
     if(n===2&&!G.duel){G.duel=true;emit('duel',{})}
     if(n===1){G.final=true;G.phase='boom';G.pt=0}}
+  // v2: once per game, when 4 animals are left clean, an antidote falls. The first infected animal to touch it is cured.
+  function dropAntidote(){let best=null,bs=-1;const H=G.animals.filter(a=>a.inf);for(let i=0;i<10;i++){const an=rnd()*TAU,q=1.2+rnd()*3.2,p=[Math.cos(an)*q,Math.sin(an)*q];let m=9;for(const h of H)m=Math.min(m,Math.hypot(p[0]-h.p[0],p[1]-h.p[1]));for(const[x,z,rr]of ROCKS)if(Math.hypot(p[0]-x,p[1]-z)<rr+.9)m=-1;if(m>bs){bs=m;best=p}}
+    G.anti.on=true;G.anti.p=best;G.anti.t=0;G.anti.y=12;emit('antidrop',{p:best.slice()})}
+  function cure(a){G.anti.on=false;a.inf=false;a.turn=0;a.infT=0;a.cd=1.7;a.relief=1.3;a.sq=.7;a.leap=null;a.target=-1;a.place=0;G.caught=G.caught.filter(i=>i!==a.i);G.order=G.order.filter(i=>i!==a.i);G.clean=clean().length;G.since=Math.min(G.since,PAUSE-1);G.sb=.18;
+    for(const h of G.animals)if(h.inf)h.cd=Math.max(h.cd,1);emit('cure',{i:a.i,left:G.clean,p:head(a)})}
   G.step=function(d){
     G.t+=d;G.pt+=d;const A=G.animals,goo=G.goo;
     // ---- phases ----
     if(G.phase==='intro'){if(G.pt>=INTRO){G.zero=rnd()*N|0;G.phase='drop';G.pt=0;goo.on=true;emit('drop',{i:G.zero})}}
     else if(G.phase==='drop'){const C=A[G.zero],u=clamp(G.pt/1.05,0,1),h=head(C);goo.pos=[h[0],h[1]+(1-u*u)*15,h[2]];
       if(u>=1){goo.on=false;G.phase='chase';G.pt=0;infect(C,null);G.gaps.length=0;emit('land',{i:C.i,first:true})}}
-    else if(G.phase==='chase'){G.since+=d}
+    else if(G.phase==='chase'){G.since+=d;G.gapT+=d;const an=G.anti;if(an.wait>0){an.wait-=d;if(an.wait<=0)dropAntidote()}
+      if(an.on){an.t+=d;an.y=Math.max(0,12*(1-(an.t/.7)**2));if(an.t>.7){let b=null,bd=.95;for(const a of G.animals)if(a.inf&&a.turn<=0){const q=Math.hypot(a.p[0]-an.p[0],a.p[1]-an.p[1]);if(q<bd){bd=q;b=a}}if(b)cure(b)}}}
     else if(G.phase==='boom'){if(G.pt>1.15){G.phase='win';G.pt=0;G.winner=clean()[0];G.winner.jump=0;emit('win',{i:G.winner.i})}}
     else if(G.phase==='win'){if(G.pt>=WIN_T)G.done=true}
     // ---- animals ----
@@ -232,10 +238,11 @@ function createGame(seed,opts){opts=opts||{};
             const sc=dd+(o.i===a.target?-1.2:0)+(o.shell>0?6:0)+crowd*.9+(a.T.grudge&&r>0?-Math.hypot(o.p[0],o.p[1])*.25:0);if(sc<bs){bs=sc;best=o}}
           if(best){a.target=best.i;dx=best.p[0]+best.v[0]*.25-a.p[0];dz=best.p[1]+best.v[1]*.25-a.p[1];const bd=Math.hypot(best.p[0]-a.p[0],best.p[1]-a.p[1]);near=Math.min(near,bd);
             sp=a.spd0*(a.cd>0?.25:hs*(a.T.carry||1));
-            if(a.T.leap&&a.cd<=0&&a.leapCd<=0&&!a.leap&&bd>1.8&&bd<3.9){let tx=best.p[0]+best.v[0]*.34,tz=best.p[1]+best.v[1]*.34;const tr=Math.hypot(tx,tz),lm=G.Rc-.8;if(tr>lm){tx*=lm/tr;tz*=lm/tr}a.leap={t:0,dur:.4,from:a.p.slice(),to:[tx,tz]};a.leapCd=3.2;emit('leap',{i:a.i})}
-            if(a.T.lunge&&a.cd<=0&&a.leapCd<=0&&!a.leap&&bd>1.3&&bd<3.3){let tx=best.p[0]+best.v[0]*.2,tz=best.p[1]+best.v[1]*.2;const tr=Math.hypot(tx,tz),lm=G.Rc-.8;if(tr>lm){tx*=lm/tr;tz*=lm/tr}a.leap={t:0,dur:.26,from:a.p.slice(),to:[tx,tz],flat:1};a.leapCd=2.9;emit('lunge',{i:a.i})}
+            if(G.anti.on){dx=G.anti.p[0]-a.p[0];dz=G.anti.p[1]-a.p[1];sp=a.spd0*.45} // the whole pack races for the antidote
+            if(!G.anti.on&&a.T.leap&&a.cd<=0&&a.leapCd<=0&&!a.leap&&bd>1.8&&bd<3.9){let tx=best.p[0]+best.v[0]*.34,tz=best.p[1]+best.v[1]*.34;const tr=Math.hypot(tx,tz),lm=G.Rc-.8;if(tr>lm){tx*=lm/tr;tz*=lm/tr}a.leap={t:0,dur:.4,from:a.p.slice(),to:[tx,tz]};a.leapCd=3.2;emit('leap',{i:a.i})}
+            if(!G.anti.on&&a.T.lunge&&a.cd<=0&&a.leapCd<=0&&!a.leap&&bd>1.3&&bd<3.3){let tx=best.p[0]+best.v[0]*.2,tz=best.p[1]+best.v[1]*.2;const tr=Math.hypot(tx,tz),lm=G.Rc-.8;if(tr>lm){tx*=lm/tr;tz*=lm/tr}a.leap={t:0,dur:.26,from:a.p.slice(),to:[tx,tz],flat:1};a.leapCd=2.9;emit('lunge',{i:a.i})}
             // catch
-            if(a.cd<=0&&!a.leap)for(const o of CL){if(o.cd>0||o.shell>0)continue;const od=Math.hypot(o.p[0]-a.p[0],o.p[1]-a.p[1]);
+            if(a.cd<=0&&!a.leap&&!G.anti.on)for(const o of CL){if(o.cd>0||o.shell>0)continue;const od=Math.hypot(o.p[0]-a.p[0],o.p[1]-a.p[1]);
               if(od<(a.slam>0?1.7:a.T.tongue&&a.tongueCd<=0?2.15:a.T.reach||1.0)){
                 if(a.T.tongue&&od>1.05){a.tongueCd=3.4;a.tg={to:o.i,t:.3};emit('tongue',{from:a.i,to:o.i})}
                 if(a.T.reach>1.3&&od>1.05){a.reachT=.4;emit('trunk',{i:a.i,to:o.i})}
@@ -291,9 +298,10 @@ function createGame(seed,opts){opts=opts||{};
     G.near=near;
     G.hit=Math.max(0,G.hit-d/.25);
   };
-  // one video frame: slow motion on each catch, and when the pack closes in on the last two
-  G.scale=()=>G.hit>0?.25:G.duel&&G.phase==='chase'&&G.animals.some(a=>!a.inf&&a.da>.14)?.4:1;
-  G.advance=function(dt){G.vt+=dt;G.step(dt*G.scale())};
+  // one video frame: slow motion when somebody is about to be caught (v2), on each catch, and when the pack closes in on the last two
+  const closing=()=>G.phase==='chase'&&G.sb>0&&!G.anti.on&&G.since>PAUSE&&G.animals.some(h=>h.inf&&h.turn<=0&&h.cd<=0&&G.animals.some(o=>!o.inf&&o.cd<=0&&o.shell<=0&&Math.hypot(o.p[0]-h.p[0],o.p[1]-h.p[1])<1.4));
+  G.scale=()=>G.hit>0?.25:closing()?.36:G.duel&&G.phase==='chase'&&G.animals.some(a=>!a.inf&&a.da>.14)?.4:1;
+  G.advance=function(dt){G.vt+=dt;const s=G.scale();if(G.hit<=0&&closing())G.sb-=dt*s;G.step(dt*s)};
   return G;
 }
 /* Play a whole game without drawing it: winner, length, time between catches. */
@@ -301,8 +309,8 @@ function previewGame(seed,opts){const G=createGame(seed,opts);let n=0;while(!G.d
   return{seed,winner:G.winner?G.winner.k:null,zero:G.zero>=0?G.animals[G.zero].k:null,kinds:G.animals.map(a=>a.k),dur:G.vt,tags:G.tags,gaps:G.gaps.slice(),calmHits:G.calmHits,minTags:0,roundTags:[],order:G.caught.map(i=>G.animals[i].k)}}
 /* Find a well-paced game (optionally won by `winner`): no catch too soon after the previous one, no long wait. */
 function findSeed(winner,from,tries,opts){from=from>>>0;let best=null;
-  for(let i=0;i<(tries||400);i++){const r=previewGame((from+i*2654435761)>>>0,opts);if(!r.winner||(winner&&r.winner!==winner)||r.dur<55||r.dur>68)continue;
-    const mn=Math.min(...r.gaps),mx=Math.max(...r.gaps),sc=mn*2-mx-r.calmHits*3-Math.abs(r.dur-61)*.3;if(!best||sc>best.sc){best=r;best.sc=sc}if(mn>=5&&mx<=12&&!r.calmHits)break}
+  for(let i=0;i<(tries||400);i++){const r=previewGame((from+i*2654435761)>>>0,opts);if(!r.winner||(winner&&r.winner!==winner)||r.dur<55||r.dur>78)continue;
+    const mn=Math.min(...r.gaps),mx=Math.max(...r.gaps),sc=mn*2-mx-r.calmHits*3-Math.abs(r.dur-65)*.3;if(!best||sc>best.sc){best=r;best.sc=sc}if(mn>=5&&mx<=12&&!r.calmHits)break}
   return best}
 if(typeof module!=='undefined'&&module.exports)module.exports={createGame,previewGame,findSeed,KINDS,ALL_KINDS,BAL,TRAIT,HS};
 
@@ -641,7 +649,7 @@ const FIG={};for(const k of ALL_KINDS)FIG[k]=CAND[k]?candidateFigure(k):figure(k
 const trunkBall=new Mesh().s('sphere',0,0,0,1,1,1,'#7f97aa').build(gl),trunkTip=new Mesh().s('sphere',0,0,0,1,.8,.6,'#7d93a4').build(gl),tongueM=new Mesh().s('sphere',0,0,.5,1,1,.5,'#ff5a7a').build(gl),tongueTip=new Mesh().s('sphere',0,0,0,1,1,1,'#ff7a95').build(gl);
 const bombMesh=new Mesh().s('sphere',0,0,0,.46,.46,.46,'#15151b').s('cyl',0,.36,0,.17,.16,.17,'#3c3c48').s('cyl',0,.5,0,.04,.26,.04,'#d2ab70',0,M4.RZ(-.25)).build(gl);
 const FUSE_TIP=[.07,.76,0];
-const gooM=new Mesh().s('sphere',0,0,0,.5,.56,.5,'#3fe04f',.25).s('sphere',.22,.3,.1,.2,.2,.2,'#8dff8a',.3).s('sphere',-.2,-.3,.15,.24,.2,.24,'#2fc040',.2).build(gl),gooRing=new Mesh().add(sector(.72,1,0,TAU,.02,40),M4.id(),'#4dff5a',1).build(gl);
+const gooM=new Mesh().s('sphere',0,0,0,.5,.56,.5,'#3fe04f',.25).s('sphere',.22,.3,.1,.2,.2,.2,'#8dff8a',.3).s('sphere',-.2,-.3,.15,.24,.2,.24,'#2fc040',.2).build(gl),antiM=new Mesh().s('cyl',0,.1,0,.42,.85,.42,'#27c7ff',.35).s('cyl',0,.95,0,.2,.25,.2,'#ffffff',.2).s('cyl',0,1.15,0,.27,.16,.27,'#ff4d6d',.2).s('box',0,.52,.42,.42,.14,.06,'#ffffff',.6).s('box',0,.52,.42,.14,.42,.06,'#ffffff',.6).s('box',0,.52,-.42,.42,.14,.06,'#ffffff',.6).s('box',0,.52,-.42,.14,.42,.06,'#ffffff',.6).build(gl),antiRing=new Mesh().add(sector(.72,1,0,TAU,.02,40),M4.id(),'#4dd8ff',1).build(gl),gooRing=new Mesh().add(sector(.72,1,0,TAU,.02,40),M4.id(),'#4dff5a',1).build(gl);
 const ZT=[-.24,.2,-.27]; // what turns an animal green
 const ringM=new Mesh().add(sector(.78,1,0,TAU,.03,48),M4.id(),'#fff0c0',1).build(gl);
 const markM=new Mesh().add(sector(.72,1,0,TAU,.02,40),M4.id(),'#ff2a1a',1).build(gl);
@@ -853,6 +861,9 @@ function fxStep(dt){
       else{const pk=A.filter(a=>a.inf&&a.turn<=0);for(let j=0;j<Math.min(2,pk.length);j++){const a=pk.splice(fr()*pk.length|0,1)[0];V.later.push({t:G.vt+.5+j*.3,type:GEST[a.k]})}}
       for(let i=0;i<46;i++){const v=norm([fr()-.5,fr()*.9+.1,fr()-.5]),sp=3+fr()*9;V.parts.push({p:p.slice(),v:mulS(v,sp),life:.4+fr()*.6,max:1,s:.14+fr()*.2,c:[.3,1,.35],drag:1.6,g:-10,grow:.4})}
       for(let i=0;i<16;i++){const v=norm([fr()-.5,fr()*.7+.2,fr()-.5]),sp=1.5+fr()*3;V.smoke.push({p:add(p,mulS(v,.4)),v:mulS(v,sp),life:.9+fr()*.8,max:1.7,s:.5+fr()*.6,sh:.55,al:.4})}}
+    else if(e.type==='antidrop'){AUD.play('hook');V.note={t:'ANTIDOTE!',life:1.3,max:1.3}}
+    else if(e.type==='cure'){const p=e.p;AUD.play('star');AUD.play('pop');V.shake=.5;V.note={t:SPEC[A[e.i].k].n+' IS CURED!',life:1.4,max:1.4};V.later.push({t:G.vt+.4,type:GEST[A[e.i].k]});V.pops.push({p:p.slice(),life:.7});
+      for(let i=0;i<60;i++){const v=norm([fr()-.5,fr()*.9+.1,fr()-.5]),sp=3+fr()*8;V.parts.push({p:p.slice(),v:mulS(v,sp),life:.5+fr()*.7,max:1.2,s:.14+fr()*.2,c:[.5,.9,1],drag:1.4,g:-6,grow:.4})}}
     else if(e.type==='turned'){const a=A[e.i];AUD.play('growl');V.pops.push({p:G.head(a),life:.7})}
     else if(e.type==='win'){AUD.play('win');V.later.push({t:G.vt+.9,type:GEST[A[e.i].k]});const h=G.head(A[e.i]);for(let i=0;i<140;i++){const a=fr()*TAU,sp=2+fr()*6;
         V.conf.push({p:[h[0],h[1]+1,h[2]],v:[Math.cos(a)*sp,5+fr()*9,Math.sin(a)*sp],life:2.2+fr()*1.6,s:.05+fr()*.04,c:[[1,.82,.25],[1,.36,.45],[.37,.88,.42],[.3,.82,1],[1,1,1]][i%5]})}}
@@ -907,15 +918,22 @@ function fxStep(dt){
   for(const p of V.conf){p.life-=d;p.v[1]-=9*d;p.v=mulS(p.v,Math.max(0,1-1.4*d));p.p=add(p.p,mulS(p.v,d))}V.conf=V.conf.filter(p=>p.life>0);
   V.shake=Math.max(0,V.shake-dt*1.9);V.flash=Math.max(0,V.flash-dt*4.5);
   V.duelCard=Math.max(0,V.duelCard-dt);if(V.note&&(V.note.life-=dt)<=0)V.note=null;
+  // names: everybody at the start, then only the animals in danger and the last ones
+  A.forEach((a,i)=>{const s=V.an[i],w=(G.vt<INTRO+3||a.turn>0||(G.phase==='chase'&&!a.inf&&(a.fear>1||a.relief>0||A.filter(o=>!o.inf).length<=3)))?1:0;s.nm=s.nm===undefined?1:s.nm+(w-s.nm)*Math.min(1,dt*7)});
   // ---- camera director ----
   V.Rv+=(G.R-V.Rv)*Math.min(1,dt*1.5);
   const z=f*f,duel=G.duel&&G.phase!=='win',D=(4.4+1.78*V.Rv)*(duel?.84:1);
   let th=-.5+G.vt*.085+(duel?G.pt*.0:0),dist=D*.98,hgt=D*(duel?.86:1),at=[0,.3,0],fov=.95,off=2.6*V.Rv/7,rate=3.5;
   if(G.phase==='intro'){const u=G.vt/INTRO,dd=lerp(11.4,10.2,u),fx=Math.sin(CAM0),fz=Math.cos(CAM0);V.cam.eye=[fx*dd,lerp(9.6,8.6,u),fz*dd];V.cam.at=[0,1.2,0];V.cam.fov=.9;return}
   else if(G.phase==='drop'){const cp=A[G.zero].p;rate=7;at=lerp3([0,.3,0],[cp[0],.8,cp[1]],.3)}
-  else if(G.phase==='chase'){let cx=0,cz=0,n=0;for(const a of A)if(!a.inf){cx+=a.p[0];cz+=a.p[1];n++}const zz=G.rage*G.rage;at=lerp3([0,.3,0],[cx/n,.8,cz/n],n<=2?.5:.25);fov=lerp(.95,.74,zz*(n<=3?1:.6));
-    if(G.since<.9&&G.boomAt){const v=G.boomAt;at=[v[0]*.65,1,v[2]*.65];fov=.7;rate=8}}
-  else if(G.phase==='boom'){const v=G.boomAt;at=[v[0]*.65,1,v[2]*.65];fov=.72;rate=7}
+  else if(G.phase==='chase'){const CL=A.filter(a=>!a.inf),HU=A.filter(a=>a.inf);
+    if(G.since<.9&&G.boomAt&&!G.anti.on){const o=A[G.caught[G.caught.length-1]];if(o){camGo(camFit([o.p,HU.concat(CL).filter(h=>h!==o).sort((p,q)=>near2(p,o)-near2(q,o))[0].p],th,11),dt,5);return}}
+    const k=G.anti.on?2:CL.length<=2?2:G.rage>.35?2:3;
+    const L=focusOf(G.caught.length+'|'+k+'|'+G.anti.on,dt,()=>{const S=new Set(),dn=c=>Math.min(...HU.map(h=>near2(h,c)));
+      if(G.anti.on){const q={p:G.anti.p};HU.slice().sort((a,b)=>near2(a,q)-near2(b,q)).slice(0,3).forEach(h=>S.add(h));return[...S]}
+      for(const c of CL.slice().sort((p,q)=>dn(p)-dn(q)).slice(0,k)){S.add(c);S.add(HU.slice().sort((p,q)=>near2(p,c)-near2(q,c))[0])}return[...S]});
+    camGo(camFit(L.map(a=>a.p).concat(G.anti.on?[[G.anti.p[0],G.anti.p[1],2]]:[]),th,12),dt,2.4);return}
+  else if(G.phase==='boom'){const v=G.boomAt;at=[v[0]*.65,1,v[2]*.65];fov=.72;rate=7;dist*=.84;hgt*=.84}
   else if(G.phase==='win'){const w=G.winner;th=G.vt*.55;dist=6.6;hgt=3.9;at=[w.p[0],1.5,w.p[1]];
     const e2=[w.p[0]+Math.sin(th)*dist,hgt,w.p[1]+Math.cos(th)*dist],k2=Math.min(1,dt*4);V.cam.eye=lerp3(V.cam.eye,e2,k2);V.cam.at=lerp3(V.cam.at,at,k2);V.cam.fov=lerp(V.cam.fov,.85,k2);return}
   at=[at[0]-Math.sin(th)*off,at[1],at[2]-Math.cos(th)*off];
@@ -923,6 +941,17 @@ function fxStep(dt){
   if(G.vt<=dt*1.5){V.cam.eye=eye;V.cam.at=at}
   V.cam.eye=lerp3(V.cam.eye,eye,k);V.cam.at=lerp3(V.cam.at,at,k);V.cam.fov=lerp(V.cam.fov,fov,k);
 }
+/* ---- v2 framing: the camera fits the animals that matter (focus) instead of the whole platform ---- */
+const FIT_FOV=.95,FIT_EL=.8;
+function camFit(pts,th,minD){const tv=Math.tan(FIT_FOV/2),tx=tv*W/H*.9,ty=tv*.53,ce=Math.cos(FIT_EL),se=Math.sin(FIT_EL),dir=[Math.sin(th)*ce,se,Math.cos(th)*ce],r=[Math.cos(th),0,-Math.sin(th)],u=[-Math.sin(th)*se,ce,-Math.cos(th)*se];
+  let m=[0,.8,0],D=0;const P=[];for(const p of pts){P.push([p[0],0,p[1]],[p[0],p[2]||3.1,p[1]])}
+  for(let k=0;k<3;k++){let x0=1e9,x1=-1e9,y0=1e9,y1=-1e9;for(const p of P){const q=sub(p,m),z=1+0*k,x=dot(q,r),y=dot(q,u),c=D?D/(D-dot(q,dir)):1;x0=Math.min(x0,x*c);x1=Math.max(x1,x*c);y0=Math.min(y0,y*c);y1=Math.max(y1,y*c)}
+    m=add(m,add(mulS(r,(x0+x1)/2),mulS(u,(y0+y1)/2)));D=0;for(const p of P){const q=sub(p,m),g=dot(q,dir);D=Math.max(D,(Math.abs(dot(q,r))+.95)/tx+g,Math.abs(dot(q,u))/ty+g)}}
+  D=clamp(D,minD||11,1.39*(4.4+1.78*V.Rv));return{eye:add(m,mulS(dir,D)),at:m}}
+// the focus list is refreshed at most every .7 s (or when `key` changes), so the camera never jitters
+function focusOf(key,dt,make){V.ft=(V.ft||0)-dt;if(V.fk!==key||V.ft<=0||!V.fs){V.fk=key;V.ft=.7;V.fs=make()}return V.fs}
+function camGo(fr,dt,rate){const k=Math.min(1,dt*rate);V.cam.eye=lerp3(V.cam.eye,fr.eye,k);V.cam.at=lerp3(V.cam.at,fr.at,k);V.cam.fov=lerp(V.cam.fov,FIT_FOV,k)}
+const near2=(a,b)=>Math.hypot(a.p[0]-b.p[0],a.p[1]-b.p[1]);
 const CHAR={spec:.35,add:[-4,-4,-4]};
 function drawParts(F,body,head,face,op,armL,armR,footL,footR){E.draw(F.body,body,op);E.draw(F.head,head,op);E.draw(face,head);E.draw(F.foot,footL,op);E.draw(F.foot,footR,op);E.draw(F.arm,armL,op);E.draw(F.arm,armR,op)}
 function drawAnimal(a,sh,late){
@@ -999,11 +1028,13 @@ function render(){
       else if(r.warn>0&&r.warn<1.2)m=M4.T((V.rr()-.5)*.06,(V.rr()-.5)*.05,(V.rr()-.5)*.06);
       E.draw(t.mesh,m,{add:[warn,warn*.05,0]})}}
   const shl=[];for(const a of A)drawAnimal(a,shl,false);
+  if(G.anti.on){const q=G.anti,m=M4.mulN(M4.T(q.p[0],q.y+.25+Math.abs(Math.sin(vt*4))*.25,q.p[1]),M4.RY(vt*2.6),M4.S(1.35));E.draw(antiM,m,{spec:.9,outline:.03});if(q.y<7)shl.push([BLOB,M4.mul(m,M4.S(.45))])}
   if(G.goo.on){const gp=G.goo.pos,m=M4.mulN(M4.T(gp[0],gp[1]+.3,gp[2]),M4.RY(vt*6),M4.S(1,1.25,1));E.draw(gooM,m,{spec:.9});if(gp[1]<7)shl.push([BLOB,M4.mul(m,M4.S(.5))])}
   if(B.on){const m=bombMatrix();E.draw(bombMesh,m,{spec:1.1,add:[.95*pl*f,.03*pl*f,.01]});if(B.pos[1]<6)shl.push([BLOB,M4.mul(m,M4.S(.46))])}
   E.shadows(shl);
   E.blendOn();
   if(B.on&&G.phase==='chase'){const cp=A[G.carrier].p,s=1.15+pl*.25;E.draw(markM,M4.mulN(M4.T(cp[0],.06,cp[1]),M4.RY(vt*2),M4.S(s,1,s)),{alpha:.55+.4*pl})}
+  if(G.anti.on){const q=1.5+.25*Math.sin(vt*9);E.draw(antiRing,M4.mulN(M4.T(G.anti.p[0],.07,G.anti.p[1]),M4.S(q,1,q)),{alpha:.9})}
   for(const a of A)if(a.inf&&G.phase!=='win'){const q=1.05+.12*Math.sin(vt*8+a.i);E.draw(gooRing,M4.mulN(M4.T(a.p[0],.06,a.p[1]),M4.RY(vt*2),M4.S(q,1,q)),{alpha:.8})}
   if(G.hit>0){const u=1-G.hit,q=1+u*8;E.draw(gooRing,M4.mulN(M4.T(G.boomAt[0],.08,G.boomAt[2]),M4.S(q,1,q)),{alpha:(1-u)*.9})}
   if(G.phase==='boom'&&G.pt<.6){const u=G.pt/.6,s=1+u*10;E.draw(ringM,M4.mulN(M4.T(G.boomAt[0],.08,G.boomAt[2]),M4.S(s,1,s)),{alpha:(1-u)*.9})}
@@ -1013,6 +1044,7 @@ function render(){
   const a2=T.amb2,ad=V.amb.map(e=>({p:e.p,s:e.s*(T.name==='jungle'?1.5+Math.sin(vt*3+e.ph):1),c:[a2[0],a2[1],a2[2],T.name==='jungle'?.5+.4*Math.sin(vt*2+e.ph):.8]}));
   for(const p of V.parts){const u=p.life/p.max;ad.push({p:p.p,s:p.s*(1+p.grow*(1-u)),c:[p.c[0],p.c[1]*(.4+.6*u),p.c[2]*u,Math.min(1,u*2.2)]})}
   if(B.on){const tip=M4.pt(bombMatrix(),FUSE_TIP);ad.push({p:tip,s:.4+V.rr()*.14,c:[1,.75,.3,.9]},{p:tip,s:.15,c:[1,1,.9,1]});if(f>.3)ad.push({p:add(B.pos,[0,.1,0]),s:1.6+pl,c:[1,.1,.05,.5*pl*f]})}
+  if(G.anti.on)ad.push({p:[G.anti.p[0],G.anti.y+1,G.anti.p[1]],s:1.7+.3*Math.sin(vt*9),c:[.2,.8,1,.55]});
   for(const p of V.pops){const u=1-p.life/.7;ad.push({p:p.p,s:.6+u*1.6,c:[1,.9,.5,(1-u)*.7]})}
   if(G.phase==='boom'&&G.pt<.3){const u=G.pt/.3;ad.push({p:G.boomAt,s:1.4+u*2.6,c:[1,.85,.5,(1-u)*.8]})}
   E.sprites(ad,true,.15);
@@ -1025,8 +1057,12 @@ function render(){
   g.imageSmoothingQuality='high';g.drawImage(glc,0,0,W,H);
   const vg=g.createRadialGradient(W/2,H*.52,H*.3,W/2,H*.52,H*.75);vg.addColorStop(0,'rgba(0,0,0,0)');vg.addColorStop(1,'rgba(6,0,8,.55)');g.fillStyle=vg;g.fillRect(0,0,W,H);
   const win=G.phase==='win',duel=G.duel;
-  if(!win)for(const a of A){if(!a.alive)continue;const front=G.phase==='intro'&&a.row===0,p=E.project(front?[a.p[0]+Math.sin(CAM0)*.75,-.15,a.p[1]+Math.cos(CAM0)*.75]:[a.p[0],a.y+3.05*a.sc+(G.carrier===a.i&&B.on?1.1:0),a.p[1]]);if(p[2]<1||p[1]<350||p[1]>1440)continue;
-    if(G.phase==='intro')txt(SPEC[a.k].n,p[0],p[1]+(a.i%2?(front?46:-46):0),46,SPEC[a.k].c);else txt(SPEC[a.k].n,p[0],p[1],clamp(40*24/p[2],30,64),a.inf?'#7dff6a':SPEC[a.k].c)}
+  if(!win){const boxes=[];for(const a of A.slice().sort((p,q)=>(p.inf-q.inf)||q.fear-p.fear))if(a.alive){const intro=G.phase==='intro',al=intro?1:V.an[a.i].nm;if(al<.04)continue;
+    const front=intro&&a.row===0,p=E.project(front?[a.p[0]+Math.sin(CAM0)*.75,-.15,a.p[1]+Math.cos(CAM0)*.75]:[a.p[0],a.y+3.05*a.sc+(G.carrier===a.i&&B.on?1.25:0),a.p[1]]);if(p[2]<1||p[1]<430||p[1]>1440)continue;
+    if(intro){txt(SPEC[a.k].n,p[0],p[1]+(a.i%2?(front?46:-46):0),46,SPEC[a.k].c);continue}
+    const sz=clamp(44*20/p[2],38,68),hw=SPEC[a.k].n.length*sz*.29,x=clamp(p[0],hw+16,W-hw-16);
+    if(boxes.some(q=>Math.abs(q[0]-x)<q[2]+hw&&Math.abs(q[1]-p[1])<(q[3]+sz)*.5))continue;boxes.push([x,p[1],hw,sz]);
+    g.globalAlpha=al;txt(SPEC[a.k].n,x,p[1],sz,a.inf?'#7dff6a':SPEC[a.k].c);g.globalAlpha=1}}
   for(const b of V.bangs){const a=A[b.i],p=E.project([a.p[0],a.y+3.9,a.p[1]]),u=1-b.life/.55;if(p[2]>1){g.globalAlpha=Math.min(1,b.life*5);txt('!',p[0]+70,p[1]+40-u*40,110*(1+.3*Math.sin(u*9)),'#ff3a2a',.16);g.globalAlpha=1}}
   for(const s of V.stars2){const p=E.project(s.p),u=1-s.life/.9,px=clamp(p[0],80,W-80),py=clamp(p[1],380,900),r=70*Math.sin(Math.PI*u);g.save();g.translate(px,py);g.rotate(u*2);g.fillStyle='#fff';g.globalAlpha=1-u*u;
     g.beginPath();for(let i=0;i<8;i++){const an=i/8*TAU,rr=i%2?r*.2:r;g.lineTo(Math.cos(an)*rr,Math.sin(an)*rr)}g.closePath();g.fill();g.restore();g.globalAlpha=1}

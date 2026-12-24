@@ -22,33 +22,26 @@ function seasonOf(t) {
 }
 const dateOf = t => new Date(t).toLocaleDateString('sv-SE', { timeZone: 'Europe/Paris' });
 
-// Team of a season (owner's go, 24/12/2026). config.standings.changes = { "3": { out: 2, in: ["elephant", "penguin"] } }:
-// at the start of season 3, the last `out` animals of season 2 go to the bench and the `in` ones enter. Later seasons keep the
-// team until another change is written. Once a season's team is fixed by producer.js plan, it is frozen in the registry (reg.teams).
-function teamOf(n, reg) {
-  reg = reg || L.loadRegistry();
-  if (reg.teams && reg.teams[n]) return reg.teams[n].slice();
-  if (n <= 1) return ANIMALS.slice();
-  const prev = teamOf(n - 1, reg), c = (cfg.standings.changes || {})[n]; if (!c) return prev;
-  const start = new Date(L.dueAtFor(L.addDays(cfg.standings.season1Start, (n - 1) * cfg.standings.seasonWeeks * 7), '00:00')).getTime();
-  const last = standings(start, reg).table.filter(r => prev.includes(r.animal)).slice(-c.in.length).map(r => r.animal);
-  return prev.filter(a => !last.includes(a)).concat(c.in);
-}
-// team of the 3D videos of a date; `freeze` (inside withRegistry) writes it once and for all
-function teamFor(date, reg, freeze) {
-  const s = seasonOf(new Date(L.dueAtFor(date, '12:00')).getTime()); if (!s) return ANIMALS.slice();
-  const t = teamOf(s.n, reg); if (freeze) { reg.teams = reg.teams || {}; if (!reg.teams[s.n]) reg.teams[s.n] = t; } return t;
+// Owner's choice (24/12/2026): from config.production.randomTeams.from, every 3D video draws its 8 animals at random among the
+// 15 of production.pool. The draw slightly favours those who played least this season, so that all get about the same number
+// of games and the standings stay fair. The team is frozen in the video's plan (plan.roster).
+const POOL = cfg.production.pool || ANIMALS;
+function drawTeam(date, reg) {
+  const c = cfg.production.randomTeams; if (!c || date < c.from) return ANIMALS.slice();
+  const s = seasonOf(new Date(L.dueAtFor(date, '12:00')).getTime()), n = Object.fromEntries(POOL.map(a => [a, 0]));
+  for (const v of Object.values(reg.videos)) if (GAMES.includes(v.game) && v.status !== 'error' && v.plan && v.plan.roster && v.date >= c.from && s && pubTime(v) >= s.start && pubTime(v) < s.end) for (const a of v.plan.roster) if (a in n) n[a]++;
+  const rnd = () => require('crypto').randomBytes(4).readUInt32BE(0) / 2 ** 32;
+  return POOL.map(a => [n[a] + rnd() * 2.5, a]).sort((x, y) => x[0] - y[0]).slice(0, 8).map(x => x[1]);
 }
 
 // standings as of `before` (ms): videos published strictly before that moment
 function standings(before, reg) {
   reg = reg || L.loadRegistry();
   const season = seasonOf(before - 1); if (!season) return null;
-  const TEAM = teamOf(season.n, reg);
   // week = Monday 00:00 to Sunday 23:59 (Paris) containing `before`
   const d = dateOf(before - 1), wd = (new Date(d + 'T12:00:00Z').getUTCDay() + 6) % 7, weekStart = new Date(L.dueAtFor(L.addDays(d, -wd), '00:00')).getTime();
   // rows: the current team, plus any animal that played this season (roster changes after the votes)
-  const rows = {}, row = a => rows[a] || (rows[a] = { animal: a, wins: 0, weekWins: 0, games: 0, posSum: 0 }); TEAM.forEach(row);
+  const rows = {}, row = a => rows[a] || (rows[a] = { animal: a, wins: 0, weekWins: 0, games: 0, posSum: 0 }); if (season.n <= 2) ANIMALS.forEach(row);
   for (const v of Object.values(reg.videos)) {
     if (!counts(v)) continue; const t = pubTime(v); if (t < season.start || t >= before) continue;
     const w = winnerOf(v), order = (v.render && v.render.info && v.render.info.order) || [];
@@ -56,25 +49,22 @@ function standings(before, reg) {
     row(w).wins++; if (t >= weekStart) rows[w].weekWins++;
     for (const a of team) { const i = order.indexOf(a); row(a).games++; rows[a].posSum += a === w ? n : i >= 0 ? i + 1 : n / 2; }
   }
-  const rank = a => TEAM.indexOf(a) < 0 ? 99 : TEAM.indexOf(a);
-  const table = Object.values(rows).filter(r => TEAM.includes(r.animal) || r.wins).map(r => ({ animal: r.animal, wins: r.wins, weekWins: r.weekWins, avgPos: r.games ? +(r.posSum / r.games).toFixed(2) : 0 }))
+  const rank = a => POOL.indexOf(a);
+  const table = Object.values(rows).filter(r => r.games || ANIMALS.includes(r.animal)).map(r => ({ animal: r.animal, wins: r.wins, weekWins: r.weekWins, avgPos: r.games ? +(r.posSum / r.games).toFixed(2) : 0 }))
     .sort((a, b) => b.wins - a.wins || b.avgPos - a.avgPos || rank(a.animal) - rank(b.animal));
   const weekTable = [...table].sort((a, b) => b.weekWins - a.weekWins || b.avgPos - a.avgPos || rank(a.animal) - rank(b.animal));
   return { season: season.n, seasonStart: dateOf(season.start), seasonEnd: dateOf(season.end - 1), weekStart: dateOf(weekStart), asOf: new Date(before).toISOString(),
-    games: table.reduce((a, r) => a + r.wins, 0), weekGames: table.reduce((a, r) => a + r.weekWins, 0), table, weekTable, leader: table[0].wins ? table[0] : null };
+    games: table.reduce((a, r) => a + r.wins, 0), weekGames: table.reduce((a, r) => a + r.weekWins, 0), table, weekTable, leader: table[0] && table[0].wins ? table[0] : null };
 }
 const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
 // one caption line, e.g. "🏆 Season 1 leader: Fox (6 wins)" — never about the video it is attached to
 function captionLine(v) {
-  // first week of a season with newcomers: they are announced instead of the leader
-  const now = seasonOf(pubTime(v)), ch = now && (cfg.standings.changes || {})[now.n];
-  if (ch && pubTime(v) - now.start < 7 * DAY) return `🆕 Season ${now.n}: ${ch.in.map(cap).join(' & ')} join the arena`;
-  const s = standings(pubTime(v)); if (!s || !s.leader || s.season !== now.n) return '';
+  const s = standings(pubTime(v)); if (!s || !s.leader || s.season !== (seasonOf(pubTime(v)) || {}).n) return '';
   const tie = s.table.filter(r => r.wins === s.leader.wins).length > 1;
   const tied = s.table.filter(r => r.wins === s.leader.wins);
   return tie ? (tied.length > 3 ? `🏆 Season ${s.season}: ${tied.length} animals tied at the top (${s.leader.wins} wins)` : `🏆 Season ${s.season}: ${tied.map(r => cap(r.animal)).join(' & ')} tied at the top (${s.leader.wins} wins)`) : `🏆 Season ${s.season} leader: ${cap(s.leader.animal)} (${s.leader.wins} win${s.leader.wins > 1 ? 's' : ''})`;
 }
-module.exports = { standings, captionLine, teamFor, teamOf, seasonOf, winnerOf, pubTime, cap, GAMES };
+module.exports = { standings, captionLine, drawTeam, seasonOf, winnerOf, pubTime, cap, GAMES };
 
 if (require.main === module) {
   const a = process.argv[2], t = a ? new Date(a.length <= 10 ? L.dueAtFor(a, '23:59') : a).getTime() : Date.now();

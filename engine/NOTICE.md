@@ -102,3 +102,13 @@ Si des pistes séparées (cuivres, cordes) existent un jour, elles peuvent deven
 `index.html` contient, repérés par des commentaires : le moteur 3D (`Tiny 3D engine`), la simulation (`game simulation` : mèches `FUSE`, plateau `RINGS`, caractères `TRAIT`, équilibrage `BAL`), la musique (`DYNAMIC SOUNDTRACK`) et l'affichage (personnages `figure`, décors `THEME_DEF`, caméra, textes, sons `SND`).
 
 Après tout changement de la simulation, vérifier sur quelques centaines de parties avec `HP.previewGame` que la durée, les passes et l'équilibre des victoires (environ 12,5 % par animal) tiennent toujours.
+
+## Version 2 (24/12/2026)
+
+- **Caméra** : elle cadre les animaux qui comptent (porteur de la bombe, chasseurs et proies, places libres) et se resserre au moment du danger.
+- **Noms** : tous affichés au début, puis seulement pour les animaux en danger et les trois derniers.
+- **Ralenti** d'environ une demi-seconde juste avant chaque élimination.
+- **Hot Potato 3D** : la mèche raccourcit à chaque manche (de 6,0 à 2,9 s). La carapace de la tortue dure moins longtemps quand la mèche est courte.
+- **Musical Chairs 3D** : deux fausses alertes par partie, et le dernier coussin est doré.
+- **Infection 3D** : à 4 animaux sains, un antidote tombe. Le premier contaminé qui le touche est guéri. Parties gardées : 55 à 78 s.
+- **Équilibre**, 8 animaux tirés parmi les 15 : 10,8 à 14,5 % de victoires (Hot Potato), 10,4 à 14,2 % (Musical Chairs), 10,2 à 14,4 % (Infection). Outils : `tools/tune.js` et `tools/odds.js`.
