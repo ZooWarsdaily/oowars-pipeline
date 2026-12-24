@@ -55,3 +55,13 @@ Même bande-son dynamique que Hot Potato 3D, mélodie jamais modifiée. L'intens
 - Infection 3D passe au créneau de **12:30**, en alternance avec Musical Chairs 3D, à partir du 17/11/2026. Il est dans le dépôt du système automatique (`games/infection/`) et **compte au classement de la saison**, comme Hot Potato 3D et Musical Chairs 3D (1 victoire = 1 point).
 - Le gagnant est tiré au sort d'abord, avec les chances naturelles du jeu mesurées sur les parties de 55 à 68 s avec les 8 animaux d'origine (`config.production.games["infection-3d"].winOdds`) : de 10,8 % (ours) à 14,8 % (panda). On garde ensuite la meilleure partie gagnée par cet animal.
 - L'équilibre a été légèrement retouché le 14/11/2026 pour l'équipe d'origine (loup et panda relevés, gorille et renard abaissés).
+
+## Version 2 (24/12/2026)
+
+- **Caméra** : elle cadre les animaux qui comptent (porteur de la bombe, chasseurs et proies, places libres) et se resserre au moment du danger.
+- **Noms** : tous affichés au début, puis seulement pour les animaux en danger et les trois derniers.
+- **Ralenti** d'environ une demi-seconde juste avant chaque élimination.
+- **Hot Potato 3D** : la mèche raccourcit à chaque manche (de 6,0 à 2,9 s). La carapace de la tortue dure moins longtemps quand la mèche est courte.
+- **Musical Chairs 3D** : deux fausses alertes par partie, et le dernier coussin est doré.
+- **Infection 3D** : à 4 animaux sains, un antidote tombe. Le premier contaminé qui le touche est guéri. Parties gardées : 55 à 78 s.
+- **Équilibre**, 8 animaux tirés parmi les 15 : 10,8 à 14,5 % de victoires (Hot Potato), 10,4 à 14,2 % (Musical Chairs), 10,2 à 14,4 % (Infection). Outils : `tools/tune.js` et `tools/odds.js`.

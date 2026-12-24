@@ -1,0 +1,5 @@
+// natural odds of one team: node tools/odds.js <index.html> <games> [team a,b,…] [min max seconds]   -> winOdds for config.json
+const {fork}=require('child_process'),path=require('path');
+if(process.send){process.on('message',({file,from,to,team,lo,hi})=>{const S=require('./sim-load.js')(file),w={};let n=0;for(let g=from;g<to;g++){const q=S.previewGame((g*2246822519+77)>>>0,{kinds:team});if(q.winner&&q.dur>=lo&&q.dur<=hi){w[q.winner]=(w[q.winner]||0)+1;n++}}process.send({w,n});process.exit(0)});return}
+const file=path.resolve(process.argv[2]),N=+process.argv[3],team=(process.argv[4]||'lion,tiger,bear,wolf,gorilla,fox,bull,panda').split(','),lo=+(process.argv[5]||54),hi=+(process.argv[6]||68),acc={};let tot=0,d=0;
+for(let i=0;i<2;i++){const c=fork(__filename);c.on('message',m=>{for(const k in m.w)acc[k]=(acc[k]||0)+m.w[k];tot+=m.n;if(++d===2)console.log(path.basename(path.dirname(file)),'kept',tot,'/',N,JSON.stringify(Object.fromEntries(team.map(k=>[k,+((acc[k]||0)/tot*100).toFixed(1)]))))});c.send({file,from:3e6+Math.floor(N*i/2),to:3e6+Math.floor(N*(i+1)/2),team,lo,hi})}

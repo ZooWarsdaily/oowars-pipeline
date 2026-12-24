@@ -183,7 +183,7 @@ const TRAIT={
   frog:{tongue:1},                                   // The Tongue: infects from a distance with his tongue
   rabbit:{zig:1},                                    // The Zigzag: zigzags away very fast, but gets tired
 };
-const BAL={"lion":0.981,"tiger":0.979,"bear":1.089,"wolf":1.039,"gorilla":0.989,"fox":1.011,"bull":0.835,"panda":1.167,"elephant":1.165,"penguin":0.893,"kangaroo":1.039,"turtle":0.788,"crocodile":1.015,"frog":0.999,"rabbit":1.585}; // speed handicaps (when running away) tuned so that everyone wins about as often
+const BAL={"lion":0.998,"tiger":0.967,"bear":1.092,"wolf":0.956,"gorilla":1.129,"fox":1.043,"bull":0.789,"panda":1.151,"elephant":1.199,"penguin":0.815,"kangaroo":1.06,"turtle":0.786,"crocodile":1.049,"frog":0.981,"rabbit":1.769}; // speed handicaps (when running away) tuned so that everyone wins about as often
 const SIZE={lion:1.04,tiger:1,bear:1.1,wolf:.98,gorilla:1.14,fox:.9,bull:1.06,panda:1.02,elephant:1.22,penguin:.92,kangaroo:1.1,turtle:.94,crocodile:1.06,frog:.9,rabbit:.9};
 const CAM0=-.5; // camera direction at the start: the team photo faces it
 /* pace: the pack is slower than the clean animals, and speeds up while nobody gets caught.
@@ -238,7 +238,7 @@ function createGame(seed,opts){opts=opts||{};
             const sc=dd+(o.i===a.target?-1.2:0)+(o.shell>0?6:0)+crowd*.9+(a.T.grudge&&r>0?-Math.hypot(o.p[0],o.p[1])*.25:0);if(sc<bs){bs=sc;best=o}}
           if(best){a.target=best.i;dx=best.p[0]+best.v[0]*.25-a.p[0];dz=best.p[1]+best.v[1]*.25-a.p[1];const bd=Math.hypot(best.p[0]-a.p[0],best.p[1]-a.p[1]);near=Math.min(near,bd);
             sp=a.spd0*(a.cd>0?.25:hs*(a.T.carry||1));
-            if(G.anti.on){dx=G.anti.p[0]-a.p[0];dz=G.anti.p[1]-a.p[1];sp=a.spd0*.6} // the whole pack races for the antidote
+            if(G.anti.on){dx=G.anti.p[0]-a.p[0];dz=G.anti.p[1]-a.p[1];sp=a.spd0*.45} // the whole pack races for the antidote
             if(!G.anti.on&&a.T.leap&&a.cd<=0&&a.leapCd<=0&&!a.leap&&bd>1.8&&bd<3.9){let tx=best.p[0]+best.v[0]*.34,tz=best.p[1]+best.v[1]*.34;const tr=Math.hypot(tx,tz),lm=G.Rc-.8;if(tr>lm){tx*=lm/tr;tz*=lm/tr}a.leap={t:0,dur:.4,from:a.p.slice(),to:[tx,tz]};a.leapCd=3.2;emit('leap',{i:a.i})}
             if(!G.anti.on&&a.T.lunge&&a.cd<=0&&a.leapCd<=0&&!a.leap&&bd>1.3&&bd<3.3){let tx=best.p[0]+best.v[0]*.2,tz=best.p[1]+best.v[1]*.2;const tr=Math.hypot(tx,tz),lm=G.Rc-.8;if(tr>lm){tx*=lm/tr;tz*=lm/tr}a.leap={t:0,dur:.26,from:a.p.slice(),to:[tx,tz],flat:1};a.leapCd=2.9;emit('lunge',{i:a.i})}
             // catch
@@ -309,8 +309,8 @@ function previewGame(seed,opts){const G=createGame(seed,opts);let n=0;while(!G.d
   return{seed,winner:G.winner?G.winner.k:null,zero:G.zero>=0?G.animals[G.zero].k:null,kinds:G.animals.map(a=>a.k),dur:G.vt,tags:G.tags,gaps:G.gaps.slice(),calmHits:G.calmHits,minTags:0,roundTags:[],order:G.caught.map(i=>G.animals[i].k)}}
 /* Find a well-paced game (optionally won by `winner`): no catch too soon after the previous one, no long wait. */
 function findSeed(winner,from,tries,opts){from=from>>>0;let best=null;
-  for(let i=0;i<(tries||400);i++){const r=previewGame((from+i*2654435761)>>>0,opts);if(!r.winner||(winner&&r.winner!==winner)||r.dur<55||r.dur>68)continue;
-    const mn=Math.min(...r.gaps),mx=Math.max(...r.gaps),sc=mn*2-mx-r.calmHits*3-Math.abs(r.dur-61)*.3;if(!best||sc>best.sc){best=r;best.sc=sc}if(mn>=5&&mx<=12&&!r.calmHits)break}
+  for(let i=0;i<(tries||400);i++){const r=previewGame((from+i*2654435761)>>>0,opts);if(!r.winner||(winner&&r.winner!==winner)||r.dur<55||r.dur>78)continue;
+    const mn=Math.min(...r.gaps),mx=Math.max(...r.gaps),sc=mn*2-mx-r.calmHits*3-Math.abs(r.dur-65)*.3;if(!best||sc>best.sc){best=r;best.sc=sc}if(mn>=5&&mx<=12&&!r.calmHits)break}
   return best}
 if(typeof module!=='undefined'&&module.exports)module.exports={createGame,previewGame,findSeed,KINDS,ALL_KINDS,BAL,TRAIT,HS};
 

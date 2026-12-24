@@ -109,7 +109,7 @@ function scoreOther(seeds, isVoid) {
 // Musical Chairs: as many rounds with a shove as possible ; Infection: catches well spaced (no catch right after another, no long wait)
 const RATE = {
   'musical-chairs-3d': m => m.dur < 55 || m.dur > 68 ? -1 : +(10 + m.tags + m.roundTags.filter(x => x > 0).length * 2 - Math.abs(m.dur - 61) * .5).toFixed(2),
-  'infection-3d': m => m.dur < 55 || m.dur > 68 || !m.gaps.length ? -1 : +(30 + Math.min(...m.gaps) * 2 - Math.max(...m.gaps) - m.calmHits * 3 - Math.abs(m.dur - 61) * .3).toFixed(2),
+  'infection-3d': m => m.dur < 55 || m.dur > 78 || !m.gaps.length ? -1 : +(30 + Math.min(...m.gaps) * 2 - Math.max(...m.gaps) - m.calmHits * 3 - Math.abs(m.dur - 65) * .3).toFixed(2),
 };
 function rate(m) {
   if (m.dur < 54 || m.dur > 68 || m.minTags < 1) return -1;
