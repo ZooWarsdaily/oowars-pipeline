@@ -1,0 +1,25 @@
+{
+  "channelId": "6af611d662b70b94b00d5648",
+  "schedulingType": "automatic",
+  "mode": "customScheduled",
+  "dueAt": "2026-12-28T12:30:00+01:00",
+  "text": "Dance, wait for the stop, grab a cushion on a frozen lake. Seven rounds, one animal left sitting.\nDid your pick make it to the final duel?\n🏆 Season 2: Fox & Wolf tied at the top (3 wins)\n\n#shorts #zoowars #musicalchairs #satisfying",
+  "assets": [
+    {
+      "video": {
+        "url": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-28/ZW-20261228-1.mp4",
+        "metadata": {}
+      }
+    }
+  ],
+  "metadata": {
+    "youtube": {
+      "type": "short",
+      "title": "Musical Chairs: Last Animal Sitting Wins",
+      "categoryId": "20",
+      "madeForKids": false,
+      "privacy": "public",
+      "notifySubscribers": true
+    }
+  }
+}

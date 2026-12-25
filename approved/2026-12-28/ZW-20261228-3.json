@@ -1,0 +1,38 @@
+{
+  "id": "ZW-20261228-3",
+  "game": "Color War",
+  "publishDate": "2026-12-28",
+  "slot": 3,
+  "time": "16:00",
+  "timezone": "Europe/Paris",
+  "seed": 3161431753,
+  "winner": "Wolf",
+  "highlights": {
+    "eliminations": 5,
+    "finalMargin": null,
+    "videoSeconds": 66.9,
+    "score": 15,
+    "gamesPreviewed": 6
+  },
+  "file": {
+    "name": "ZW-20261228-3.mp4",
+    "at": "2026-12-25T21:51:57+01:00",
+    "ok": true,
+    "problems": [],
+    "duration": 66.9,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "videoCodec": "h264",
+    "audioCodec": "aac",
+    "sizeMB": 17.86,
+    "sha256": "adbc211d5b6af1e83ab4b49c90e1971f7551ab32e8c5935e085349fea48e2a54",
+    "luminance": [
+      115.7,
+      109.7,
+      106.5,
+      99.9,
+      35.7
+    ]
+  }
+}
