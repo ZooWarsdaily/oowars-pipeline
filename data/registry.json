@@ -24938,7 +24938,7 @@
       "slot": 1,
       "time": "12:30",
       "game": "hot-potato-3d",
-      "status": "planned",
+      "status": "error",
       "plan": {
         "winner": "penguin",
         "theme": "jungle",
@@ -24994,55 +24994,137 @@
           "from": "error",
           "to": "planned",
           "note": "retry 1"
+        },
+        {
+          "at": "2026-12-25T21:26:09+01:00",
+          "from": "planned",
+          "to": "produced",
+          "note": "render ok"
+        },
+        {
+          "at": "2026-12-25T21:26:25+01:00",
+          "from": "produced",
+          "to": "error",
+          "note": "qc failed"
+        },
+        {
+          "at": "2026-12-25T21:26:25+01:00",
+          "from": "error",
+          "to": "planned",
+          "note": "retry 2"
+        },
+        {
+          "at": "2026-12-25T21:35:34+01:00",
+          "from": "planned",
+          "to": "produced",
+          "note": "render ok"
+        },
+        {
+          "at": "2026-12-25T21:35:52+01:00",
+          "from": "produced",
+          "to": "error",
+          "note": "qc failed"
         }
       ],
-      "lastError": "qc: size 97.1 MB",
+      "lastError": "qc: size 99.1 MB",
       "selection": {
-        "seed": 3853914160,
+        "seed": 1273192223,
         "metrics": {
-          "seed": 3853914160,
+          "seed": 1273192223,
           "winner": "penguin",
-          "dur": 63.42,
-          "tags": 20,
+          "dur": 64.18,
+          "tags": 21,
           "minTags": 2,
           "roundTags": [
             4,
             3,
             3,
             3,
-            2,
+            3,
             3,
             2
           ],
-          "clutch": 8,
-          "dodges": 18,
+          "clutch": 7,
+          "dodges": 23,
           "finalTags": 2,
-          "finalDur": 4.67,
+          "finalDur": 4.85,
           "order": [
-            "panda",
-            "tiger",
-            "crocodile",
-            "elephant",
-            "rabbit",
+            "kangaroo",
             "frog",
-            "kangaroo"
+            "tiger",
+            "rabbit",
+            "elephant",
+            "crocodile",
+            "panda"
           ],
-          "score": 59.79
+          "score": 57.41
         },
         "simulated": 600,
         "runnersUp": [
           {
-            "seed": 1186138639,
-            "score": 56.96
+            "seed": 364051624,
+            "score": 54.72
           },
           {
-            "seed": 3592982319,
-            "score": 55.81
+            "seed": 1090344489,
+            "score": 52.84
           },
           {
-            "seed": 532831810,
-            "score": 55.81
+            "seed": 2343599107,
+            "score": 52.56
           }
+        ]
+      },
+      "render": {
+        "file": "production/2026-12-27/ZW-20261227-1.mp4",
+        "seconds": 506,
+        "info": {
+          "seed": 1273192223,
+          "theme": "jungle",
+          "vt": 64.19999999999764,
+          "phase": "win",
+          "tags": 21,
+          "winner": "penguin",
+          "order": [
+            "kangaroo",
+            "frog",
+            "tiger",
+            "rabbit",
+            "elephant",
+            "crocodile",
+            "panda"
+          ],
+          "kinds": [
+            1,
+            2,
+            0,
+            0,
+            2,
+            1,
+            0
+          ]
+        }
+      },
+      "qc": {
+        "at": "2026-12-25T21:35:52+01:00",
+        "ok": false,
+        "problems": [
+          "size 99.1 MB"
+        ],
+        "duration": 64.2,
+        "width": 1080,
+        "height": 1920,
+        "fps": 30,
+        "videoCodec": "h264",
+        "audioCodec": "aac",
+        "sizeMB": 99.09,
+        "sha256": "f7349b0b7fd6e30de91a8b25d47f5e6d38d1eb653923e83a52811b57143334e0",
+        "luminance": [
+          145.2,
+          154.6,
+          153.2,
+          142.5,
+          145.1
         ]
       }
     },
@@ -25487,5 +25569,5 @@
     "2t|Paint the Map! Animal Territory War",
     "yte|New Zoo Wars battle every day."
   ],
-  "updatedAt": "2026-12-25T21:20:29+01:00"
+  "updatedAt": "2026-12-25T21:35:52+01:00"
 }

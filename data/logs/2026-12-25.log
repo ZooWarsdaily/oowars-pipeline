@@ -78,3 +78,28 @@
 2026-12-25T21:20:14+01:00 [publisher] ZW-20261227-3: youtube slot 16:00 is SKIPPED (regle-1-short-par-jour) — no Buffer post
 2026-12-25T21:20:29+01:00 [publisher] ZW-20261227-2: tiktok confirmed by Buffer, post 6b2ed006b240e18b87a5c165 (scheduled)
 2026-12-25T21:20:29+01:00 [publisher] ZW-20261227-3: tiktok confirmed by Buffer, post 6b2ed0079150bd720a630c56 (scheduled)
+2026-12-25T21:20:41+01:00 [producer] ZW-20261227-1 | part 1 frame 300 / 951
+2026-12-25T21:20:54+01:00 [producer] ZW-20261227-1 | part 0 frame 300 / 952
+2026-12-25T21:23:08+01:00 [producer] ZW-20261227-1 | part 1 frame 600 / 951
+2026-12-25T21:23:27+01:00 [producer] ZW-20261227-1 | part 0 frame 600 / 952
+2026-12-25T21:25:36+01:00 [producer] ZW-20261227-1 | part 1 frame 900 / 951
+2026-12-25T21:25:45+01:00 [producer] ZW-20261227-1 | part 0 frame 900 / 952
+2026-12-25T21:26:09+01:00 [producer] ZW-20261227-1 | DONE /home/claude/oowars-pipeline/production/2026-12-27/ZW-20261227-1.mp4 in 526 s {"seed":3853914160,"theme":"jungle","vt":63.433333333331014,"phase":"win","tags":20,"winner":"penguin","order":["panda","tiger","crocodile","elephant","rabbit","frog","kangaroo"],"kinds":[2,0,0,0,1,2,1]}
+2026-12-25T21:26:09+01:00 [producer] ZW-20261227-1: rendered in 9 min
+2026-12-25T21:26:25+01:00 [producer] ZW-20261227-1: QC FAILED ["size 97.6 MB"]
+2026-12-25T21:27:08+01:00 [producer] ZW-20261227-1: 600 games simulated in 40s, 65 valid with the planned winner
+2026-12-25T21:27:08+01:00 [producer] ZW-20261227-1: best seed 1273192223 score 57.41 {"tags":21,"clutch":7,"final":2,"dur":64.18}
+2026-12-25T21:27:08+01:00 [producer] ZW-20261227-1: render starts (seed 1273192223, jungle)
+2026-12-25T21:27:13+01:00 [producer] ZW-20261227-1 | seed 1273192223 frames 1926
+2026-12-25T21:29:43+01:00 [producer] ZW-20261227-1 | part 0 frame 300 / 963
+2026-12-25T21:29:45+01:00 [producer] ZW-20261227-1 | part 1 frame 300 / 963
+2026-12-25T21:32:17+01:00 [producer] ZW-20261227-1 | part 0 frame 600 / 963
+2026-12-25T21:32:33+01:00 [producer] ZW-20261227-1 | part 1 frame 600 / 963
+2026-12-25T21:34:41+01:00 [producer] ZW-20261227-1 | part 0 frame 900 / 963
+2026-12-25T21:35:03+01:00 [producer] ZW-20261227-1 | part 1 frame 900 / 963
+2026-12-25T21:35:34+01:00 [producer] ZW-20261227-1 | DONE /home/claude/oowars-pipeline/production/2026-12-27/ZW-20261227-1.mp4 in 505 s {"seed":1273192223,"theme":"jungle","vt":64.19999999999764,"phase":"win","tags":21,"winner":"penguin","order":["kangaroo","frog","tiger","rabbit","elephant","crocodile","panda"],"kinds":[1,2,0,0,2,1,0]}
+2026-12-25T21:35:34+01:00 [producer] ZW-20261227-1: rendered in 8 min
+2026-12-25T21:35:52+01:00 [producer] ZW-20261227-1: QC FAILED ["size 99.1 MB"]
+2026-12-25T21:35:52+01:00 [producer] ZW-20261227-2 already scheduled
+2026-12-25T21:35:52+01:00 [producer] ZW-20261227-3 already scheduled
+2026-12-25T21:35:52+01:00 [producer] run 2026-12-27 finished: ZW-20261227-1=error ZW-20261227-2=scheduled ZW-20261227-3=scheduled
