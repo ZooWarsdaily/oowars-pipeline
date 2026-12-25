@@ -1,0 +1,4 @@
+2026-12-25T21:17:22+01:00 [producer] ZW-20261227-1: 600 games simulated in 59s, 86 valid with the planned winner
+2026-12-25T21:17:22+01:00 [producer] ZW-20261227-1: best seed 3853914160 score 59.79 {"tags":20,"clutch":8,"final":2,"dur":63.42}
+2026-12-25T21:17:22+01:00 [producer] ZW-20261227-1: render starts (seed 3853914160, jungle)
+2026-12-25T21:17:29+01:00 [producer] ZW-20261227-1 | seed 3853914160 frames 1903

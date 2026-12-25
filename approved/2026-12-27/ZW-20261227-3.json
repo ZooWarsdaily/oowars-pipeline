@@ -1,0 +1,38 @@
+{
+  "id": "ZW-20261227-3",
+  "game": "Territory War",
+  "publishDate": "2026-12-27",
+  "slot": 3,
+  "time": "16:00",
+  "timezone": "Europe/Paris",
+  "seed": 2712115358,
+  "winner": "Wolf",
+  "highlights": {
+    "eliminations": 5,
+    "finalMargin": null,
+    "videoSeconds": 66.9,
+    "score": 5,
+    "gamesPreviewed": 6
+  },
+  "file": {
+    "name": "ZW-20261227-3.mp4",
+    "at": "2026-12-25T21:16:09+01:00",
+    "ok": true,
+    "problems": [],
+    "duration": 66.9,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "videoCodec": "h264",
+    "audioCodec": "aac",
+    "sizeMB": 19.44,
+    "sha256": "b4a50d38350778097d1a2dea8b182b306264255961a10be4895d0e2eef193bb5",
+    "luminance": [
+      89.8,
+      109.8,
+      117.7,
+      116.2,
+      37.8
+    ]
+  }
+}
