@@ -1,0 +1,38 @@
+{
+  "id": "ZW-20261229-2",
+  "game": "Territory War",
+  "publishDate": "2026-12-29",
+  "slot": 2,
+  "time": "19:00",
+  "timezone": "Europe/Paris",
+  "seed": 637314680,
+  "winner": "Snake",
+  "highlights": {
+    "eliminations": 5,
+    "finalMargin": null,
+    "videoSeconds": 66.9,
+    "score": 15,
+    "gamesPreviewed": 6
+  },
+  "file": {
+    "name": "ZW-20261229-2.mp4",
+    "at": "2026-12-26T21:23:35+01:00",
+    "ok": true,
+    "problems": [],
+    "duration": 66.9,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "videoCodec": "h264",
+    "audioCodec": "aac",
+    "sizeMB": 17.85,
+    "sha256": "9ed6d4d4d60e083d91b58d61b6409db0b47f56d6f7bd86d7467c6ed8c8e77d88",
+    "luminance": [
+      90.6,
+      102.1,
+      111.1,
+      104.9,
+      38.1
+    ]
+  }
+}

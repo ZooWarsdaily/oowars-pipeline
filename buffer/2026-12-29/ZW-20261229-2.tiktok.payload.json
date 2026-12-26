@@ -1,0 +1,18 @@
+{
+  "channelId": "6af60dc162b70b94b00d05a1",
+  "schedulingType": "automatic",
+  "mode": "customScheduled",
+  "dueAt": "2026-12-29T19:00:00+01:00",
+  "text": "Who will own the map? 🎨\n\nCall your winner in the comments 👇\n\n#zoowars #territorywar #satisfying #whowouldwin #simulation",
+  "assets": [
+    {
+      "video": {
+        "url": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-29/ZW-20261229-2-tt.mp4",
+        "metadata": {
+          "thumbnailOffset": 950
+        }
+      }
+    }
+  ],
+  "metadata": {}
+}
