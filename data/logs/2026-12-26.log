@@ -92,3 +92,11 @@
 2026-12-26T21:29:51+01:00 [publisher] ZW-20261229-3: tiktok payload ready (live)
 2026-12-26T21:30:05+01:00 [publisher] ZW-20261229-2: tiktok confirmed by Buffer, post 6b3023c7e70c382fd895db82 (scheduled)
 2026-12-26T21:30:05+01:00 [publisher] ZW-20261229-3: tiktok confirmed by Buffer, post 6b3023c82b0a8710746cfe1a (scheduled)
+2026-12-26T21:30:15+01:00 [monitor] check 2026-12-27: OK (6/6) {"issues":0,"actions":0}
+2026-12-26T21:30:20+01:00 [monitor] check 2026-12-27: OK (6/6) {"issues":0,"actions":0}
+2026-12-26T21:30:25+01:00 [publisher] ZW-20261226-1: tiktok published
+2026-12-26T21:30:25+01:00 [publisher] ZW-20261226-1: youtube published
+2026-12-26T21:30:25+01:00 [publisher] ZW-20261226-2: tiktok published
+2026-12-26T21:30:25+01:00 [publisher] ZW-20261226-3: tiktok published
+2026-12-26T21:30:54+01:00 [analytics] snapshot: 229 posts with metrics stored
+2026-12-26T21:30:57+01:00 [orchestrator] media pruned: ZW-20261226-1, ZW-20261226-2, ZW-20261226-3
