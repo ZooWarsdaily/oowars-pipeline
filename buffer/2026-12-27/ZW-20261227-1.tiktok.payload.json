@@ -1,0 +1,18 @@
+{
+  "channelId": "6af60dc162b70b94b00d05a1",
+  "schedulingType": "automatic",
+  "mode": "customScheduled",
+  "dueAt": "2026-12-27T12:30:00+01:00",
+  "text": "8 animals. 1 bomb. Only one survives 💣\nHot potato battle in the jungle arena.\n\nWho did you pick? 👇\n🏆 Season 2: Fox & Wolf tied at the top (3 wins)\n\n#zoowars #simulation #animalbattle #hotpotato #satisfying",
+  "assets": [
+    {
+      "video": {
+        "url": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-27/ZW-20261227-1-tt.mp4",
+        "metadata": {
+          "thumbnailOffset": 2500
+        }
+      }
+    }
+  ],
+  "metadata": {}
+}

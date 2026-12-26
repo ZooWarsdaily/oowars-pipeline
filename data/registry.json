@@ -24946,7 +24946,7 @@
       "slot": 1,
       "time": "12:30",
       "game": "hot-potato-3d",
-      "status": "error",
+      "status": "scheduled",
       "plan": {
         "winner": "penguin",
         "theme": "jungle",
@@ -24961,7 +24961,30 @@
           "kangaroo"
         ]
       },
-      "posts": {},
+      "posts": {
+        "tiktok": {
+          "status": "scheduled",
+          "dueAt": "2026-12-27T11:30:00.000Z",
+          "payload": "buffer/2026-12-27/ZW-20261227-1.tiktok.payload.json",
+          "mode": "live",
+          "at": "2026-12-26T21:11:21+01:00",
+          "bufferPostId": "6b301f733b7750b7ea247e0a",
+          "bufferStatus": "scheduled",
+          "recordedAt": "2026-12-26T21:11:36+01:00",
+          "simulated": false
+        },
+        "youtube": {
+          "status": "scheduled",
+          "dueAt": "2026-12-27T11:30:00.000Z",
+          "payload": "buffer/2026-12-27/ZW-20261227-1.youtube.payload.json",
+          "mode": "live",
+          "at": "2026-12-26T21:11:49+01:00",
+          "bufferPostId": "6b301f8e08ffecf39e9d2720",
+          "bufferStatus": "scheduled",
+          "recordedAt": "2026-12-26T21:12:05+01:00",
+          "simulated": false
+        }
+      },
       "history": [
         {
           "at": "2026-12-25T20:49:06+01:00",
@@ -25032,80 +25055,109 @@
           "from": "produced",
           "to": "error",
           "note": "qc failed"
+        },
+        {
+          "at": "2026-12-26T20:50:50+01:00",
+          "from": "error",
+          "to": "planned",
+          "note": "retry 1"
+        },
+        {
+          "at": "2026-12-26T21:01:01+01:00",
+          "from": "planned",
+          "to": "produced",
+          "note": "render ok"
+        },
+        {
+          "at": "2026-12-26T21:01:12+01:00",
+          "from": "produced",
+          "to": "validated",
+          "note": "qc ok"
+        },
+        {
+          "at": "2026-12-26T21:11:06+01:00",
+          "from": "validated",
+          "to": "uploaded",
+          "note": "http sha256 ok"
+        },
+        {
+          "at": "2026-12-26T21:12:05+01:00",
+          "from": "uploaded",
+          "to": "scheduled",
+          "note": "tiktok 6b301f733b7750b7ea247e0a / youtube 6b301f8e08ffecf39e9d2720"
         }
       ],
-      "lastError": "qc: size 99.1 MB",
       "selection": {
-        "seed": 1273192223,
+        "seed": 1815312056,
         "metrics": {
-          "seed": 1273192223,
+          "seed": 1815312056,
           "winner": "penguin",
-          "dur": 64.18,
-          "tags": 21,
+          "dur": 63.82,
+          "tags": 20,
           "minTags": 2,
           "roundTags": [
             4,
             3,
             3,
+            2,
+            2,
             3,
-            3,
-            3,
-            2
+            3
           ],
           "clutch": 7,
-          "dodges": 23,
-          "finalTags": 2,
-          "finalDur": 4.85,
+          "dodges": 19,
+          "finalTags": 3,
+          "finalDur": 4.75,
           "order": [
-            "kangaroo",
             "frog",
             "tiger",
-            "rabbit",
-            "elephant",
             "crocodile",
-            "panda"
+            "elephant",
+            "panda",
+            "kangaroo",
+            "rabbit"
           ],
-          "score": 57.41
+          "score": 58.59
         },
         "simulated": 600,
         "runnersUp": [
           {
-            "seed": 364051624,
-            "score": 54.72
+            "seed": 527136229,
+            "score": 57.7
           },
           {
-            "seed": 1090344489,
-            "score": 52.84
+            "seed": 3756794712,
+            "score": 56.59
           },
           {
-            "seed": 2343599107,
-            "score": 52.56
+            "seed": 153199072,
+            "score": 56.41
           }
         ]
       },
       "render": {
         "file": "production/2026-12-27/ZW-20261227-1.mp4",
-        "seconds": 506,
+        "seconds": 572,
         "info": {
-          "seed": 1273192223,
+          "seed": 1815312056,
           "theme": "jungle",
-          "vt": 64.19999999999764,
+          "vt": 63.83333333333099,
           "phase": "win",
-          "tags": 21,
+          "tags": 20,
           "winner": "penguin",
           "order": [
-            "kangaroo",
             "frog",
             "tiger",
-            "rabbit",
-            "elephant",
             "crocodile",
-            "panda"
+            "elephant",
+            "panda",
+            "kangaroo",
+            "rabbit"
           ],
           "kinds": [
+            0,
             1,
             2,
-            0,
             0,
             2,
             1,
@@ -25114,26 +25166,64 @@
         }
       },
       "qc": {
-        "at": "2026-12-25T21:35:52+01:00",
-        "ok": false,
-        "problems": [
-          "size 99.1 MB"
-        ],
-        "duration": 64.2,
+        "at": "2026-12-26T21:01:12+01:00",
+        "ok": true,
+        "problems": [],
+        "duration": 63.83,
         "width": 1080,
         "height": 1920,
         "fps": 30,
         "videoCodec": "h264",
         "audioCodec": "aac",
-        "sizeMB": 99.09,
-        "sha256": "f7349b0b7fd6e30de91a8b25d47f5e6d38d1eb653923e83a52811b57143334e0",
+        "sizeMB": 66.13,
+        "sha256": "f4d52f7a6f05e45f66d6a5dde963086221acaf768f52cf89a0ed79287a745e1c",
         "luminance": [
-          145.2,
-          154.6,
-          153.2,
-          142.5,
-          145.1
+          151,
+          149.5,
+          154.7,
+          148.4,
+          132.8
         ]
+      },
+      "approvedFile": "approved/2026-12-27/ZW-20261227-1.mp4",
+      "fiche": "approved/2026-12-27/ZW-20261227-1.json",
+      "tiktokCut": {
+        "file": "approved/2026-12-27/ZW-20261227-1-tt.mp4",
+        "experiment": "T11-tiktok-ouverture-choc",
+        "mode": "teaser",
+        "parts": [
+          [
+            34.53,
+            36.03
+          ],
+          [
+            0.6,
+            63.83
+          ]
+        ],
+        "coverMs": 2500,
+        "qc": {
+          "at": "2026-12-26T21:10:39+01:00",
+          "ok": true,
+          "problems": [],
+          "duration": 64.73,
+          "sizeMB": 76.97,
+          "sha256": "4795357536f1d5730f90d08ecec521a8b30d0fbb0e885b3a19c4bb00312ba07c"
+        }
+      },
+      "publicUrl": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-27/ZW-20261227-1.mp4",
+      "uploadCheck": "http sha256 ok",
+      "publicUrlTiktok": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-27/ZW-20261227-1-tt.mp4",
+      "uploadCheckTiktok": "http sha256 ok",
+      "captions": {
+        "tiktok": {
+          "text": "8 animals. 1 bomb. Only one survives 💣\nHot potato battle in the jungle arena.\n\nWho did you pick? 👇\n🏆 Season 2: Fox & Wolf tied at the top (3 wins)\n\n#zoowars #simulation #animalbattle #hotpotato #satisfying"
+        },
+        "youtube": {
+          "title": "Pass the Bomb or Explode! Animal Battle",
+          "text": "A new Zoo Wars hot potato battle in the jungle arena: tag, dodge and survive until only one animal is left.\nDid your pick make it to the final duel?\n🏆 Season 2: Fox & Wolf tied at the top (3 wins)\n\n#shorts #zoowars #simulation #animalbattle"
+        },
+        "at": "2026-12-26T21:11:06+01:00"
       }
     },
     "ZW-20261227-2": {
@@ -26042,15 +26132,121 @@
         },
         "at": "2026-12-25T21:53:43+01:00"
       }
+    },
+    "ZW-20261229-1": {
+      "id": "ZW-20261229-1",
+      "date": "2026-12-29",
+      "slot": 1,
+      "time": "12:30",
+      "game": "infection-3d",
+      "status": "planned",
+      "plan": {
+        "winner": "bull",
+        "theme": "space",
+        "roster": [
+          "turtle",
+          "bull",
+          "bear",
+          "lion",
+          "gorilla",
+          "fox",
+          "wolf",
+          "crocodile"
+        ]
+      },
+      "posts": {},
+      "history": [
+        {
+          "at": "2026-12-26T21:08:10+01:00",
+          "to": "planned"
+        }
+      ],
+      "selection": {
+        "seed": 37680047,
+        "metrics": {
+          "seed": 37680047,
+          "winner": "bull",
+          "dur": 64.88,
+          "tags": 8,
+          "roundTags": [],
+          "gaps": [
+            11.36,
+            11.73,
+            9.6,
+            6.98,
+            5.84,
+            4.07,
+            4.67
+          ],
+          "calmHits": 1,
+          "order": [
+            "lion",
+            "wolf",
+            "turtle",
+            "crocodile",
+            "gorilla",
+            "bear",
+            "fox"
+          ],
+          "score": 23.37
+        },
+        "simulated": 600,
+        "runnersUp": [
+          {
+            "seed": 3044471516,
+            "score": 23.18
+          },
+          {
+            "seed": 1944241494,
+            "score": 22.84
+          },
+          {
+            "seed": 212286092,
+            "score": 22.29
+          }
+        ]
+      }
+    },
+    "ZW-20261229-2": {
+      "id": "ZW-20261229-2",
+      "date": "2026-12-29",
+      "slot": 2,
+      "time": "19:00",
+      "game": "arena2d",
+      "status": "planned",
+      "plan": {
+        "winner": null,
+        "theme": "terr"
+      },
+      "posts": {},
+      "history": [
+        {
+          "at": "2026-12-26T21:08:10+01:00",
+          "to": "planned"
+        }
+      ]
+    },
+    "ZW-20261229-3": {
+      "id": "ZW-20261229-3",
+      "date": "2026-12-29",
+      "slot": 3,
+      "time": "16:00",
+      "game": "arena2d",
+      "status": "planned",
+      "plan": {
+        "winner": null,
+        "theme": "hot"
+      },
+      "posts": {},
+      "history": [
+        {
+          "at": "2026-12-26T21:08:10+01:00",
+          "to": "planned"
+        }
+      ]
     }
   },
   "captionsUsed": [
-    "tth2|Pick fast 👇 who survives this one?",
-    "3h|Run from the pack 🏃💨",
-    "ttq|Call your winner in the comments 👇",
-    "3t|Animal Infection – Pick Your Survivor",
-    "yte|Did your pick make it to the final duel?",
-    "tth2|One animal wins. Pick yours NOW 👇",
     "2h|Nobody wants this bomb 😬",
     "ttq|Which animal should get a rematch?",
     "2t|Animal Hot Potato – Run From the Bomb",
@@ -26134,7 +26330,13 @@
     "2h|Last place is out every 12 seconds ⏱️",
     "ttq|Comment your animal before the end 👀",
     "2t|Six Colors, One Winner – Animal Color War",
-    "yte|Who did you pick? Tell us in the comments!"
+    "yte|Who did you pick? Tell us in the comments!",
+    "tt|8 animals. 1 bomb. Only one survives 💣|Who did you pick? 👇",
+    "tth|8 animals. 1 bomb. Only one survives 💣",
+    "ttq|Who did you pick? 👇",
+    "yt|Pass the Bomb or Explode! Animal Battle|A new Zoo Wars hot potato battle {theme}: tag, dodge and survive until only one animal is left.",
+    "ytt|Pass the Bomb or Explode! Animal Battle",
+    "yte|Did your pick make it to the final duel?"
   ],
-  "updatedAt": "2026-12-25T21:54:08+01:00"
+  "updatedAt": "2026-12-26T21:12:05+01:00"
 }

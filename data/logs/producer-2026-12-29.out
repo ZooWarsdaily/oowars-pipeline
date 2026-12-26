@@ -1,0 +1,7 @@
+2026-12-26T21:08:10+01:00 [producer] planned ZW-20261229-1 {"slot":"12:30","game":"infection-3d","theme":"space","winner":"random draw"}
+2026-12-26T21:08:10+01:00 [producer] planned ZW-20261229-2 {"slot":"19:00","game":"terr"}
+2026-12-26T21:08:10+01:00 [producer] planned ZW-20261229-3 {"slot":"16:00","game":"hot"}
+2026-12-26T21:09:29+01:00 [producer] ZW-20261229-1: 600 games simulated in 75s, 49 valid with the planned winner
+2026-12-26T21:09:29+01:00 [producer] ZW-20261229-1: best seed 37680047 score 23.37 {"tags":8,"dur":64.88}
+2026-12-26T21:09:29+01:00 [producer] ZW-20261229-1: render starts (seed 37680047, space)
+2026-12-26T21:09:35+01:00 [producer] ZW-20261229-1 | seed 37680047 frames 1947

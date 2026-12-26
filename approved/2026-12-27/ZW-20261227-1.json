@@ -1,0 +1,51 @@
+{
+  "id": "ZW-20261227-1",
+  "game": "Hot Potato 3D",
+  "publishDate": "2026-12-27",
+  "slot": 1,
+  "time": "12:30",
+  "timezone": "Europe/Paris",
+  "seed": 1815312056,
+  "theme": "jungle",
+  "winner": "penguin",
+  "eliminationOrder": [
+    "frog",
+    "tiger",
+    "crocodile",
+    "elephant",
+    "panda",
+    "kangaroo",
+    "rabbit"
+  ],
+  "highlights": {
+    "passes": 20,
+    "lastSecondPasses": 7,
+    "passesInFinalDuel": 3,
+    "finalDuelSeconds": 4.75,
+    "dodges": 19,
+    "gameSeconds": 63.82,
+    "score": 58.59,
+    "gamesSimulated": 600
+  },
+  "file": {
+    "name": "ZW-20261227-1.mp4",
+    "at": "2026-12-26T21:01:12+01:00",
+    "ok": true,
+    "problems": [],
+    "duration": 63.83,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "videoCodec": "h264",
+    "audioCodec": "aac",
+    "sizeMB": 66.13,
+    "sha256": "f4d52f7a6f05e45f66d6a5dde963086221acaf768f52cf89a0ed79287a745e1c",
+    "luminance": [
+      151,
+      149.5,
+      154.7,
+      148.4,
+      132.8
+    ]
+  }
+}

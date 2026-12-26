@@ -1,0 +1,25 @@
+{
+  "channelId": "6af611d662b70b94b00d5648",
+  "schedulingType": "automatic",
+  "mode": "customScheduled",
+  "dueAt": "2026-12-27T12:30:00+01:00",
+  "text": "A new Zoo Wars hot potato battle in the jungle arena: tag, dodge and survive until only one animal is left.\nDid your pick make it to the final duel?\n🏆 Season 2: Fox & Wolf tied at the top (3 wins)\n\n#shorts #zoowars #simulation #animalbattle",
+  "assets": [
+    {
+      "video": {
+        "url": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-27/ZW-20261227-1.mp4",
+        "metadata": {}
+      }
+    }
+  ],
+  "metadata": {
+    "youtube": {
+      "type": "short",
+      "title": "Pass the Bomb or Explode! Animal Battle",
+      "categoryId": "20",
+      "madeForKids": false,
+      "privacy": "public",
+      "notifySubscribers": true
+    }
+  }
+}

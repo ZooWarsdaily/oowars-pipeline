@@ -177,6 +177,7 @@ function render(id) {
     ch.on('close', code => {
       if (code !== 0 || !done || !fs.existsSync(out)) { L.withRegistry(r => { r.videos[id].lastError = 'render failed (code ' + code + ')'; setErr(r, id, 'render failed'); }); return ko(new Error('render failed ' + id)); }
       const info = JSON.parse(done.slice(done.indexOf('{')));
+      try { shrinkIfTooBig(v, out); } catch (e) { L.log(AG, `${id}: size reduction skipped: ` + String(e.message || e).slice(0, 200)); }
       if (v.game === 'arena2d') { try { loudnorm2d(v, out); } catch (e) { L.withRegistry(r => { r.videos[id].lastError = 'loudnorm failed: ' + String(e.message || e).slice(0, 200); setErr(r, id, 'loudnorm failed'); }); return ko(new Error('loudnorm failed ' + id)); } }
       L.withRegistry(r => {
         const x = r.videos[id]; x.render = { file: path.relative(L.P.root, out), seconds: Math.round((Date.now() - t0) / 1000), info };
@@ -198,6 +199,16 @@ function loudnorm2d(v, file) {
   const tmp = file.replace(/\.mp4$/, '.ln.mp4');
   execFileSync('ffmpeg', ['-v', 'error', '-y', '-i', file, '-c:v', 'copy', '-af', `loudnorm=I=${target}:TP=${A.truePeak || -1.5}:LRA=11`, '-ar', '48000', '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', tmp], { stdio: ['ignore', 'pipe', 'pipe'] });
   fs.renameSync(tmp, file); L.log(AG, `${v.id}: 2D audio normalised to ${target} LUFS`);
+}
+// size guard (added 26/12/2026): the version 2 of Hot Potato 3D (tight camera, jungle) comes out of engine/grender.js
+// at 97-100 MB (CRF 19), above qc.maxSizeMB, so every render failed QC. Post-production only, the game is untouched:
+// when the file is too big, the video track is re-encoded once at qc.shrinkCrf (default 22), audio copied as is.
+function shrinkIfTooBig(v, file) {
+  const Q = cfg.qc, lim = Q.maxSizeMB * 1048576; if (!fs.existsSync(file) || fs.statSync(file).size <= lim) return;
+  const before = fs.statSync(file).size, tmp = file.replace(/\.mp4$/, '.sm.mp4'), crf = String(Q.shrinkCrf || 22);
+  execFileSync('ffmpeg', ['-v', 'error', '-y', '-i', file, '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-crf', crf, '-preset', 'medium', '-c:a', 'copy', '-movflags', '+faststart', tmp], { stdio: ['ignore', 'pipe', 'pipe'] });
+  fs.renameSync(tmp, file);
+  L.log(AG, `${v.id}: video re-encoded at CRF ${crf} to fit the size limit (${(before / 1048576).toFixed(1)} -> ${(fs.statSync(file).size / 1048576).toFixed(1)} MB)`);
 }
 // end-screen line for a 3D video: the winner's season rank once this win is counted, e.g. "SEASON 1 · #2 · 5 WINS"
 function standingLine(v) {
