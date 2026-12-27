@@ -1,0 +1,8 @@
+2026-12-27T20:45:25+01:00 [orchestrator] plan: D+1 2026-12-28 complete | D+2 2026-12-29 complete | D+3 2026-12-30 not complete -> produce nothing
+2026-12-27T20:45:43+01:00 [monitor] check 2026-12-28: OK (6/6) {"issues":0,"actions":0}
+2026-12-27T20:46:18+01:00 [publisher] ZW-20261227-1: tiktok published
+2026-12-27T20:46:18+01:00 [publisher] ZW-20261227-1: youtube published
+2026-12-27T20:46:18+01:00 [publisher] ZW-20261227-2: tiktok published
+2026-12-27T20:46:18+01:00 [publisher] ZW-20261227-3: tiktok published
+2026-12-27T20:46:18+01:00 [analytics] snapshot: 233 posts with metrics stored
+2026-12-27T20:56:40+01:00 [orchestrator] media pruned: ZW-20261227-1, ZW-20261227-2, ZW-20261227-3
