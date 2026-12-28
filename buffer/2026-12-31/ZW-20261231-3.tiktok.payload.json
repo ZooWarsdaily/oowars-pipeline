@@ -1,0 +1,18 @@
+{
+  "channelId": "6af60dc162b70b94b00d05a1",
+  "schedulingType": "automatic",
+  "mode": "customScheduled",
+  "dueAt": "2026-12-31T16:00:00+01:00",
+  "text": "The board is a battlefield 🟦\n\nWho was the sneakiest player?\n\n#zoowars #colorwar #simulation #satisfying #whowouldwin",
+  "assets": [
+    {
+      "video": {
+        "url": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-31/ZW-20261231-3-tt.mp4",
+        "metadata": {
+          "thumbnailOffset": 950
+        }
+      }
+    }
+  ],
+  "metadata": {}
+}

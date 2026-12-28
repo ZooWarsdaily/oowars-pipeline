@@ -1,0 +1,38 @@
+{
+  "id": "ZW-20261231-3",
+  "game": "Color War",
+  "publishDate": "2026-12-31",
+  "slot": 3,
+  "time": "16:00",
+  "timezone": "Europe/Paris",
+  "seed": 2524384268,
+  "winner": "Bull",
+  "highlights": {
+    "eliminations": 5,
+    "finalMargin": null,
+    "videoSeconds": 66.9,
+    "score": 15,
+    "gamesPreviewed": 6
+  },
+  "file": {
+    "name": "ZW-20261231-3.mp4",
+    "at": "2026-12-28T21:25:25+01:00",
+    "ok": true,
+    "problems": [],
+    "duration": 66.9,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "videoCodec": "h264",
+    "audioCodec": "aac",
+    "sizeMB": 25.99,
+    "sha256": "c3dee9f1fadd935993690a7ba7a1b71c6e0e74fd5fe925a975d0ae49448f3c63",
+    "luminance": [
+      115.8,
+      110.2,
+      109.9,
+      113,
+      38.5
+    ]
+  }
+}

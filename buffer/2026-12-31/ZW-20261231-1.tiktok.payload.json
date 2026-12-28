@@ -1,0 +1,18 @@
+{
+  "channelId": "6af60dc162b70b94b00d05a1",
+  "schedulingType": "automatic",
+  "mode": "customScheduled",
+  "dueAt": "2026-12-31T12:30:00+01:00",
+  "text": "When the music stops… RUN 🎵\nMusical chairs with lava bubbling below.\n\nWho deserved to win?\n🏆 Season 2 leader: Wolf (4 wins)\n\n#zoowars #musicalchairs #simulation #whowouldwin #animalbattle",
+  "assets": [
+    {
+      "video": {
+        "url": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-31/ZW-20261231-1-tt.mp4",
+        "metadata": {
+          "thumbnailOffset": 2500
+        }
+      }
+    }
+  ],
+  "metadata": {}
+}
