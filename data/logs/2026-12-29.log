@@ -5,3 +5,7 @@
 2026-12-29T20:59:19+01:00 [producer] run 2026-12-30 finished: ZW-20261230-1=uploaded ZW-20261230-2=scheduled ZW-20261230-3=scheduled
 2026-12-29T20:59:26+01:00 [publisher] ZW-20261230-1: youtube payload ready (live)
 2026-12-29T20:59:58+01:00 [orchestrator] ZW-20261230-1: youtube create_post refused by Buffer: automatic YouTube publishing not available on Free plan (owner decision needed); no further YouTube attempts this run
+2026-12-29T21:00:00+01:00 [producer] ZW-20261231-1 already uploaded
+2026-12-29T21:00:00+01:00 [producer] ZW-20261231-2 already scheduled
+2026-12-29T21:00:00+01:00 [producer] ZW-20261231-3 already scheduled
+2026-12-29T21:00:00+01:00 [producer] run 2026-12-31 finished: ZW-20261231-1=uploaded ZW-20261231-2=scheduled ZW-20261231-3=scheduled
