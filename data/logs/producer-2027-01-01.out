@@ -1,0 +1,43 @@
+2026-12-29T21:00:04+01:00 [producer] planned ZW-20270101-1 {"slot":"12:30","game":"infection-3d","theme":"ice","winner":"random draw"}
+2026-12-29T21:00:04+01:00 [producer] planned ZW-20270101-2 {"slot":"19:00","game":"terr"}
+2026-12-29T21:00:04+01:00 [producer] planned ZW-20270101-3 {"slot":"16:00","game":"hot"}
+2026-12-29T21:01:02+01:00 [producer] ZW-20270101-1: 600 games simulated in 54s, 56 valid with the planned winner
+2026-12-29T21:01:02+01:00 [producer] ZW-20270101-1: best seed 796407116 score 27.53 {"tags":8,"dur":58.85}
+2026-12-29T21:01:02+01:00 [producer] ZW-20270101-1: render starts (seed 796407116, ice)
+2026-12-29T21:01:05+01:00 [producer] ZW-20270101-1 | seed 796407116 frames 1766
+2026-12-29T21:03:06+01:00 [producer] ZW-20270101-1 | part 0 frame 300 / 883
+2026-12-29T21:03:08+01:00 [producer] ZW-20270101-1 | part 1 frame 300 / 883
+2026-12-29T21:05:04+01:00 [producer] ZW-20270101-1 | part 0 frame 600 / 883
+2026-12-29T21:05:18+01:00 [producer] ZW-20270101-1 | part 1 frame 600 / 883
+2026-12-29T21:07:09+01:00 [producer] ZW-20270101-1 | DONE /home/claude/oowars-pipeline/production/2027-01-01/ZW-20270101-1.mp4 in 367 s {"seed":796407116,"theme":"ice","vt":58.86666666666461,"phase":"win","tags":8,"winner":"fox","order":["crocodile","panda","rabbit","frog","bull","turtle","tiger"],"kinds":[-1,-1,-1,-1,-1,-1,-1]}
+2026-12-29T21:07:42+01:00 [producer] ZW-20270101-1: video re-encoded at CRF 22 to fit the size limit (102.7 -> 68.5 MB)
+2026-12-29T21:07:42+01:00 [producer] ZW-20270101-1: rendered in 7 min
+2026-12-29T21:07:52+01:00 [producer] ZW-20270101-1: VALIDATED (58.87s, 68.47 MB)
+2026-12-29T21:09:06+01:00 [producer] ZW-20270101-2: 6 terr games previewed in 74s
+2026-12-29T21:09:06+01:00 [producer] ZW-20270101-2: best seed 2008165593 score 15
+2026-12-29T21:09:06+01:00 [producer] ZW-20270101-2: render starts (seed 2008165593, terr)
+2026-12-29T21:09:16+01:00 [producer] ZW-20270101-2 | frame 300
+2026-12-29T21:09:27+01:00 [producer] ZW-20270101-2 | frame 600
+2026-12-29T21:09:37+01:00 [producer] ZW-20270101-2 | frame 900
+2026-12-29T21:09:47+01:00 [producer] ZW-20270101-2 | frame 1200
+2026-12-29T21:09:56+01:00 [producer] ZW-20270101-2 | frame 1500
+2026-12-29T21:10:06+01:00 [producer] ZW-20270101-2 | frame 1800
+2026-12-29T21:10:17+01:00 [producer] ZW-20270101-2 | DONE /home/claude/oowars-pipeline/production/2027-01-01/ZW-20270101-2.mp4 in 71 s {"game":"terr","seed":2008165593,"frames":2006,"seconds":66.86666666666666,"outs":[14.27,26.27,38.27,50.27,62.27],"winner":"Lion","out":5,"gameT":60.02222222222586,"finalMargin":null}
+2026-12-29T21:10:21+01:00 [producer] ZW-20270101-2: 2D audio normalised to -14 LUFS
+2026-12-29T21:10:21+01:00 [producer] ZW-20270101-2: rendered in 1 min
+2026-12-29T21:10:27+01:00 [producer] ZW-20270101-2: VALIDATED (66.9s, 23.47 MB)
+2026-12-29T21:11:31+01:00 [producer] ZW-20270101-3: 6 hot games previewed in 64s
+2026-12-29T21:11:31+01:00 [producer] ZW-20270101-3: best seed 2430455089 score 15
+2026-12-29T21:11:31+01:00 [producer] ZW-20270101-3: render starts (seed 2430455089, hot)
+2026-12-29T21:11:41+01:00 [producer] ZW-20270101-3 | frame 300
+2026-12-29T21:11:49+01:00 [producer] ZW-20270101-3 | frame 600
+2026-12-29T21:11:58+01:00 [producer] ZW-20270101-3 | frame 900
+2026-12-29T21:12:07+01:00 [producer] ZW-20270101-3 | frame 1200
+2026-12-29T21:12:16+01:00 [producer] ZW-20270101-3 | frame 1500
+2026-12-29T21:12:24+01:00 [producer] ZW-20270101-3 | frame 1800
+2026-12-29T21:12:34+01:00 [producer] ZW-20270101-3 | DONE /home/claude/oowars-pipeline/production/2027-01-01/ZW-20270101-3.mp4 in 63 s {"game":"hot","seed":2430455089,"frames":1941,"seconds":64.7,"outs":[13.5,25.8,38.73,49.63,60.13],"winner":"Elephant","out":5,"gameT":57.87777777778108,"finalMargin":null}
+2026-12-29T21:12:38+01:00 [producer] ZW-20270101-3: 2D audio normalised to -14 LUFS
+2026-12-29T21:12:38+01:00 [producer] ZW-20270101-3: rendered in 1 min
+2026-12-29T21:12:43+01:00 [producer] ZW-20270101-3: VALIDATED (64.8s, 20.53 MB)
+2026-12-29T21:12:44+01:00 [producer] run 2027-01-01 finished: ZW-20270101-1=validated ZW-20270101-2=validated ZW-20270101-3=validated
+PRODUCER_RESULT ZW-20270101-1=validated ZW-20270101-2=validated ZW-20270101-3=validated
