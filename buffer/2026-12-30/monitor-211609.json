@@ -1,0 +1,157 @@
+{
+  "edges": [
+    {
+      "cursor": "YVRaaU16SmpNalE0TXpReVl6YzNZamc0TVRSbFpXRXlaUT09",
+      "node": {
+        "id": "6b32c248342c77b8814eea2e",
+        "status": "scheduled",
+        "allowedActions": [
+          "publishPostNow",
+          "updatePost",
+          "movePostToDraft",
+          "publishPostNext",
+          "updatePostSchedule",
+          "removePostScheduledTime",
+          "updatePostTags",
+          "addPostNote",
+          "duplicatePost",
+          "deletePost",
+          "updateShopGridLink",
+          "createPostRecurrence"
+        ],
+        "via": "buffer",
+        "text": "Paint the map or get wiped out 🖌️\n\nWho did you pick? 👇\n\n#zoowars #territorywar #whowouldwin #satisfying #simulation",
+        "dueAt": "2026-12-30T15:00:00.000Z",
+        "sentAt": null,
+        "createdAt": "2026-12-28T20:10:48.598Z",
+        "channelId": "6af60dc162b70b94b00d05a1",
+        "channelService": "tiktok",
+        "shareMode": "customScheduled",
+        "tags": [],
+        "error": null,
+        "assets": [
+          {
+            "__typename": "VideoAsset",
+            "id": null,
+            "type": "video",
+            "mimeType": "video/mp4",
+            "source": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-30/ZW-20261230-3-tt.mp4",
+            "thumbnail": "https://images.buffer.com/thumbnail/IotANKlrfdeMzidBJvj1kcZLPnNvPZZ_-L9_UjasMvc?url=https%3A%2F%2Fraw.githubusercontent.com%2FZooWarsdaily%2Foowars-pipeline%2Fmedia%2F2026-12-30%2FZW-20261230-3-tt.mp4&offset=950",
+            "video": {
+              "durationMs": 66600,
+              "containerFormat": null,
+              "videoCodec": "h264",
+              "frameRate": null,
+              "title": "Untitled Video",
+              "thumbnailOffset": 950
+            }
+          }
+        ]
+      }
+    },
+    {
+      "cursor": "YVRaaU16SmpNalEzTXpBNFpHTXpZVEJqTmpReU1qaGpPUT09",
+      "node": {
+        "id": "6b32c247308dc3a0c64228c9",
+        "status": "scheduled",
+        "allowedActions": [
+          "publishPostNow",
+          "updatePost",
+          "movePostToDraft",
+          "publishPostNext",
+          "updatePostSchedule",
+          "removePostScheduledTime",
+          "updatePostTags",
+          "addPostNote",
+          "duplicatePost",
+          "deletePost",
+          "updateShopGridLink",
+          "createPostRecurrence"
+        ],
+        "via": "buffer",
+        "text": "Only one color survives 🎨\n\nDid your animal survive? 👇\n\n#zoowars #colorwar #satisfying #simulation #whowouldwin",
+        "dueAt": "2026-12-30T18:00:00.000Z",
+        "sentAt": null,
+        "createdAt": "2026-12-28T20:10:47.218Z",
+        "channelId": "6af60dc162b70b94b00d05a1",
+        "channelService": "tiktok",
+        "shareMode": "customScheduled",
+        "tags": [],
+        "error": null,
+        "assets": [
+          {
+            "__typename": "VideoAsset",
+            "id": null,
+            "type": "video",
+            "mimeType": "video/mp4",
+            "source": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-30/ZW-20261230-2-tt.mp4",
+            "thumbnail": "https://images.buffer.com/thumbnail/7Sd48-Io4yuNPrNjZNTFGQEIpPezG-w66pxGfMjXa3w?url=https%3A%2F%2Fraw.githubusercontent.com%2FZooWarsdaily%2Foowars-pipeline%2Fmedia%2F2026-12-30%2FZW-20261230-2-tt.mp4&offset=950",
+            "video": {
+              "durationMs": 66600,
+              "containerFormat": null,
+              "videoCodec": "h264",
+              "frameRate": null,
+              "title": "Untitled Video",
+              "thumbnailOffset": 950
+            }
+          }
+        ]
+      }
+    },
+    {
+      "cursor": "YVRaaU16SmpNakJsTWpZME56Sm1NelJpT0RkbU16azFNQT09",
+      "node": {
+        "id": "6b32c20e26472f34b87f3950",
+        "status": "scheduled",
+        "allowedActions": [
+          "publishPostNow",
+          "updatePost",
+          "movePostToDraft",
+          "publishPostNext",
+          "updatePostSchedule",
+          "removePostScheduledTime",
+          "updatePostTags",
+          "addPostNote",
+          "duplicatePost",
+          "deletePost",
+          "updateShopGridLink",
+          "createPostRecurrence"
+        ],
+        "via": "buffer",
+        "text": "One bomb, eight animals, zero chill 🔥\nHot potato battle between the jungle trees.\n\nComment your animal before the end 👀\n🏆 Season 2: Fox & Wolf tied at the top (3 wins)\n\n#zoowars #simulation #hotpotato #animalbattle #whowouldwin",
+        "dueAt": "2026-12-30T11:30:00.000Z",
+        "sentAt": null,
+        "createdAt": "2026-12-28T20:09:50.219Z",
+        "channelId": "6af60dc162b70b94b00d05a1",
+        "channelService": "tiktok",
+        "shareMode": "customScheduled",
+        "tags": [],
+        "error": null,
+        "assets": [
+          {
+            "__typename": "VideoAsset",
+            "id": null,
+            "type": "video",
+            "mimeType": "video/mp4",
+            "source": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2026-12-30/ZW-20261230-1-tt.mp4",
+            "thumbnail": "https://images.buffer.com/thumbnail/p5ab987UnAAKHGDJx_6D1KVYxwMuMmfWU-96GMK35tk?url=https%3A%2F%2Fraw.githubusercontent.com%2FZooWarsdaily%2Foowars-pipeline%2Fmedia%2F2026-12-30%2FZW-20261230-1-tt.mp4&offset=2500",
+            "video": {
+              "durationMs": 64233,
+              "containerFormat": null,
+              "videoCodec": "h264",
+              "frameRate": null,
+              "title": "Untitled Video",
+              "thumbnailOffset": 2500
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "pageInfo": {
+    "startCursor": "YVRaaU16SmpNalE0TXpReVl6YzNZamc0TVRSbFpXRXlaUT09",
+    "endCursor": "YVRaaU16SmpNakJsTWpZME56Sm1NelJpT0RkbU16azFNQT09",
+    "hasPreviousPage": false,
+    "hasNextPage": false
+  }
+}
