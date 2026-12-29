@@ -1,45 +1,5 @@
-2026-12-28T20:47:51+01:00 [producer] planned ZW-20261230-1 {"slot":"12:30","game":"hot-potato-3d","theme":"jungle","winner":"random draw"}
-2026-12-28T20:47:51+01:00 [producer] planned ZW-20261230-2 {"slot":"19:00","game":"color"}
-2026-12-28T20:47:51+01:00 [producer] planned ZW-20261230-3 {"slot":"16:00","game":"terr"}
-2026-12-28T20:48:34+01:00 [producer] ZW-20261230-1: 600 games simulated in 37s, 53 valid with the planned winner
-2026-12-28T20:48:34+01:00 [producer] ZW-20261230-1: best seed 3007302539 score 53.84 {"tags":17,"clutch":7,"final":2,"dur":63.32}
-2026-12-28T20:48:34+01:00 [producer] ZW-20261230-1: render starts (seed 3007302539, jungle)
-2026-12-28T20:48:38+01:00 [producer] ZW-20261230-1 | seed 3007302539 frames 1900
-2026-12-28T20:51:47+01:00 [producer] ZW-20261230-1 | part 1 frame 300 / 950
-2026-12-28T20:51:54+01:00 [producer] ZW-20261230-1 | part 0 frame 300 / 950
-2026-12-28T20:54:45+01:00 [producer] ZW-20261230-1 | part 1 frame 600 / 950
-2026-12-28T20:55:01+01:00 [producer] ZW-20261230-1 | part 0 frame 600 / 950
-2026-12-28T20:57:33+01:00 [producer] ZW-20261230-1 | part 1 frame 900 / 950
-2026-12-28T20:57:48+01:00 [producer] ZW-20261230-1 | part 0 frame 900 / 950
-2026-12-28T20:58:12+01:00 [producer] ZW-20261230-1 | DONE /home/claude/oowars-pipeline/production/2026-12-30/ZW-20261230-1.mp4 in 579 s {"seed":3007302539,"theme":"jungle","vt":63.33333333333102,"phase":"win","tags":17,"winner":"wolf","order":["penguin","bull","kangaroo","elephant","gorilla","turtle","lion"],"kinds":[1,0,1,0,0,1,2]}
-2026-12-28T20:59:00+01:00 [producer] ZW-20261230-1: video re-encoded at CRF 22 to fit the size limit (98.9 -> 67.0 MB)
-2026-12-28T20:59:00+01:00 [producer] ZW-20261230-1: rendered in 10 min
-2026-12-28T20:59:13+01:00 [producer] ZW-20261230-1: VALIDATED (63.33s, 67.01 MB)
-2026-12-28T21:00:42+01:00 [producer] ZW-20261230-2: 6 color games previewed in 89s
-2026-12-28T21:00:42+01:00 [producer] ZW-20261230-2: best seed 1425002266 score 15
-2026-12-28T21:00:42+01:00 [producer] ZW-20261230-2: render starts (seed 1425002266, color)
-2026-12-28T21:00:56+01:00 [producer] ZW-20261230-2 | frame 300
-2026-12-28T21:01:08+01:00 [producer] ZW-20261230-2 | frame 600
-2026-12-28T21:01:21+01:00 [producer] ZW-20261230-2 | frame 900
-2026-12-28T21:01:33+01:00 [producer] ZW-20261230-2 | frame 1200
-2026-12-28T21:01:45+01:00 [producer] ZW-20261230-2 | frame 1500
-2026-12-28T21:01:57+01:00 [producer] ZW-20261230-2 | frame 1800
-2026-12-28T21:02:14+01:00 [producer] ZW-20261230-2 | DONE /home/claude/oowars-pipeline/production/2026-12-30/ZW-20261230-2.mp4 in 92 s {"game":"color","seed":1425002266,"frames":2006,"seconds":66.86666666666666,"outs":[14.27,26.27,38.27,50.27,62.27],"winner":"Elephant","out":5,"gameT":60.02222222222586,"finalMargin":null}
-2026-12-28T21:02:20+01:00 [producer] ZW-20261230-2: 2D audio normalised to -14 LUFS
-2026-12-28T21:02:20+01:00 [producer] ZW-20261230-2: rendered in 2 min
-2026-12-28T21:02:27+01:00 [producer] ZW-20261230-2: VALIDATED (66.9s, 21.74 MB)
-2026-12-28T21:04:16+01:00 [producer] ZW-20261230-3: 6 terr games previewed in 110s
-2026-12-28T21:04:16+01:00 [producer] ZW-20261230-3: best seed 3010573669 score 15
-2026-12-28T21:04:16+01:00 [producer] ZW-20261230-3: render starts (seed 3010573669, terr)
-2026-12-28T21:04:31+01:00 [producer] ZW-20261230-3 | frame 300
-2026-12-28T21:04:45+01:00 [producer] ZW-20261230-3 | frame 600
-2026-12-28T21:04:59+01:00 [producer] ZW-20261230-3 | frame 900
-2026-12-28T21:05:12+01:00 [producer] ZW-20261230-3 | frame 1200
-2026-12-28T21:05:26+01:00 [producer] ZW-20261230-3 | frame 1500
-2026-12-28T21:05:39+01:00 [producer] ZW-20261230-3 | frame 1800
-2026-12-28T21:05:56+01:00 [producer] ZW-20261230-3 | DONE /home/claude/oowars-pipeline/production/2026-12-30/ZW-20261230-3.mp4 in 100 s {"game":"terr","seed":3010573669,"frames":2006,"seconds":66.86666666666666,"outs":[14.27,26.27,38.27,50.27,62.27],"winner":"Gorilla","out":5,"gameT":60.02222222222586,"finalMargin":null}
-2026-12-28T21:06:01+01:00 [producer] ZW-20261230-3: 2D audio normalised to -14 LUFS
-2026-12-28T21:06:01+01:00 [producer] ZW-20261230-3: rendered in 2 min
-2026-12-28T21:06:09+01:00 [producer] ZW-20261230-3: VALIDATED (66.9s, 20 MB)
-2026-12-28T21:06:09+01:00 [producer] run 2026-12-30 finished: ZW-20261230-1=validated ZW-20261230-2=validated ZW-20261230-3=validated
-PRODUCER_RESULT ZW-20261230-1=validated ZW-20261230-2=validated ZW-20261230-3=validated
+2026-12-29T20:59:19+01:00 [producer] ZW-20261230-1 already uploaded
+2026-12-29T20:59:19+01:00 [producer] ZW-20261230-2 already scheduled
+2026-12-29T20:59:19+01:00 [producer] ZW-20261230-3 already scheduled
+2026-12-29T20:59:19+01:00 [producer] run 2026-12-30 finished: ZW-20261230-1=uploaded ZW-20261230-2=scheduled ZW-20261230-3=scheduled
+PRODUCER_RESULT ZW-20261230-1=uploaded ZW-20261230-2=scheduled ZW-20261230-3=scheduled
