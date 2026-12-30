@@ -1,0 +1,51 @@
+{
+  "id": "ZW-20270102-1",
+  "game": "Hot Potato 3D",
+  "publishDate": "2027-01-02",
+  "slot": 1,
+  "time": "12:30",
+  "timezone": "Europe/Paris",
+  "seed": 1885526722,
+  "theme": "volcano",
+  "winner": "bear",
+  "eliminationOrder": [
+    "gorilla",
+    "kangaroo",
+    "turtle",
+    "fox",
+    "rabbit",
+    "wolf",
+    "penguin"
+  ],
+  "highlights": {
+    "passes": 15,
+    "lastSecondPasses": 7,
+    "passesInFinalDuel": 2,
+    "finalDuelSeconds": 4.75,
+    "dodges": 17,
+    "gameSeconds": 63.98,
+    "score": 51.51,
+    "gamesSimulated": 600
+  },
+  "file": {
+    "name": "ZW-20270102-1.mp4",
+    "at": "2026-12-30T20:58:56+01:00",
+    "ok": true,
+    "problems": [],
+    "duration": 64,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "videoCodec": "h264",
+    "audioCodec": "aac",
+    "sizeMB": 64.89,
+    "sha256": "b4181fefe4ec3bf345b051987ca03ca89809143d6ec8874d35a8e443c32669a6",
+    "luminance": [
+      145.1,
+      150.7,
+      153.4,
+      141.6,
+      121.1
+    ]
+  }
+}
