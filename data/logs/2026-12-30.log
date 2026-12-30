@@ -50,3 +50,25 @@
 2026-12-30T21:05:38+01:00 [producer] ZW-20270102-3: rendered in 1 min
 2026-12-30T21:05:46+01:00 [producer] ZW-20270102-3: VALIDATED (66.9s, 21.52 MB)
 2026-12-30T21:05:46+01:00 [producer] run 2027-01-02 finished: ZW-20270102-1=validated ZW-20270102-2=validated ZW-20270102-3=validated
+2026-12-30T21:07:08+01:00 [tiktokcut] ZW-20270102-1: TikTok teaser [[26.13,27.63],[0.6,64]] ok []
+2026-12-30T21:07:22+01:00 [orchestrator] ZW-20270102-1: pushed to media branch
+2026-12-30T21:07:55+01:00 [tiktokcut] ZW-20270102-2: TikTok teaser [[25.37,26.87],[1.8,66.9]] ok []
+2026-12-30T21:08:07+01:00 [orchestrator] ZW-20270102-2: pushed to media branch
+2026-12-30T21:08:40+01:00 [tiktokcut] ZW-20270102-3: TikTok teaser [[25.37,26.87],[1.8,66.9]] ok []
+2026-12-30T21:08:53+01:00 [orchestrator] ZW-20270102-3: pushed to media branch
+2026-12-30T21:08:58+01:00 [publisher] ZW-20270102-1: uploaded (http sha256 ok) https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2027-01-02/ZW-20270102-1.mp4
+2026-12-30T21:08:58+01:00 [publisher] ZW-20270102-1: captions written
+2026-12-30T21:09:00+01:00 [publisher] ZW-20270102-2: uploaded (http sha256 ok) https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2027-01-02/ZW-20270102-2.mp4
+2026-12-30T21:09:00+01:00 [publisher] ZW-20270102-2: captions written
+2026-12-30T21:09:05+01:00 [publisher] ZW-20270102-3: uploaded (http sha256 ok) https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2027-01-02/ZW-20270102-3.mp4
+2026-12-30T21:09:05+01:00 [publisher] ZW-20270102-3: captions written
+2026-12-30T21:09:10+01:00 [publisher] ZW-20270102-1: tiktok payload ready (live)
+2026-12-30T21:09:10+01:00 [publisher] ZW-20270102-2: tiktok payload ready (live)
+2026-12-30T21:09:11+01:00 [publisher] ZW-20270102-3: tiktok payload ready (live)
+2026-12-30T21:09:31+01:00 [publisher] ZW-20270102-1: tiktok confirmed by Buffer, post 6b3564f4897ea29066b117b3 (scheduled)
+2026-12-30T21:09:31+01:00 [publisher] ZW-20270102-2: tiktok confirmed by Buffer, post 6b3564f50ddb17bb3e0d1fe8 (scheduled)
+2026-12-30T21:09:32+01:00 [publisher] ZW-20270102-3: tiktok confirmed by Buffer, post 6b3564f7066df54c82b07560 (scheduled)
+2026-12-30T21:09:36+01:00 [publisher] ZW-20270102-1: youtube payload ready (live)
+2026-12-30T21:09:36+01:00 [publisher] ZW-20270102-2: youtube slot 19:00 is SKIPPED (regle-1-short-par-jour) — no Buffer post
+2026-12-30T21:09:36+01:00 [publisher] ZW-20270102-3: youtube slot 16:00 is SKIPPED (regle-1-short-par-jour) — no Buffer post
+2026-12-30T21:09:36+01:00 [orchestrator] ZW-20270102-1: youtube create_post NOT attempted: Buffer refused automatic YouTube publishing on Free plan at 20:48 (ZW-20261231-1); waiting for owner decision
