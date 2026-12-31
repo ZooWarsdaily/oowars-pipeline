@@ -1,0 +1,38 @@
+{
+  "id": "ZW-20270103-3",
+  "game": "Color War",
+  "publishDate": "2027-01-03",
+  "slot": 3,
+  "time": "16:00",
+  "timezone": "Europe/Paris",
+  "seed": 3357057287,
+  "winner": "Bear",
+  "highlights": {
+    "eliminations": 5,
+    "finalMargin": null,
+    "videoSeconds": 66.9,
+    "score": 15,
+    "gamesPreviewed": 6
+  },
+  "file": {
+    "name": "ZW-20270103-3.mp4",
+    "at": "2026-12-31T21:02:01+01:00",
+    "ok": true,
+    "problems": [],
+    "duration": 66.9,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "videoCodec": "h264",
+    "audioCodec": "aac",
+    "sizeMB": 19.48,
+    "sha256": "7e74cd992d1074f1f1d64d0cacd4a5f21478719b2246e2aed4b628fc31279072",
+    "luminance": [
+      115.5,
+      106.8,
+      103.9,
+      103.4,
+      35.3
+    ]
+  }
+}

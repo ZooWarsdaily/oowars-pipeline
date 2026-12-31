@@ -1,0 +1,38 @@
+{
+  "id": "ZW-20270103-2",
+  "game": "Hot Potato 2D",
+  "publishDate": "2027-01-03",
+  "slot": 2,
+  "time": "19:00",
+  "timezone": "Europe/Paris",
+  "seed": 1756654638,
+  "winner": "Bull",
+  "highlights": {
+    "eliminations": 5,
+    "finalMargin": null,
+    "videoSeconds": 59.8,
+    "score": 15,
+    "gamesPreviewed": 6
+  },
+  "file": {
+    "name": "ZW-20270103-2.mp4",
+    "at": "2026-12-31T20:59:16+01:00",
+    "ok": true,
+    "problems": [],
+    "duration": 59.9,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "videoCodec": "h264",
+    "audioCodec": "aac",
+    "sizeMB": 18.85,
+    "sha256": "93cc9fe7e032d51e41c132a92b622fdda8eba7089f1cc706379feaa369792137",
+    "luminance": [
+      81.1,
+      81.1,
+      82.5,
+      79.6,
+      32.5
+    ]
+  }
+}
