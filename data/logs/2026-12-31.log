@@ -67,3 +67,7 @@
 2026-12-31T21:06:03+01:00 [publisher] ZW-20270103-3: youtube slot 16:00 is SKIPPED (regle-1-short-par-jour) — no Buffer post
 2026-12-31T21:06:10+01:00 [publisher] ZW-20270103-1: youtube payload ready (live)
 2026-12-31T21:06:10+01:00 [orchestrator] ZW-20270103-1: youtube create_post NOT attempted: Buffer refuses automatic YouTube publishing on Free plan (since 2026-12-30); waiting for owner decision
+2026-12-31T21:06:19+01:00 [monitor] check 2027-01-01: À CORRIGER (5/6) {"issues":1,"actions":1}
+2026-12-31T21:06:31+01:00 [publisher] ZW-20270101-1: youtube payload ready (live)
+2026-12-31T21:06:50+01:00 [monitor] schedule ZW-20270101-1 youtube retried once: same refusal (HTTP 400, automatic YouTube publishing unavailable on Buffer Free plan); verified no post created -> ALERT owner
+2026-12-31T21:06:50+01:00 [monitor] check 2027-01-01: À CORRIGER (5/6) {"issues":1,"actions":1}
