@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-02",
+  "mode": "live",
+  "verdict": "À CORRIGER",
+  "confirmed": 5,
+  "expected": 6,
+  "ok": [
+    "ZW-20270102-1 (12:30, décor volcano) : vidéo validée, 64 s, 64.89 Mo",
+    "ZW-20270102-1 tiktok : programmée 02/01/2027 12:30:00 — post 6b3564f4897ea29066b117b3",
+    "ZW-20270102-2 (19:00, color) : vidéo validée, 66.9 s, 20.86 Mo",
+    "ZW-20270102-2 tiktok : programmée 02/01/2027 19:00:00 — post 6b3564f50ddb17bb3e0d1fe8",
+    "ZW-20270102-2 youtube : pas de publication prévue (créneau 19:00 retiré, test regle-1-short-par-jour)",
+    "ZW-20270102-3 (16:00, terr) : vidéo validée, 66.9 s, 21.52 Mo",
+    "ZW-20270102-3 tiktok : programmée 02/01/2027 16:00:00 — post 6b3564f7066df54c82b07560",
+    "ZW-20270102-3 youtube : pas de publication prévue (créneau 16:00 retiré, test regle-1-short-par-jour)"
+  ],
+  "issues": [
+    "ZW-20270102-1 youtube : publication MANQUANTE"
+  ],
+  "actions": [
+    {
+      "type": "schedule",
+      "safe": true,
+      "id": "ZW-20270102-1",
+      "channel": "youtube"
+    }
+  ],
+  "manual": [],
+  "at": "2027-01-01T21:14:35+01:00"
+}

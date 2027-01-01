@@ -26835,7 +26835,7 @@
           "bufferStatus": "sent",
           "recordedAt": "2026-12-28T21:09:59+01:00",
           "simulated": false,
-          "syncedAt": "2026-12-31T20:50:11+01:00",
+          "syncedAt": "2027-01-01T21:15:19+01:00",
           "sentAt": "2026-12-30T11:33:00.089Z"
         },
         "youtube": {
@@ -27031,7 +27031,7 @@
           "bufferStatus": "sent",
           "recordedAt": "2026-12-28T21:10:56+01:00",
           "simulated": false,
-          "syncedAt": "2026-12-31T20:50:11+01:00",
+          "syncedAt": "2027-01-01T21:15:19+01:00",
           "sentAt": "2026-12-30T18:07:59.224Z"
         },
         "youtube": {
@@ -27214,7 +27214,7 @@
           "bufferStatus": "sent",
           "recordedAt": "2026-12-28T21:10:56+01:00",
           "simulated": false,
-          "syncedAt": "2026-12-31T20:50:11+01:00",
+          "syncedAt": "2027-01-01T21:15:19+01:00",
           "sentAt": "2026-12-30T15:07:01.891Z"
         },
         "youtube": {
@@ -27407,7 +27407,7 @@
           "bufferStatus": "sent",
           "recordedAt": "2026-12-28T21:29:23+01:00",
           "simulated": false,
-          "syncedAt": "2026-12-31T20:50:11+01:00",
+          "syncedAt": "2027-01-01T21:15:19+01:00",
           "sentAt": "2026-12-31T11:32:57.440Z"
         },
         "youtube": {
@@ -27600,7 +27600,7 @@
           "bufferStatus": "sent",
           "recordedAt": "2026-12-28T21:29:23+01:00",
           "simulated": false,
-          "syncedAt": "2026-12-31T20:50:11+01:00",
+          "syncedAt": "2027-01-01T21:15:19+01:00",
           "sentAt": "2026-12-31T18:09:30.415Z"
         },
         "youtube": {
@@ -27758,7 +27758,8 @@
           "text": "A Zoo Wars hot potato chase: tag, run, and pray the bomb is not in your hands at zero.\nNew Zoo Wars battle every day.\n\n#shorts #zoowars #hotpotato #whowouldwin"
         },
         "at": "2026-12-28T21:28:04+01:00"
-      }
+      },
+      "mediaPruned": "2027-01-01T21:15:22+01:00"
     },
     "ZW-20261231-3": {
       "id": "ZW-20261231-3",
@@ -27782,7 +27783,7 @@
           "bufferStatus": "sent",
           "recordedAt": "2026-12-28T21:29:23+01:00",
           "simulated": false,
-          "syncedAt": "2026-12-31T20:50:11+01:00",
+          "syncedAt": "2027-01-01T21:15:19+01:00",
           "sentAt": "2026-12-31T15:09:00.771Z"
         },
         "youtube": {
@@ -27940,7 +27941,8 @@
           "text": "Six animals bounce across the board and steal tiles from each other. Every 12 seconds, last place is out.\nComment your animal for the next battle!\n\n#shorts #zoowars #colorwar #simulation"
         },
         "at": "2026-12-28T21:28:55+01:00"
-      }
+      },
+      "mediaPruned": "2027-01-01T21:15:22+01:00"
     },
     "ZW-20270101-1": {
       "id": "ZW-20270101-1",
@@ -27965,15 +27967,17 @@
       },
       "posts": {
         "tiktok": {
-          "status": "scheduled",
+          "status": "published",
           "dueAt": "2027-01-01T11:30:00.000Z",
           "payload": "buffer/2027-01-01/ZW-20270101-1.tiktok.payload.json",
           "mode": "live",
           "at": "2026-12-29T21:15:39+01:00",
           "bufferPostId": "6b3414fa929979eff76c1997",
-          "bufferStatus": "scheduled",
+          "bufferStatus": "sent",
           "recordedAt": "2026-12-29T21:16:01+01:00",
-          "simulated": false
+          "simulated": false,
+          "syncedAt": "2027-01-01T21:15:19+01:00",
+          "sentAt": "2027-01-01T11:32:14.811Z"
         },
         "youtube": {
           "status": "prepared",
@@ -28149,22 +28153,24 @@
       "slot": 2,
       "time": "19:00",
       "game": "arena2d",
-      "status": "scheduled",
+      "status": "published",
       "plan": {
         "winner": null,
         "theme": "terr"
       },
       "posts": {
         "tiktok": {
-          "status": "scheduled",
+          "status": "published",
           "dueAt": "2027-01-01T18:00:00.000Z",
           "payload": "buffer/2027-01-01/ZW-20270101-2.tiktok.payload.json",
           "mode": "live",
           "at": "2026-12-29T21:15:39+01:00",
           "bufferPostId": "6b3414fb929979eff76c19a0",
-          "bufferStatus": "scheduled",
+          "bufferStatus": "sent",
           "recordedAt": "2026-12-29T21:16:01+01:00",
-          "simulated": false
+          "simulated": false,
+          "syncedAt": "2027-01-01T21:15:19+01:00",
+          "sentAt": "2027-01-01T18:13:44.790Z"
         },
         "youtube": {
           "status": "skipped",
@@ -28201,6 +28207,12 @@
           "from": "uploaded",
           "to": "scheduled",
           "note": "tiktok 6b3414fb929979eff76c19a0 / youtube skipped"
+        },
+        {
+          "at": "2027-01-01T21:15:19+01:00",
+          "from": "scheduled",
+          "to": "published",
+          "note": "both channels sent"
         }
       ],
       "selection": {
@@ -28315,7 +28327,8 @@
           "text": "A Zoo Wars territory battle: grab tiles, survive the cuts, own the map.\nWho did you pick? Tell us in the comments!\n\n#shorts #zoowars #territorywar #whowouldwin"
         },
         "at": "2026-12-29T21:14:46+01:00"
-      }
+      },
+      "mediaPruned": "2027-01-01T21:15:22+01:00"
     },
     "ZW-20270101-3": {
       "id": "ZW-20270101-3",
@@ -28323,22 +28336,24 @@
       "slot": 3,
       "time": "16:00",
       "game": "arena2d",
-      "status": "scheduled",
+      "status": "published",
       "plan": {
         "winner": null,
         "theme": "hot"
       },
       "posts": {
         "tiktok": {
-          "status": "scheduled",
+          "status": "published",
           "dueAt": "2027-01-01T15:00:00.000Z",
           "payload": "buffer/2027-01-01/ZW-20270101-3.tiktok.payload.json",
           "mode": "live",
           "at": "2026-12-29T21:15:39+01:00",
           "bufferPostId": "6b3414fc929979eff76c1a7d",
-          "bufferStatus": "scheduled",
+          "bufferStatus": "sent",
           "recordedAt": "2026-12-29T21:16:01+01:00",
-          "simulated": false
+          "simulated": false,
+          "syncedAt": "2027-01-01T21:15:19+01:00",
+          "sentAt": "2027-01-01T15:08:50.921Z"
         },
         "youtube": {
           "status": "skipped",
@@ -28375,6 +28390,12 @@
           "from": "uploaded",
           "to": "scheduled",
           "note": "tiktok 6b3414fc929979eff76c1a7d / youtube skipped"
+        },
+        {
+          "at": "2027-01-01T21:15:19+01:00",
+          "from": "scheduled",
+          "to": "published",
+          "note": "both channels sent"
         }
       ],
       "selection": {
@@ -28489,7 +28510,8 @@
           "text": "Six animals run from the bomb. The carrier has to tag someone before the fuse runs out.\nDid your pick survive the cuts?\n\n#shorts #zoowars #hotpotato #simulation"
         },
         "at": "2026-12-29T21:15:33+01:00"
-      }
+      },
+      "mediaPruned": "2027-01-01T21:15:22+01:00"
     },
     "ZW-20270102-1": {
       "id": "ZW-20270102-1",
@@ -28529,7 +28551,7 @@
           "dueAt": "2027-01-02T12:30:00+01:00",
           "payload": "buffer/2027-01-02/ZW-20270102-1.youtube.payload.json",
           "mode": "live",
-          "at": "2026-12-30T21:09:36+01:00"
+          "at": "2027-01-01T21:14:12+01:00"
         }
       },
       "history": [
@@ -30234,5 +30256,5 @@
     "2t|Six Animals, One Bomb",
     "yte|Comment your animal for the next battle!"
   ],
-  "updatedAt": "2027-01-01T21:13:04+01:00"
+  "updatedAt": "2027-01-01T21:15:22+01:00"
 }

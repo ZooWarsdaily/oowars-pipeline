@@ -64,3 +64,11 @@
 2027-01-01T21:12:43+01:00 [publisher] ZW-20270104-3: tiktok payload ready (live)
 2027-01-01T21:12:58+01:00 [publisher] ZW-20270104-3: tiktok confirmed by Buffer, post 6b3808c07dc5efb2736bb0fc (scheduled)
 2027-01-01T21:13:04+01:00 [publisher] ZW-20270104-3: youtube slot 16:00 is SKIPPED (regle-1-short-par-jour) — no Buffer post
+2027-01-01T21:14:04+01:00 [monitor] check 2027-01-02: À CORRIGER (5/6) {"issues":1,"actions":1}
+2027-01-01T21:14:12+01:00 [publisher] ZW-20270102-1: youtube payload ready (live)
+2027-01-01T21:14:35+01:00 [monitor] check 2027-01-02: À CORRIGER (5/6) {"issues":1,"actions":1}
+2027-01-01T21:15:19+01:00 [publisher] ZW-20270101-1: tiktok published
+2027-01-01T21:15:19+01:00 [publisher] ZW-20270101-2: tiktok published
+2027-01-01T21:15:19+01:00 [publisher] ZW-20270101-3: tiktok published
+2027-01-01T21:15:19+01:00 [analytics] snapshot: 249 posts with metrics stored
+2027-01-01T21:15:22+01:00 [orchestrator] media pruned: ZW-20261231-2, ZW-20261231-3, ZW-20270101-2, ZW-20270101-3
