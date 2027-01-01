@@ -29591,6 +29591,356 @@
         },
         "at": "2026-12-31T21:05:21+01:00"
       }
+    },
+    "ZW-20270104-1": {
+      "id": "ZW-20270104-1",
+      "date": "2027-01-04",
+      "slot": 1,
+      "time": "12:30",
+      "game": "infection-3d",
+      "status": "validated",
+      "plan": {
+        "winner": "gorilla",
+        "theme": "ice",
+        "roster": [
+          "bear",
+          "gorilla",
+          "wolf",
+          "frog",
+          "tiger",
+          "kangaroo",
+          "fox",
+          "bull"
+        ]
+      },
+      "posts": {},
+      "history": [
+        {
+          "at": "2027-01-01T20:48:16+01:00",
+          "to": "planned"
+        },
+        {
+          "at": "2027-01-01T21:00:50+01:00",
+          "from": "planned",
+          "to": "produced",
+          "note": "render ok"
+        },
+        {
+          "at": "2027-01-01T21:01:07+01:00",
+          "from": "produced",
+          "to": "validated",
+          "note": "qc ok"
+        }
+      ],
+      "selection": {
+        "seed": 89307502,
+        "metrics": {
+          "seed": 89307502,
+          "winner": "gorilla",
+          "dur": 67.83,
+          "tags": 8,
+          "roundTags": [],
+          "gaps": [
+            11.93,
+            6.19,
+            7.68,
+            9.35,
+            6.23,
+            8.33,
+            7.19
+          ],
+          "calmHits": 0,
+          "order": [
+            "fox",
+            "wolf",
+            "bear",
+            "kangaroo",
+            "bull",
+            "frog",
+            "tiger"
+          ],
+          "score": 29.6
+        },
+        "simulated": 600,
+        "runnersUp": [
+          {
+            "seed": 3295430083,
+            "score": 28.85
+          },
+          {
+            "seed": 3870652805,
+            "score": 28.8
+          },
+          {
+            "seed": 842279887,
+            "score": 28.59
+          }
+        ]
+      },
+      "render": {
+        "file": "production/2027-01-04/ZW-20270104-1.mp4",
+        "seconds": 673,
+        "info": {
+          "seed": 89307502,
+          "theme": "ice",
+          "vt": 67.83333333333077,
+          "phase": "win",
+          "tags": 8,
+          "winner": "gorilla",
+          "order": [
+            "fox",
+            "wolf",
+            "bear",
+            "kangaroo",
+            "bull",
+            "frog",
+            "tiger"
+          ],
+          "kinds": [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ]
+        }
+      },
+      "qc": {
+        "at": "2027-01-01T21:01:06+01:00",
+        "ok": true,
+        "problems": [],
+        "duration": 67.83,
+        "width": 1080,
+        "height": 1920,
+        "fps": 30,
+        "videoCodec": "h264",
+        "audioCodec": "aac",
+        "sizeMB": 78.63,
+        "sha256": "a6f818b52b5cdbfdcefb21b5bdd63edf215456499eeeda6c55970bc481cb160e",
+        "luminance": [
+          159.7,
+          179.1,
+          161.7,
+          158.3,
+          148.9
+        ]
+      },
+      "approvedFile": "approved/2027-01-04/ZW-20270104-1.mp4",
+      "fiche": "approved/2027-01-04/ZW-20270104-1.json"
+    },
+    "ZW-20270104-2": {
+      "id": "ZW-20270104-2",
+      "date": "2027-01-04",
+      "slot": 2,
+      "time": "19:00",
+      "game": "arena2d",
+      "status": "validated",
+      "plan": {
+        "winner": null,
+        "theme": "terr"
+      },
+      "posts": {},
+      "history": [
+        {
+          "at": "2027-01-01T20:48:16+01:00",
+          "to": "planned"
+        },
+        {
+          "at": "2027-01-01T21:04:23+01:00",
+          "from": "planned",
+          "to": "produced",
+          "note": "render ok"
+        },
+        {
+          "at": "2027-01-01T21:04:31+01:00",
+          "from": "produced",
+          "to": "validated",
+          "note": "qc ok"
+        }
+      ],
+      "selection": {
+        "seed": 3208681913,
+        "metrics": {
+          "game": "terr",
+          "seed": 3208681913,
+          "frames": 2006,
+          "seconds": 66.86666666666666,
+          "outs": [
+            14.27,
+            26.27,
+            38.27,
+            50.27,
+            62.27
+          ],
+          "winner": "Bear",
+          "out": 5,
+          "gameT": 60.02222222222586,
+          "finalMargin": null,
+          "score": 15
+        },
+        "simulated": 6,
+        "runnersUp": [
+          {
+            "seed": 148370123,
+            "score": 15
+          },
+          {
+            "seed": 2905668259,
+            "score": 15
+          }
+        ]
+      },
+      "render": {
+        "file": "production/2027-01-04/ZW-20270104-2.mp4",
+        "seconds": 92,
+        "info": {
+          "game": "terr",
+          "seed": 3208681913,
+          "frames": 2006,
+          "seconds": 66.86666666666666,
+          "outs": [
+            14.27,
+            26.27,
+            38.27,
+            50.27,
+            62.27
+          ],
+          "winner": "Bear",
+          "out": 5,
+          "gameT": 60.02222222222586,
+          "finalMargin": null
+        }
+      },
+      "qc": {
+        "at": "2027-01-01T21:04:31+01:00",
+        "ok": true,
+        "problems": [],
+        "duration": 66.9,
+        "width": 1080,
+        "height": 1920,
+        "fps": 30,
+        "videoCodec": "h264",
+        "audioCodec": "aac",
+        "sizeMB": 19.41,
+        "sha256": "eddb201969298dfb780fc2621e49b1ffbae709b986e17ee6670d5dc4822c2313",
+        "luminance": [
+          90.4,
+          109.2,
+          108.4,
+          109.9,
+          36.7
+        ]
+      },
+      "approvedFile": "approved/2027-01-04/ZW-20270104-2.mp4",
+      "fiche": "approved/2027-01-04/ZW-20270104-2.json"
+    },
+    "ZW-20270104-3": {
+      "id": "ZW-20270104-3",
+      "date": "2027-01-04",
+      "slot": 3,
+      "time": "16:00",
+      "game": "arena2d",
+      "status": "validated",
+      "plan": {
+        "winner": null,
+        "theme": "hot"
+      },
+      "posts": {},
+      "history": [
+        {
+          "at": "2027-01-01T20:48:16+01:00",
+          "to": "planned"
+        },
+        {
+          "at": "2027-01-01T21:07:15+01:00",
+          "from": "planned",
+          "to": "produced",
+          "note": "render ok"
+        },
+        {
+          "at": "2027-01-01T21:07:22+01:00",
+          "from": "produced",
+          "to": "validated",
+          "note": "qc ok"
+        }
+      ],
+      "selection": {
+        "seed": 40097855,
+        "metrics": {
+          "game": "hot",
+          "seed": 40097855,
+          "frames": 1890,
+          "seconds": 63,
+          "outs": [
+            10.57,
+            23.07,
+            35.67,
+            47.3,
+            58.4
+          ],
+          "winner": "Snake",
+          "out": 5,
+          "gameT": 56.155555555558585,
+          "finalMargin": null,
+          "score": 15
+        },
+        "simulated": 6,
+        "runnersUp": [
+          {
+            "seed": 3258153104,
+            "score": 5
+          },
+          {
+            "seed": 803748540,
+            "score": 5
+          }
+        ]
+      },
+      "render": {
+        "file": "production/2027-01-04/ZW-20270104-3.mp4",
+        "seconds": 82,
+        "info": {
+          "game": "hot",
+          "seed": 40097855,
+          "frames": 1890,
+          "seconds": 63,
+          "outs": [
+            10.57,
+            23.07,
+            35.67,
+            47.3,
+            58.4
+          ],
+          "winner": "Snake",
+          "out": 5,
+          "gameT": 56.155555555558585,
+          "finalMargin": null
+        }
+      },
+      "qc": {
+        "at": "2027-01-01T21:07:22+01:00",
+        "ok": true,
+        "problems": [],
+        "duration": 63.1,
+        "width": 1080,
+        "height": 1920,
+        "fps": 30,
+        "videoCodec": "h264",
+        "audioCodec": "aac",
+        "sizeMB": 19.12,
+        "sha256": "c48337be5a5946be4f96d6c079c0007accd927856aa74c0392b640adaa7747f5",
+        "luminance": [
+          80.7,
+          81.7,
+          81.5,
+          81.7,
+          32.2
+        ]
+      },
+      "approvedFile": "approved/2027-01-04/ZW-20270104-3.mp4",
+      "fiche": "approved/2027-01-04/ZW-20270104-3.json"
     }
   },
   "captionsUsed": [
@@ -29685,5 +30035,5 @@
     "2t|Six Colors, One Winner – Animal Color War",
     "yte|Did your pick survive the cuts?"
   ],
-  "updatedAt": "2026-12-31T21:06:31+01:00"
+  "updatedAt": "2027-01-01T21:07:22+01:00"
 }

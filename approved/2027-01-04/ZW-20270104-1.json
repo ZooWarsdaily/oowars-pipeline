@@ -1,0 +1,55 @@
+{
+  "id": "ZW-20270104-1",
+  "game": "Infection 3D",
+  "publishDate": "2027-01-04",
+  "slot": 1,
+  "time": "12:30",
+  "timezone": "Europe/Paris",
+  "seed": 89307502,
+  "theme": "ice",
+  "winner": "gorilla",
+  "eliminationOrder": [
+    "fox",
+    "wolf",
+    "bear",
+    "kangaroo",
+    "bull",
+    "frog",
+    "tiger"
+  ],
+  "highlights": {
+    "secondsBetweenCatches": [
+      11.93,
+      6.19,
+      7.68,
+      9.35,
+      6.23,
+      8.33,
+      7.19
+    ],
+    "gameSeconds": 67.83,
+    "score": 29.6,
+    "gamesSimulated": 600
+  },
+  "file": {
+    "name": "ZW-20270104-1.mp4",
+    "at": "2027-01-01T21:01:06+01:00",
+    "ok": true,
+    "problems": [],
+    "duration": 67.83,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "videoCodec": "h264",
+    "audioCodec": "aac",
+    "sizeMB": 78.63,
+    "sha256": "a6f818b52b5cdbfdcefb21b5bdd63edf215456499eeeda6c55970bc481cb160e",
+    "luminance": [
+      159.7,
+      179.1,
+      161.7,
+      158.3,
+      148.9
+    ]
+  }
+}

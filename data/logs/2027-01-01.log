@@ -1,0 +1,45 @@
+2027-01-01T20:47:40+01:00 [orchestrator] plan: D+1 2027-01-02 NOT complete | D+2 2027-01-03 NOT complete | D+3 2027-01-04 not complete -> produce 2027-01-02, 2027-01-03, 2027-01-04
+2027-01-01T20:48:16+01:00 [producer] planned ZW-20270104-1 {"slot":"12:30","game":"infection-3d","theme":"ice","winner":"random draw"}
+2027-01-01T20:48:16+01:00 [producer] planned ZW-20270104-2 {"slot":"19:00","game":"terr"}
+2027-01-01T20:48:16+01:00 [producer] planned ZW-20270104-3 {"slot":"16:00","game":"hot"}
+2027-01-01T20:49:37+01:00 [producer] ZW-20270104-1: 600 games simulated in 77s, 67 valid with the planned winner
+2027-01-01T20:49:37+01:00 [producer] ZW-20270104-1: best seed 89307502 score 29.6 {"tags":8,"dur":67.83}
+2027-01-01T20:49:37+01:00 [producer] ZW-20270104-1: render starts (seed 89307502, ice)
+2027-01-01T20:49:42+01:00 [producer] ZW-20270104-1 | seed 89307502 frames 2035
+2027-01-01T20:52:06+01:00 [producer] ZW-20270104-1 | part 1 frame 300 / 1017
+2027-01-01T20:52:09+01:00 [producer] ZW-20270104-1 | part 0 frame 300 / 1018
+2027-01-01T20:54:32+01:00 [producer] ZW-20270104-1 | part 0 frame 600 / 1018
+2027-01-01T20:54:55+01:00 [producer] ZW-20270104-1 | part 1 frame 600 / 1017
+2027-01-01T20:58:08+01:00 [producer] ZW-20270104-1 | part 0 frame 900 / 1018
+2027-01-01T20:58:52+01:00 [producer] ZW-20270104-1 | part 1 frame 900 / 1017
+2027-01-01T20:59:54+01:00 [producer] ZW-20270104-1 | DONE /home/claude/oowars-pipeline/production/2027-01-04/ZW-20270104-1.mp4 in 616 s {"seed":89307502,"theme":"ice","vt":67.83333333333077,"phase":"win","tags":8,"winner":"gorilla","order":["fox","wolf","bear","kangaroo","bull","frog","tiger"],"kinds":[-1,-1,-1,-1,-1,-1,-1]}
+2027-01-01T21:00:50+01:00 [producer] ZW-20270104-1: video re-encoded at CRF 22 to fit the size limit (118.1 -> 78.6 MB)
+2027-01-01T21:00:50+01:00 [producer] ZW-20270104-1: rendered in 11 min
+2027-01-01T21:01:07+01:00 [producer] ZW-20270104-1: VALIDATED (67.83s, 78.63 MB)
+2027-01-01T21:02:51+01:00 [producer] ZW-20270104-2: 6 terr games previewed in 104s
+2027-01-01T21:02:51+01:00 [producer] ZW-20270104-2: best seed 3208681913 score 15
+2027-01-01T21:02:51+01:00 [producer] ZW-20270104-2: render starts (seed 3208681913, terr)
+2027-01-01T21:03:04+01:00 [producer] ZW-20270104-2 | frame 300
+2027-01-01T21:03:17+01:00 [producer] ZW-20270104-2 | frame 600
+2027-01-01T21:03:29+01:00 [producer] ZW-20270104-2 | frame 900
+2027-01-01T21:03:41+01:00 [producer] ZW-20270104-2 | frame 1200
+2027-01-01T21:03:53+01:00 [producer] ZW-20270104-2 | frame 1500
+2027-01-01T21:04:04+01:00 [producer] ZW-20270104-2 | frame 1800
+2027-01-01T21:04:18+01:00 [producer] ZW-20270104-2 | DONE /home/claude/oowars-pipeline/production/2027-01-04/ZW-20270104-2.mp4 in 88 s {"game":"terr","seed":3208681913,"frames":2006,"seconds":66.86666666666666,"outs":[14.27,26.27,38.27,50.27,62.27],"winner":"Bear","out":5,"gameT":60.02222222222586,"finalMargin":null}
+2027-01-01T21:04:23+01:00 [producer] ZW-20270104-2: 2D audio normalised to -14 LUFS
+2027-01-01T21:04:23+01:00 [producer] ZW-20270104-2: rendered in 2 min
+2027-01-01T21:04:31+01:00 [producer] ZW-20270104-2: VALIDATED (66.9s, 19.41 MB)
+2027-01-01T21:05:53+01:00 [producer] ZW-20270104-3: 6 hot games previewed in 82s
+2027-01-01T21:05:53+01:00 [producer] ZW-20270104-3: best seed 40097855 score 15
+2027-01-01T21:05:53+01:00 [producer] ZW-20270104-3: render starts (seed 40097855, hot)
+2027-01-01T21:06:05+01:00 [producer] ZW-20270104-3 | frame 300
+2027-01-01T21:06:17+01:00 [producer] ZW-20270104-3 | frame 600
+2027-01-01T21:06:28+01:00 [producer] ZW-20270104-3 | frame 900
+2027-01-01T21:06:38+01:00 [producer] ZW-20270104-3 | frame 1200
+2027-01-01T21:06:48+01:00 [producer] ZW-20270104-3 | frame 1500
+2027-01-01T21:06:58+01:00 [producer] ZW-20270104-3 | frame 1800
+2027-01-01T21:07:11+01:00 [producer] ZW-20270104-3 | DONE /home/claude/oowars-pipeline/production/2027-01-04/ZW-20270104-3.mp4 in 78 s {"game":"hot","seed":40097855,"frames":1890,"seconds":63,"outs":[10.57,23.07,35.67,47.3,58.4],"winner":"Snake","out":5,"gameT":56.155555555558585,"finalMargin":null}
+2027-01-01T21:07:15+01:00 [producer] ZW-20270104-3: 2D audio normalised to -14 LUFS
+2027-01-01T21:07:15+01:00 [producer] ZW-20270104-3: rendered in 1 min
+2027-01-01T21:07:22+01:00 [producer] ZW-20270104-3: VALIDATED (63.1s, 19.12 MB)
+2027-01-01T21:07:22+01:00 [producer] run 2027-01-04 finished: ZW-20270104-1=validated ZW-20270104-2=validated ZW-20270104-3=validated
