@@ -1,0 +1,18 @@
+{
+  "channelId": "6af60dc162b70b94b00d05a1",
+  "schedulingType": "automatic",
+  "mode": "customScheduled",
+  "dueAt": "2027-01-04T12:30:00+01:00",
+  "text": "Everyone is turning green 🟢\nInfection chase in the ice arena.\n\nWhich animal are you rooting for next time?\n🏆 Season 2: Fox & Wolf tied at the top (4 wins)\n\n#zoowars #infection #animalbattle #whowouldwin #simulation",
+  "assets": [
+    {
+      "video": {
+        "url": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2027-01-04/ZW-20270104-1-tt.mp4",
+        "metadata": {
+          "thumbnailOffset": 2500
+        }
+      }
+    }
+  ],
+  "metadata": {}
+}

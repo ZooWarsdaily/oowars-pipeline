@@ -1,0 +1,18 @@
+{
+  "channelId": "6af60dc162b70b94b00d05a1",
+  "schedulingType": "automatic",
+  "mode": "customScheduled",
+  "dueAt": "2027-01-04T19:00:00+01:00",
+  "text": "Every tile counts 🟩\n\nDid you guess the winner?\n\n#zoowars #territorywar #animalbattle #whowouldwin #simulation",
+  "assets": [
+    {
+      "video": {
+        "url": "https://raw.githubusercontent.com/ZooWarsdaily/oowars-pipeline/media/2027-01-04/ZW-20270104-2-tt.mp4",
+        "metadata": {
+          "thumbnailOffset": 950
+        }
+      }
+    }
+  ],
+  "metadata": {}
+}
